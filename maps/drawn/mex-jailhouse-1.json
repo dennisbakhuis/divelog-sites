@@ -4162,6 +4162,32 @@
    "object_kind": null,
    "left": null,
    "right": null
+  },
+  {
+   "id": "muknal",
+   "x": -295.0,
+   "y": -72.0,
+   "type": "poi",
+   "label": "Muknal skeleton",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 52.0,
+   "label_dy": -28.0
+  },
+  {
+   "id": "palmas",
+   "x": -228.0,
+   "y": -23.0,
+   "type": "poi",
+   "label": "Las Palmas skeleton",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 101.0,
+   "label_dy": 0.0
   }
  ],
  "edges": [
@@ -7280,7 +7306,7 @@
  ],
  "areas": [],
  "lines": [],
- "notes": "Traced from the Jailhouse cave lines map by Dave Marlow (survey and cartography, February 2020, 6015 m surveyed; published by cave-ha.com). It credits J. Coke, L. Conlin, B. Phillips, C. Sutton, C. Weber and T. Young as the main explorers of the Muknal Remote Siphon. The map shows the major passages for navigation and not the entire system. It has no north arrow: north was checked against the QRSS survey Muknal Remote Siphon by James G. Coke IV (2001, AMCS Activities Newsletter 26), whose sheet has magnetic north (2001) up; the two agree to within about 2 degrees. The scale bar in the scan is about 8 % off, so the scale (0.75 m per pixel) comes from the surveyed length, the penetrations printed on the map and the QRSS survey, which agree. Depths are the underlined numbers on the map, in metres. Labels in metres at line ends are the penetration printed on the map. A dot on the map is drawn as a jump to the nearest line; the jump from the upper loop towards the line east of the Muknal Siphon is the least certain. In the west one line passes under another, which the map marks as underlying passage with two arrows. The drawing shows a T at the upper arrow, but the scan does not show whether the lines join there or only cross. Mini Dome has a dot and a short stroke on the map and is only a label here. South Vault is called South Fault on the QRSS survey.",
+ "notes": "Traced from the Jailhouse cave lines map by Dave Marlow (survey and cartography, February 2020, 6015 m surveyed; published by cave-ha.com). It credits J. Coke, L. Conlin, B. Phillips, C. Sutton, C. Weber and T. Young as the main explorers of the Muknal Remote Siphon. The map shows the major passages for navigation and not the entire system. It has no north arrow: north was checked against the QRSS survey Muknal Remote Siphon by James G. Coke IV (2001, AMCS Activities Newsletter 26), whose sheet has magnetic north (2001) up; the two agree to within about 2 degrees. The scale bar in the scan is about 8 % off, so the scale (0.75 m per pixel) comes from the surveyed length, the penetrations printed on the map and the QRSS survey, which agree. Depths are the underlined numbers on the map, in metres. Labels in metres at line ends are the penetration printed on the map. A dot on the map is drawn as a jump to the nearest line; the jump from the upper loop towards the line east of the Muknal Siphon is the least certain. In the west one line passes under another, which the map marks as underlying passage with two arrows. The drawing shows a T at the upper arrow, but the scan does not show whether the lines join there or only cross. Mini Dome has a dot and a short stroke on the map and is only a label here. South Vault is called South Fault on the QRSS survey. The two skeletons are where the pointers end on an aerial map of the Naranjal system, fitted to this map; they are finding places, right to about 30 m, and not on a line.",
  "origin": {
   "lat": 20.18832,
   "lon": -87.48985
@@ -7289,9 +7315,15 @@
  "id": "mex-jailhouse-1",
  "site_id": "mex-jailhouse",
  "sort": 0,
- "revision": 1,
+ "revision": 2,
  "updated_at": "2026-12-31T12:00:00+00:00",
  "changelog": [
+  {
+   "revision": 2,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The finding places of the two skeletons added"
+  },
   {
    "revision": 1,
    "date": "2026-12-31",
