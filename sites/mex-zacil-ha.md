@@ -19,12 +19,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: The upstream end of Sistema Aktun Ha, two hundred metres up the road from Car Wash and connected
-  to it along the main line.
+summary: A cenote on the highway from Tulum to Cobá, about 200 m west of Car Wash and on the same cave
+  line.
 default_map: drawn:mex-zacil-ha-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Cave Ha, Carwash Cenote — https://cave-ha.com/2024/05/04/carwash-cenote/
+- Survey of 1988 to 1990 by Coke, de Groot and Young, source of the drawn map
 geo_source: OSM node/4694441902
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source and the survey, the platform and the zip line removed as
+    unconfirmed
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -39,7 +48,8 @@ changelog:
   note: Imported from the personal log
 ---
 
-Zacil Ha is a small developed cenote on the Tulum–Cobá road (QR 109), with a swimming platform and a
-zip line. Behind the pool it is the **upstream end of Sistema Aktun Ha**, and the main line runs
-from here through to the **Car Wash** entrance about 200 m away. The traverse between the two
-entrances is the main cave dive from this site.
+Zacil Ha is on the highway from Tulum to Cobá, about 200 m west of Car Wash. Cave divers know it as
+Luke's Hope, an opening on the upstream main line of Car Wash.
+
+From here the line runs west to the Crystal Palace and the Room of Tears with its basement, and
+north to Adriana's Room and the Cell Block. To the east it leads back to Car Wash.

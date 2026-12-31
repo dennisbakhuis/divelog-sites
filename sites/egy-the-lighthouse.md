@@ -14,25 +14,25 @@ lon: 34.51972
 location_visibility: exact
 water: salt
 halocline: false
-summary: Dahab's house reef and the town's training ground — a beach in the middle of Masbat with a wall
-  fifty metres off it.
+summary: A shore dive in the town of Dahab, over gravel and seagrass to the reef.
 default_map: drawn:egy-the-lighthouse-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikivoyage, Dahab — https://en.wikivoyage.org/wiki/Dahab
 geo_source: web lookup (map GPS row appears swapped with Mashraba)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from a named source, the distance to the wall and the remark on why Dahab became
+    a diving town removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-The Lighthouse is in the town, at the north end of the Masbat waterfront, and it is where much of
-Dahab's diving activity takes place: open-water courses, night dives, freediving, equipment checks.
-There is a shallow sandy bay with some coral in it for training, and then, about **fifty metres**
-out, the reef edge and a **wall**.
-
-That combination — a proper wall reachable directly from the waterfront — is a large part of the
-reason Dahab became a diving town. The wall carries the usual Gulf of Aqaba life: hard coral on the
-shoulder, gorgonians deeper, glassfish in the overhangs, and a wide diversity of fish.
+The Lighthouse is a shore dive in the town of Dahab. From the shore the gravel deepens into a
+seagrass meadow, where turtles or seahorses may be seen. A metal statue of an elephant at 18 m marks
+where to turn north onto the coral reef.

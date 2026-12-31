@@ -20,15 +20,22 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: One of the two places where the river Ouysse comes back out of the causse below Rocamadour, after
-  disappearing underground kilometres upstream.
+summary: The spring where the underground river Ouysse comes out below Rocamadour, a large passage that
+  starts at about 30 m and slowly gets shallower.
 default_map: drawn:fra-cabouy-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Tourisme Occitanie, Gouffres de Cabouy et Saint-Sauveur — https://www.tourisme-occitanie.com/fr/fiche/patrimoine-naturel/gouffres-de-cabouy-et-saint-sauveur-rocamadour_TFOPNAMIP0460000009/
+- Hidden River Project survey of the Ouysse (T. Schnitter, 2014 to 2023), source of the drawn map
 geo_source: Published survey GPS; the old point (OSM way/590744859) was 140 m north
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, flow and the 1.2 km to Saint-Sauveur removed as unconfirmed, Pou
+    Meyssens added from the survey
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -43,11 +50,9 @@ changelog:
   note: Imported from the personal log
 ---
 
-The **Ouysse** is a river that spends most of its life underground. It sinks on the Causse de Gramat
-east of Rocamadour and comes back up in two places at the foot of the plateau: here at **Cabouy**,
-and 1.2 km west at the **Gouffre Saint-Sauveur**. **Font del Truffe**, further north-east, belongs
-to the same basin.
+The Gouffre de Cabouy is the spring of the Ouysse, a river that runs underground and comes out here,
+below Rocamadour. The spring of Saint-Sauveur, about 1 km to the west, feeds the same river.
 
-Cabouy is a deep pool at the edge of a field, and it is the main diving entrance to the Ouysse
-system. The passage runs back under the causse with substantial flow — this is a resurgence, so
-divers swim in against the current and are carried out by it on the way back.
+The cave is large. The passage is about 30 m deep near the pool and gets gradually shallower further
+in. At 782 m from the entrance a second opening, the Gouffre de Pou Meyssens, reaches the same
+passage.

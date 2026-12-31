@@ -14,11 +14,20 @@ lon: 33.88061
 location_visibility: exact
 water: salt
 halocline: false
-summary: The reef at the eastern edge of the Strait of Gubal whose northern side holds the Kingston; this entry covers the reef rather than the wreck.
+summary: A reef in the Strait of Gubal, also called Shag Rock, with the wreck of the Kingston at its south-west
+  corner.
 default_map: drawn:egy-shag-island-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Red Sea Wreck Project, Kingston — https://www.redseawreckproject.com/dive-sites/k-red-sea-wreck-diving-database/kingston/
 geo_source: OSM way/882845837
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: 'Text rewritten: the Kingston lies at the south-west corner, not on the north side, and the distances
+    and the depth of the plateau removed as unconfirmed'
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -29,9 +38,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-Shag Rock, sometimes listed as Shag Island, sits about five miles south of Sha'ab Ali and six from
-the *Thistlegorm*. It is a large reef with a sandy plateau at 8–10 m and a permanent mooring, and
-on its northern side at about 15 m lies the **Kingston**, wrecked there in 1881.
-
-This entry covers the reef; the wreck has its own file at
-`egy-kingston-shag-rock.md`.
+Shag Rock, also listed as Shag Island, is a reef in the Strait of Gubal. The wreck of the Kingston,
+lost in 1881, stands at the foot of its south-west corner. The reef itself is dived as a drift.

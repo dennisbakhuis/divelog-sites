@@ -12,14 +12,20 @@ lon: 34.43355
 location_visibility: exact
 water: salt
 halocline: false
-summary: The far southern site, reachable only by boat, jeep or camel — which is why it is the least damaged
-  reef on the Dahab coast and the only one with a genuinely serious deep side.
+summary: A reef wall about 15 km south of Dahab without a road to it, reached by boat or by 4x4 and camel.
 default_map: drawn:egy-gabr-el-bint-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Circle Divers, Gabr el Bint — https://circledivers.com/diving-in-dahab/dive-sites/gabr-el-bint
+- Dive Site Directory, Gabr el Bint — https://divesitedirectory.co.uk/dive_site_red_sea_dahab_reef_gabr_el_bint.html
 geo_source: Published dive-site coordinates
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the comparison with other reefs and the depths of the north side removed as unconfirmed,
+    sources added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -30,12 +36,8 @@ changelog:
   note: Imported from the personal log
 ---
 
-Gabr el Bint — *the girl's grave* — lies well south of Dahab with no road to it. It is reached by
-boat, by 4×4 over the desert, or on a camel, and the hour or two that takes is the reason the coral
-is in the condition it is. It is dived far less than anywhere else on the coast and it shows.
+Gabr el Bint means the grave of the girl. It lies about 15 km south of Dahab and there is no road to
+it. Divers come by boat, or over land by 4x4 and camel.
 
-The site has two distinct halves. The **south** side, which divers call the dark side, is a steep
-wall dropping to 60 m and beyond, cut by chasms, sandy ravines, caves and overhangs — a serious
-piece of water, and the one place on this coast other than the Blue Hole where depth can get away
-from a diver. The **north** side is shallower and far more colourful: a forest of gorgonians among
-massive fallen boulders, generally worked at 20–25 m.
+The wall is cut by chasms, ravines and overhangs and drops to about 60 m. Most dives stay above 30
+m.

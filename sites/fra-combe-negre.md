@@ -14,15 +14,22 @@ lon: 1.490461
 location_visibility: exact
 water: fresh
 halocline: false
-summary: An independent resurgence into the Dordogne near Souillac — narrow passages, short siphons, and
-  two namesakes nearby that have caught out more than one map.
+summary: A spring in a backwater of the Dordogne near Souillac, with a row of sumps and dry passages behind
+  it.
 default_map: drawn:fra-combe-negre-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Survey plan of 1996 by B. Gauche, J.-C. Collette and H. Jambert, published by Plongée Souterraine FFS,
+  source of the drawn map
 geo_source: Published GPS coordinates
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the survey on the drawn map, the namesakes and the story of the old position
+    removed
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -37,11 +44,6 @@ changelog:
   note: Imported from the personal log
 ---
 
-An independent resurgence into the Dordogne at **Pinsac**, near Souillac, with no named system:
-narrow passages and short siphons rather than a big flooded trunk.
-
-The name is easily confused. There is a **Grotte de Combe Nègre** at Montbrun, 40 km away; there is
-a locality called **La Combe Nègre** at Sauliac-sur-Célé; and there is another near Payrignac,
-21 km away. The dive site is the **Source de Combe Nègre de Lanzac** at Pinsac, confirmed
-independently by published GPS coordinates and by the Spéléo Club de Souillac's own videos of the
-site.
+The Source de Combe Nègre comes out in a backwater of the Dordogne near Souillac. Behind the
+entrance sumps is a chamber, and after it the main sump of 478 m. Then follow a dry passage and a
+last sump. The survey plan is from 1996.

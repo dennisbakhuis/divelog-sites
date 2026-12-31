@@ -12,14 +12,21 @@ lon: 34.539183
 location_visibility: exact
 water: salt
 halocline: false
-summary: The classic Dahab traverse — drop into a chimney in the reef flat, come out of it at 27 m onto
-  an open wall, and drift south to the Blue Hole.
+summary: A shore dive north of Dahab that goes down a chimney in the reef and then south along the wall
+  to the Blue Hole.
 default_map: drawn:egy-el-bells-blue-hole-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikipedia, Blue Hole (Red Sea) — https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)
+- Lonely Planet, Bells — https://www.lonelyplanet.com/points-of-interest/bells/1453577
 geo_source: Published dive-site coordinates (entry at El Bells)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, exit depth of the chimney now 27 m as the source gives, distance to the Blue Hole
+    and width of the chimney removed, sources added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -30,15 +37,8 @@ changelog:
   note: Imported from the personal log
 ---
 
-**El Bells** is a narrow vertical chimney cut through the reef about 500 m north of the Blue Hole.
-Divers walk in off the shore, fin out a few metres, and descend into a shaft barely wider than a
-diver with gear on. It runs from about 3 m down to **27 m**, where it opens abruptly out of the
-side of the cliff into blue water with the wall dropping away beneath. The transition from a stone
-tube to unlimited open water is the whole point of the site.
+The Bells is a chimney in the reef a little north of the Blue Hole. Divers go down through it and
+come out on a ledge at about 27 m. From there they swim south along the wall, to the saddle at about
+7 m that leads into the Blue Hole.
 
-From there the route turns left and drifts south along the wall — big gorgonians, a shallow ledge
-of coral on the way — until the wall breaks and the dive comes over the **saddle** into the Blue
-Hole and exits on the beach.
-
-The traverse is one dive. Unlike the Arch route at the Blue Hole, it spends its deepest part at
-the very beginning and gets progressively shallower.
+At the bottom of the Bells is a small arch at 26 m, which is not the Arch of the Blue Hole.

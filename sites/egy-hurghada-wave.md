@@ -12,14 +12,17 @@ lon: 33.84749
 location_visibility: exact
 water: salt
 halocline: false
-summary: An unresolved entry. "Wave" is almost certainly the name of the boat rather than the site; the
-  position is a best guess at the El Mina wreck.
+summary: A dive site off Hurghada of which the name is not certain. Position approximate.
 default_map: drawn:egy-hurghada-wave-1
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: El Mina wreck, Hurghada (OSM); approximate
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the story of the El Mina wreck removed as it is not certain that this is the site
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -30,11 +33,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-This entry is a placeholder and is flagged as such.
-
-There is no dive site called *Wave* at Hurghada. The name is much more likely to be that of a boat
-than of a location, as happens when a dive is logged by vessel rather than by site.
-
-The position is set on the **El Mina** — an Egyptian minesweeper sunk by Israeli aircraft in 1970,
-lying just outside Hurghada harbour at about **30 m**, which is the standard final dive for boats
-coming back into Hurghada. The location should be treated as unconfirmed.
+A dive site off Hurghada, dived from a boat. The name is not certain and the position is
+approximate.

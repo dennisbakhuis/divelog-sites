@@ -12,18 +12,31 @@ lon: 4.392444
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A clay pit on the northern edge of Antwerp, sixteen metres deep, squeezed between the city and
-  the port.
+summary: A pond in the Muisbroek domain on the north side of Antwerp, about 18 m deep, with diving in
+  the western half.
 default_map: drawn:bel-put-van-ekeren-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikmagazine, Put van Ekeren — https://www.fsfotografie.be/uploads/1/3/0/8/13082086/dmz11_004_009_put_van_ekeren_yv.pdf
 geo_source: drawn map origin, 2026-09-30 (previous point OSM way/4323234 was 342 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, origin as water supply for locomotives added, clay pit removed
+    as unconfirmed, depth 18 m as on the drawn map
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-The **Put van Ekeren** is a flooded pit on the northern edge of Antwerp, in the strip of land
-between the city and the container terminals. Sixteen metres deep, fresh water, and run as a diving
-and recreation water.
+The Put van Ekeren is a pond in the Muisbroek domain, on the north side of Antwerp. It was dug as a
+water supply for steam locomotives and was 7 to 9 m deep. When the A12 motorway was built it was dug
+out deeper. The deepest point is now about 18 m.
+
+Since 1997 the diving association AVOS has had an agreement with the city of Antwerp for diving in
+the western half. Diving is not allowed in the eastern half. The main entry is by the jetty and the
+beach, and there is a separate entry for wheelchair users. Under water are guide lines, amphorae and
+a group of statues called Buddy.

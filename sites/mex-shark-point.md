@@ -12,15 +12,20 @@ lon: -87.062164
 location_visibility: exact
 water: salt
 halocline: false
-summary: Thirty metres down on the sand off Playa, in winter, with female bull sharks that come here to
-  spend the season.
+summary: The sand off Playa del Carmen where pregnant bull sharks gather from November to March.
 default_map: drawn:mex-shark-point-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- X-Ray Mag, Bull sharks of Playa del Carmen — https://xray-mag.com/content/bull-sharks-playa-del-carmen
+- Scuba Diver Life, Say no to bull shark dives in Playa del Carmen — https://scubadiverlife.com/say-no-bull-shark-dives-playa-del-carmen
 geo_source: drawn map origin, 2026-09-30 (previous point off Playa del Carmen, approximate, was 1093 m
   off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the reasons why the sharks come here removed as unconfirmed, sources added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -31,12 +36,9 @@ changelog:
   note: Imported from the personal log
 ---
 
-Between **November and March**, pregnant female **bull sharks** gather on the sand flats at 25–30 m
-off Playa del Carmen. Why they choose this stretch is not fully settled — warm water, the fresh
-groundwater discharging along the coast from the cenote systems, and proximity to pupping grounds
-are all part of it — but they return every year, and Playa del Carmen has built a winter dive
-industry on them.
+From November to March a large number of pregnant bull sharks come to the coast off Playa del
+Carmen. They stay until February or March. Divers kneel on the sand in the current to watch them.
+The mooring is about 1.2 km off the beach, south of the ferry pier.
 
-The dives are done kneeling on the sand, in current, with a guide managing the animals. Whether the
-sharks are baited is disputed locally: some operators feed them and some do not, and those that do
-not argue that feeding changes the sharks' behaviour for everybody.
+Feeding the sharks is a contested subject in Playa del Carmen. Some dive centres feed them and
+others are against it.

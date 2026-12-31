@@ -14,27 +14,28 @@ lon: 6.096266
 location_visibility: exact
 water: salt
 halocline: false
-summary: A rocky drop-off with a seagrass flat above it, dived by boat from Giens — and probably spelled
-  "wheat cove" rather than "blue cove".
+summary: A rocky drop-off with a seagrass flat at the tip of the Giens peninsula, from 14 m to about 40
+  m deep.
 default_map: drawn:fra-l-anse-au-bleu-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Var tourist board (Provence Méditerranée), dive site sheet, source of the drawn map
 geo_source: drawn map origin, 2026-09-30 (previous point Presqu'ile de Giens, OSM; region anchor, approximate
   was 255 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, drop-off to about 40 m as on the site sheet, the facts about seagrass and the
+    story of the name removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-A rocky drop-off running from about **14 m to 26 m**, with a **Posidonia** seagrass flat on the
-shoulder above it, dived by boat out of Giens.
-
-The name is sometimes written *L'Anse au Bleu* — blue cove — but the name on the charts is
-**L'Anse au Blé**, wheat cove, which is how it is recorded here.
-
-The *Posidonia oceanica* meadow is significant. It is a flowering plant rather than a seaweed,
-endemic to the Mediterranean, it grows a few centimetres a year, and the mats it builds can be
-thousands of years old. It is also the nursery for most of what lives on the rock next to it.
+L'Anse au Blé is on the west side of the Pointe d'Escampobariou, at the tip of the Giens peninsula.
+Boats moor on a buoy close to the cliff. A rocky slope runs along the cliff, with a flat of
+Posidonia seagrass on the shoulder. The drop-off goes from 14 m to about 40 m. There is a lot of
+life along the rocks, octopuses among it.

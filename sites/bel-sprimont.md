@@ -19,17 +19,28 @@ lon: 5.648347
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A flooded limestone quarry at Sprimont, five kilometres from La Gombe, run as a dive site.
+summary: A flooded quarry at Sprimont in the province of Liège, with a cable along sunken objects and
+  depths to about 24 m.
 default_map: drawn:bel-sprimont-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, Sprimont — https://www.duikersgids.nl/en/sprimont
 geo_source: drawn map origin, 2026-09-30 (previous point OSM way/116473113 was 2889 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, objects and depths from the drawn map, the distance to La Gombe and the kind of
+    rock removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-The **Carrière de Lillé** at Sprimont, five kilometres from La Gombe and cut into the same
-Carboniferous limestone. Flooded, run as a dive site, platforms and lines and sunken objects at
-known depths.
+The Carrière de Lillé is a flooded quarry at Sprimont, in the province of Liège. A cable runs from
+the platform to the east end. Along the route are a skeleton, a statue of the Virgin, a bicycle, a
+rowing boat and two fir trees. The depth marks on the dive map go to 24 m.
+
+Carp, roach, pike and sturgeon live in the quarry. Visibility is poor after rain.

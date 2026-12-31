@@ -12,28 +12,33 @@ lon: 18.308979
 location_visibility: exact
 water: salt
 halocline: false
-summary: A pinnacle off Duiker Island in Hout Bay, rising out of cold Atlantic water into a canopy of
-  sea bamboo.
+summary: The top of a big granite tor that sticks out of the water about 5.5 km from Hout Bay harbour,
+  with a swim-through under the rock.
 default_map: drawn:zaf-vulcan-rock-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikivoyage, Diving the Cape Peninsula — Vulcan Rock — https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Vulcan_Rock
 geo_source: drawn map origin, 2026-09-30 (previous point Duiker Island, Hout Bay, OSM way/32073214; approximate
   was 1839 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: 'Text rewritten from a named source: the rock reaches above the water and goes down to at least
+    27 m, and the kelp canopy, the seals and the list of fish removed as not in the source'
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Vulcan Rock** is a granite pinnacle off **Duiker Island** at the mouth of Hout Bay, rising from
-about 34 m to within a few metres of the surface. Because the top is shallow it grows a full canopy
-of ***Ecklonia maxima*** — sea bamboo — and the dive is largely spent moving through a kelp forest
-with the rock walls dropping away underneath it.
+Vulcan Rock is the highest point of a large granite reef in the outer part of Hout Bay, on the
+Atlantic side of the Cape Peninsula. The rock is the top of a very big granite tor and reaches above
+the water. The bedrock goes down to at least 27 m, and there is a lot to see between 10 and 20 m.
 
-The water is Benguela-cold, low teens, and rich with it: the rock is covered in soft corals,
-anemones and nudibranchs, with red roman and hottentot in the kelp.
+Directly under the rock is a swim-through with its bottom at 18 m. There is some kelp on the tops
+down to about 15 m.
 
-Duiker Island itself holds a large colony of **Cape fur seals**, and the seals come out to the
-pinnacle.
+The site is cold and fairly deep, and a dry suit is recommended. It can only be reached by boat,
+about 5.5 km from Hout Bay harbour.

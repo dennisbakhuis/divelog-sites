@@ -14,14 +14,19 @@ lon: 34.45725
 location_visibility: exact
 water: salt
 halocline: false
-summary: Three natural basins in the reef plate, three or four metres deep, that you cross to reach the
-  drop-off beyond.
+summary: A shore dive in Wadi Qnai, south of Dahab, with a coral garden beyond the pools.
 default_map: drawn:egy-three-pools-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikivoyage, Dahab — https://en.wikivoyage.org/wiki/Dahab
 geo_source: Published dive-site coordinates
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, depth of the pools and the remarks on students and safety stops removed as unconfirmed,
+    source added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -32,10 +37,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-Named for exactly what it is: the reef flat here has **three natural pools** worn into it at a
-depth of three to four metres, connected by shallow channels. Divers walk in, cross the pools, and
-go out over the reef edge to the wall beyond.
-
-The pools make the site suitable for a wide range of users — snorkellers and students stay in
-them, divers pass through on the way to the drop-off, and at the end of a dive they serve as a
-**five-metre safety stop** with a sand floor and marine life to look at.
+Three Pools is one of the shore dives in Wadi Qnai, south of Dahab, next to Moray Garden. Beyond the
+pools is a coral garden.

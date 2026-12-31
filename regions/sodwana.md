@@ -6,20 +6,12 @@ waters:
 - Indian Ocean
 ---
 
-Sodwana Bay is on the KwaZulu-Natal coast north of St Lucia, inside the **iSimangaliso Wetland
-Park**, a UNESCO World Heritage site, and the Maputaland Marine Protected Area. Its reefs are the
-**southernmost coral reefs in Africa** — the warm Agulhas Current running down the coast carries
-tropical larvae far enough south to keep them alive at a latitude where coral has no business
-growing.
+Sodwana Bay is on the north coast of KwaZulu-Natal in South Africa. It lies in the iSimangaliso
+Marine Protected Area, and it is the only place for recreational diving along that park's coast.
+Divers need a permit.
 
-The reef complex runs about 50 km offshore and parallel to the beach, and the sites are named for
-how far up the coast they are from the launch: Quarter Mile, Two-Mile, Five-Mile, Seven-Mile,
-Nine-Mile. **Two-Mile Reef** is the largest and the one almost everybody dives.
+The reefs carry the names Quarter Mile, Two-Mile, Four and Five Mile, Seven Mile and Nine Mile.
+Two-Mile Reef is the most popular, with depths from 9 m to over 30 m at the outer edge.
 
-There is no harbour. Boats are rigid inflatables driven straight off the sand and through the surf
-line, which is the part of the day people remember.
-
-In November 2000 a resident population of **coelacanths** was found in the submarine canyons off
-Sodwana, at the edge of the continental shelf — the first ever seen alive in South African waters,
-and far from the Comoros where they were thought to live. They are at 100 m plus and
-need trimix.
+Coelacanths live in the deep canyons off the bay. Divers first documented them here in 2000. A dive
+to them takes a special permit and trimix training for depths of over 100 m.

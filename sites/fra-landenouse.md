@@ -18,14 +18,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: An independent resurgence into the Lot below Cajarc with no named system behind it — 2 134 m surveyed and 122 m deep.
+summary: A spring near Cajarc with one flooded passage, surveyed for 2134 m and 123 m deep at its deepest.
 default_map: drawn:fra-landenouse-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- The Hidden River Project, survey of Source de Landenouse (2021 to 2024, drawn by T. Schnitter), source
+  of the drawn map
 geo_source: GPS on the 2021-2024 survey of Source de Landenouse
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, depth 123 m as on the survey, the distance to Cajarc and the road number removed
+    as unconfirmed
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -40,11 +47,10 @@ changelog:
   note: Imported from the personal log
 ---
 
-Landenouse rises into the Lot about 2 km from **Cajarc**, below the D662. It belongs to no named
-system: it is a resurgence of the causse in its own right, and it has not yet been connected to
-any other cave.
+The Source de Landenouse lies near Cajarc in the valley of the Lot. The entrance is a walled pool at
+the foot of a wall of about 7 m, with a ladder down to the water. At low water the ladder is a climb
+of a good 5 m.
 
-As of 2024 it has **2 134 m** of surveyed passage and reaches **122 m** deep. The shallow entrance
-section lies at about **19–23 m**.
-
-The stored position is the GPS from the 2021–2024 cave survey.
+The cave drops quickly to about 13 m and goes on irregularly to 22 m. Near the bend at 370 m is a
+vertical zigzag that divers call the screwdriver. The single passage has been surveyed for 2134 m
+and reaches 123 m at around 1400 m from the pool. The survey was made from 2021 to 2024.

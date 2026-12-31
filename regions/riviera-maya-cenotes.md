@@ -6,26 +6,14 @@ waters:
 - Yucatán aquifer
 ---
 
-The Yucatán peninsula is a slab of young, porous limestone with no rivers on it at all. Rain sinks
-straight through, and over the last few million years — repeatedly drowned and drained as sea level
-rose and fell through the ice ages — it has dissolved the largest surveyed underwater cave systems
-on Earth beneath the coastal strip between Playa del Carmen and Tulum.
+The coast of Quintana Roo between Playa del Carmen and Tulum lies on limestone with long flooded
+caves under it. A cenote is a place where the roof of a cave has fallen in, so that the water can be
+reached.
 
-A *cenote* (from Yucatec Maya *dzonot*) is simply a place where the roof has fallen in and you can
-get at the water. They were the peninsula's only water supply, which is why Maya settlement follows
-them, and why so many hold pottery, bones and — in the Tulum caves — some of the oldest human
-remains in the Americas.
+In many of these caves fresh water lies on top of salt water. The boundary between the two is the
+halocline. It is at about 16 m at Corazón del Paraíso, at about 18 m at Mayan Blue and Naharón, and
+at 21 m at Car Wash.
 
-Two features define the diving. The first is the **halocline**: fresh rainwater floats on salt
-water pushed inland from the sea, and the boundary between them is a shimmering, oily-looking layer
-that blurs everything until you pass through it. Depth of the halocline is a fingerprint of each
-cave — 16 m at Corazón, 19 m at Tortuga. The second is decoration: because these passages were dry
-caves during the glacial low stands, they are full of stalactites, stalagmites, columns and
-helictites that only form in air.
-
-Systems get connected, and then renamed. **Sistema Sac Actun** absorbed Nohoch Nah Chich in 2007
-and Dos Ojos in January 2018, at which point it became the longest underwater cave in the world at
-over 370 km. **Sistema Ox Bel Ha**, further south, is the
-other giant.
-
-The individual site files give each cenote's system, surveyed length, depth and what is in it.
+The two longest systems are Sistema Ox Bel Ha, south of Tulum, and Sistema Sac Actun. Nohoch Nah
+Chich was connected to Sac Actun on 25 January 2007 and Dos Ojos in 2018. In January 2023 Ox Bel Ha
+was the longest known underwater cave and Sac Actun the second.

@@ -12,13 +12,17 @@ lon: 34.462583
 location_visibility: exact
 water: salt
 halocline: false
-summary: The house reef in front of the Happy Life Village south of Dahab, whose beach is also the entry for Golden Blocks.
+summary: The house reef in front of the Happy Life Village south of Dahab, next to Golden Blocks.
 default_map: drawn:egy-housereef-happy-life-1
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point OSM way/41848765 was 556 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, distance to Mashraba and the general remarks on house reefs removed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -29,9 +33,8 @@ changelog:
   note: Imported from the personal log
 ---
 
-The **Happy Life Village** sits on the coast about 5 km south of Mashraba, and its beach is the
-entry for Golden Blocks. Like every hotel on that coast it has a piece of reef in front of it: the
-entry goes straight out from the shore, over the reef flat, and the wall is right there.
+The house reef lies in front of the Happy Life Village, south of Dahab and next to Golden Blocks. It
+is dived from the beach, also at night.
 
-That easy access makes it the typical house reef — used for check dives, shakedowns after a gear
-change and an easy last dive before flying, with the wall below for deeper dives.
+A giant moray lived on the reef in 2008. At night there were hermit crabs, lionfish and sleeping
+trumpetfish.

@@ -12,37 +12,31 @@ lon: 33.92902
 location_visibility: exact
 water: salt
 halocline: false
-summary: The fourth Abu Nuhas wreck, loaded with Italian floor tiles, whose identity is disputed between the Chrisoula K and the Marcus.
+summary: The tile wreck on Abu Nuhas, which most dive guides call the Chrisoula K and some researchers
+  the Marcus.
 default_map: drawn:egy-the-marcus-1
 sources:
 - Red Sea Diving, Abu Nuhas — https://redsea-diving.com/abu-nuhas/
+- First-hand observation (Dennis Bakhuis)
 verified: web
 geo_source: sadko-safarifleet.com; 25 m from the Chrisoula K in OSM
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: 'Text rewritten from the named source: the story of the engine number, the builder and the loss
+    of the Marcus in 1978 removed as not in the source'
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-## The identity problem
+Most dive guides call this wreck the Chrisoula K, a Greek freighter of 98 m that sank on 31 August
+1981 with Italian floor tiles for Jeddah. Some researchers believe that the wreck is in fact the
+Marcus.
 
-Most dive guides call this the **Chrisoula K**: built at Lübeck in 1954 as the *Dora Oldendorf*,
-98 m, 3 720 tons, lost on Abu Nuhas on 31 August 1981 carrying 3 700 tonnes of Italian tiles to
-Jeddah.
-
-There is a decent case that it is not. A second tile carrier, the **Marcus**, went onto the same
-reef in May 1978 with the same cargo, and the physical evidence on the wreck points her way: the
-state of the bow, the position of the anchor chain, and — the detail that is hard to argue with —
-the **serial number on the engine**, which belongs to the *Marcus*. The most likely reading is that
-the *Chrisoula K* struck, came off and sank elsewhere, and that the ship lying here under her name
-is the *Marcus*.
-
-OpenStreetMap carries it as the Chrisoula K.
-
-## The dive
-
-Whoever she is, she lies bow-first into the reef with her stern down the slope, 4 m to 27 m. The
-hold is full of stacked, palletised floor tiles, still in courses, which is an oddly domestic thing
-to find 25 m down. The engine room is open and large.
+The bow lies at about 3 m and the stern with the propeller at about 26 m. The holds are full of
+stacked tiles that say "made in Italy". The engine room is tight and silty. There is also a galley
+with a big stove and a workshop with a lathe and a pillar drill.

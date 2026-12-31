@@ -12,15 +12,21 @@ lon: 6.273933
 location_visibility: exact
 water: salt
 halocline: false
-summary: Sunk by a drifting mine in November 1945 — six months after the war ended — while bringing wine
-  home from Algeria. The only ship her company still owned.
+summary: A cargo ship of 78 m that hit a drifting mine in November 1945 with a cargo of wine, and lies
+  between 35 and 51 m off Porquerolles.
 default_map: drawn:fra-le-donator-1
 sources:
 - Wikipédia, Donator — https://fr.wikipedia.org/wiki/Donator
+- Parc national de Port-Cros, site sheet of the Donator, source of the drawn map
 geo_source: drawn map origin, 2026-09-30 (previous point Porquerolles, OSM; island anchor, the wreck lies
   off the south-east, approximate was 5884 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, renamed Petite Terre in 1933 and Prosper Schiaffino in 1939,
+    the other ships of the company removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -29,22 +35,17 @@ changelog:
 
 ## The ship
 
-Built at Bergen in **1931** as the *Donator*. In 1933 the **Compagnie Algérienne de Navigation pour
-l'Afrique du Nord** — the Schiaffino company — bought her and renamed her *Prosper Schiaffino*,
-after a member of the family, as was their habit.
-
-The company lost every one of its ships during the Second World War. The *Donator* was the only
-survivor.
+The Donator was built at Bergen in Norway in 1931. She was renamed Petite Terre in October 1933 and
+Prosper Schiaffino in June 1939, and belonged to the Schiaffino company when she sank. She was 78 m
+long and 12 m wide.
 
 ## The sinking
 
-On **10 November 1945**, six months after the fighting in Europe stopped, she was on her way back
-from Algeria with a cargo of **wine**, having taken out dried vegetables and potatoes. At 13:15, in
-the channel between Port-Cros and Porquerolles, she hit a **drifting mine**. It nearly cut her in
-two and she went down before the boats could be launched. **Five men died.**
+On 10 November 1945 she was carrying wine from Algeria. At 13:15 she hit a drifting mine between
+Port-Cros and Porquerolles. The mine nearly split the ship in two, and five people died.
 
-## The dive
+## The wreck
 
-She sits upright on the sand between **35 and 52 m**, and she is one of the most highly regarded
-wrecks in the Mediterranean — big, intact enough to be legible, and deep enough to be a proper
-undertaking. Current here can be strong.
+The wreck stands upright on flat sand, between 35 and 51 m. The forward hold was torn open by the
+mine, and the bow has come loose and leans to port. The aft holds have the wine tanks. The aft mast
+fell in 1999. On the stern castle is an iron steering wheel.

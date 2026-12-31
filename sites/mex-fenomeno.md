@@ -20,15 +20,22 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A half-collapsed sinkhole with a derelict bridge over it, a Maya vase on the left-hand line and
-  giant ground-sloth bones in a pit on the right.
+summary: A half-collapsed sinkhole at the end of a jungle track, with an ancient vase and a pit with giant
+  sloth bones along the line.
 default_map: drawn:mex-fenomeno-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Cave Ha, Cenote Pedrin Fenomeno — https://cave-ha.com/2024/05/27/cenote-pedrin-fenomeno/
+- OnlyCenotes maps of Cenote Fenomeno (2024), source of the drawn map
 geo_source: Published cenote coordinates
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, White River at 701 m as on the survey map and not at 1200
+    m, the 1600 m of line removed as unconfirmed
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -43,13 +50,17 @@ changelog:
   note: Imported from the personal log
 ---
 
-Fenomeno is reached from the 54 km mark on the Cancún–Tulum federal road, then about 8 km of dirt
-track into the jungle. The entrance is a half-collapsed sinkhole with a **dilapidated bridge**
-across it, which is also the clearest landmark on the track.
+## Getting there
 
-The permanent line drops to 10 m and runs about **1 600 m**. Two features on it stand out: an
-**ancient vase** on the left-hand passage, and the bones of a **megatherium** — a giant ground sloth
-— lying in a 17 m pit off the right-hand passage. Both lie where they fell, in a cave that was dry
-at the time.
+The turn-off is at kilometre 54 from Playa del Carmen on the road from Cancún to Tulum. From there a
+potholed dirt road of 8 km leads into the jungle. The entrance is a half-collapsed sinkhole with a
+pond of 2 to 3 m deep. There is a dilapidated bridge, and the stairs have collapsed.
 
-The cave connects to **La Concha** on the left and reaches **White River** at about 1 200 m.
+## The cave
+
+The permanent line goes down to 10 m and stays there. On the way in there is an ancient vase on the
+left, and on the right a pit of 17 m deep with the bones of a giant sloth. On the survey map of 2024
+the upstream line reaches Cenote La Concha at 232 m and Cenote White River at 701 m.
+
+The cave used to be part of the Aktun Hu system, where exploration began in January 2007. Robbie
+Schmittner connected Aktun Hu to the Nohoch Nah Chich part of Sistema Sac Actun on 30 January 2011.

@@ -21,15 +21,22 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: '"Water cave" in Maya, and Car Wash to everyone else, because taxi drivers used to wash their
-  cars in it.'
+summary: A roadside cenote on the highway from Tulum to Cobá, known as Car Wash, with a cave line upstream
+  to Cenote Zacil Ha.
 default_map: drawn:mex-aktun-ha-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Cave Ha, Carwash Cenote — https://cave-ha.com/2024/05/04/carwash-cenote/
+- Survey of 1988 to 1990 by Coke, de Groot and Young, source of the drawn map
 geo_source: OSM way/404630053
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, first explorers and survey lengths added, the meaning of
+    the Maya name removed as unconfirmed
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -40,10 +47,20 @@ changelog:
   note: Imported from the personal log
 ---
 
-*Aktun Ha* is Maya for **water cave**. The other name is more prosaic and more used: the cenote sits
-right beside the Tulum–Cobá road, and for years taxi drivers pulled in and washed their cars in it.
+## The cenote
 
-It is one of the standard **training cenotes**: an open pool with a shallow ledge, a resident
-crocodile in some seasons, and a cavern zone lit well enough to teach in. The cave behind it is the
-downstream end of **Sistema Aktun Ha**, whose upstream entrance is **Zacil Ha**, about 200 m along
-the road and reachable along the main line.
+Cenote Aktun Ha lies next to the highway from Tulum to Cobá. It is known as Car Wash, because taxis
+used to be washed here. The pool is more than 50 m across and about 4 m deep on average. Fish,
+freshwater turtles and one crocodile live in it.
+
+From late October to late March the water is clear. From late March to late October an algae bloom
+makes the top layer cloudy, and divers go below it.
+
+## The cave
+
+The main line runs upstream and gives access to Cenote Zacil Ha, which cave divers call Luke's Hope,
+about 200 m to the west. Rooms along it are the Room of Tears, Adriana's Room, the Cell Block and
+the White Room. Most of the cave is fresh water, and the salt water starts at 21 m.
+
+Parker Turner and Mike Madden were the first explorers. The survey of 1988 to 1990 by Coke, de Groot
+and Young covers 1467 m upstream and 1122 m downstream.

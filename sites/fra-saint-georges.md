@@ -22,15 +22,22 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: Where the underground river of the Gouffre de Padirac comes back to the surface — proved by a
-  dye trace in 1947 that took 114 days to arrive.
+summary: The spring at Montvalent where the river of the Gouffre de Padirac comes back to the surface,
+  as a dye test showed in 1947.
 default_map: drawn:fra-saint-georges-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Le Tribunal du Net, Padirac 1947 — https://www.letribunaldunet.fr/insolite/padirac-1947-fluoresceine-riviere-souterraine-montvalent.html
+- Project Baseline survey of sumps 1 and 2 (S. Clark et al., 2012 to 2014), source of the drawn map
 geo_source: OSM way/298494648
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, date of the dye test added, the 114 days and the details of the
+    show cave removed, the reported ban named with a pointer to the federation
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -41,15 +48,19 @@ changelog:
   note: Imported from the personal log
 ---
 
-The **Gouffre de Padirac** is one of the great show caves of France: a 75 m open shaft into a
-river cave, with boats running along an underground stream since 1899. The river could be seen
-going in, but nobody could prove where it came out.
+## The dye test
 
-In **1947**, **75 kg of fluorescein** was poured into the Lac des Grands Gours, deep inside
-Padirac. The dye appeared at the Fontaine Saint-Georges, on the Dordogne at Montvalent, on
-**14 November** — **114 days** later. That single measurement established the **Système de
-Padirac** and gave the region its first proof of how far and how slowly water moves under a causse.
+The Fontaine Saint-Georges lies on the Dordogne at Montvalent. On 22 July 1947, 75 kg of fluorescein
+was put into the Lac des Grands Gours in the Gouffre de Padirac. The dye came out at the Moulin du
+Lombard on 4 November and here on 14 November. That showed where the river of Padirac comes back to
+the surface. In July 1948 Lavaur dived into the spring and stopped at 30 m.
 
-The fountain itself is the diving entrance to the downstream end of that river.
+## The cave
 
-plongeesout.ffspeleo.fr currently reports diving at Saint-Georges **prohibited pending works**.
+The cave is dark, and apart from the entrance everything is very large. The floor alternates between
+rough solid rock and clay. The first T is at 256 m from the pool, where a line goes up to an air
+bell. The survey of Project Baseline, made from 2012 to 2014, covers sumps 1 and 2 as far as a lake
+at 1535 m.
+
+Diving here has been reported as prohibited until works are done. Check the current situation with
+the French cave diving federation (plongeesout.ffspeleo.fr) before you go.

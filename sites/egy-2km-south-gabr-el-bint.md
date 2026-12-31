@@ -14,15 +14,19 @@ lon: 34.419496
 location_visibility: exact
 water: salt
 halocline: false
-summary: An unnamed stretch of wall two kilometres beyond the southernmost named site on the coast — a
-  boat dropping divers on nothing in particular, which this far south is enough.
+summary: A stretch of reef about 2 km south of Gabr el Bint, south of Dahab, dived from a boat.
 default_map: drawn:egy-2km-south-gabr-el-bint-1
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point 2 km along the coast south of Gabr el Bint, approximate,
   was 794 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, geology of the gulf and the claim that nobody dives here removed
+    as unconfirmed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -33,10 +37,7 @@ changelog:
   note: Imported from the personal log
 ---
 
-Not a named dive site but a position: a point on the wall about two kilometres south of
-**Gabr el Bint**, reached by carrying on past that site on the same boat.
+A point on the reef about 2 km south of Gabr el Bint, south of Dahab. It has no name of its own and
+is dived from a boat. Position approximate.
 
-That works on this coast because the wall is continuous: the Gulf of Aqaba is a flooded transform
-fault and the reef runs unbroken along the fault scarp for tens of kilometres, so any point on it
-is a wall dive. What varies is how many divers have been there, and two kilometres past the last
-named site the answer is close to none.
+In August 2008 much of the coral here was dead.

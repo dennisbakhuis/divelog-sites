@@ -17,15 +17,19 @@ lon: 34.7748
 location_visibility: exact
 water: salt
 halocline: false
-summary: A reef whose top never breaks the surface — a habili — nicknamed Little Elphinstone, usually
-  dived as a relaxed drift.
+summary: A reef off Abu Dabab, north of Marsa Alam, dived from a boat.
 default_map: drawn:egy-habili-neilson-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: Published dive-site coordinates, Shaab El Nabaa (Nelson Reef)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, size, depths, the nickname and the identification with Sha'ab el Nabaa removed
+    from the text as unconfirmed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -36,10 +40,6 @@ changelog:
   note: Imported from the personal log
 ---
 
-Properly **Sha'ab el Nabaa**, known to divers as Nelson Reef and sometimes written Neilson. It is
-a *habili*: the Arabic term for a reef whose crown stays **below** the surface — here just 2–3 m
-down — which makes it invisible from a boat and historically dangerous.
+Habili Neilson is a reef off Abu Dabab, north of Marsa Alam. It is dived from a boat.
 
-The reef runs east–west, with a plateau about 50 m long and a drop-off to roughly 25 m. The hard
-and soft coral cover has earned it the nickname **Little Elphinstone**, after the much bigger and
-more famous reef further north. It is normally dived as an unhurried drift along the plateau edge.
+In 2007 the coral was in good condition, with large schools of glassfish above the reef.

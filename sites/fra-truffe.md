@@ -20,12 +20,22 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A resurgence in the Ouysse basin near Lacave, six kilometres north-east of Rocamadour.
+summary: A spring near Lacave with a tight entrance and a row of short sumps with dry stretches between
+  them.
 default_map: drawn:fra-truffe-1
 verified: web
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Komoot, Font del Truffe — https://www.komoot.com/highlight/4593556
+- Survey of 1974 to 1976 (Verlhac, Dayma and others), published by Plongée Souterraine FFS, source of
+  the drawn map
 geo_source: OSM node/4286676101
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from a dive note and the survey on the drawn map, the show caves of Lacave removed
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -36,5 +46,9 @@ changelog:
   note: Imported from the personal log
 ---
 
-Part of the **Ouysse** basin, 6 km north-east of Rocamadour near **Lacave** — the village better
-known above ground for its show caves, which are in the same limestone.
+Font del Truffe is about 6 km north-east of Rocamadour, near Lacave. The entrance is a milky, dark
+pool with a tight hole, and a chamber behind it. After about 30 m the water clears up.
+
+Sump 1 ends in a pool where divers take their kit off and climb out. From there it is a walk to sump
+2, which is narrower and more irregular. The survey of 1974 to 1976 shows four sumps and a dry river
+passage, with more sumps beyond. Sump 2 is 160 m long, sump 3 is 115 m and sump 4 is 118 m.

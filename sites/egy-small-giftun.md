@@ -12,27 +12,24 @@ lon: 33.98214
 location_visibility: exact
 water: salt
 halocline: false
-summary: The smaller of the two Giftun islands off Hurghada, and the shelter behind which most of the
-  town's day-boat diving happens.
+summary: One of the Giftun islands off Hurghada, dived from a boat.
 default_map: drawn:egy-small-giftun-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikipedia, Hurghada — https://en.wikipedia.org/wiki/Hurghada
 geo_source: drawn map origin, 2026-09-30 (previous point OSM, Giftun Seghir was 1543 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the remarks on the wind, the reef and the park fee removed as unconfirmed, source
+    added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-The Giftun islands lie a few miles off Hurghada and are the reason the town could become a diving
-resort at all: they break the prevailing northerly, and the strip of water behind them is diveable
-almost every day of the year.
-
-**Small Giftun** (Giftun Seghir) has a fringing reef with drop-offs on its exposed side and easy
-coral gardens in its lee. By Red Sea standards it is a dependable site rather than a spectacular
-one.
-
-The Giftun islands are inside the Giftun–Ras Muhammad protected area and carry a per-person park
-fee.
+Small Giftun is one of the Giftun islands off Hurghada. The islands are protected, and there are
+dive sites around them that are reached by boat.

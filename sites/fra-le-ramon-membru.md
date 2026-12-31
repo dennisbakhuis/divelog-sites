@@ -12,16 +12,22 @@ lon: 6.544241
 location_visibility: exact
 water: salt
 halocline: false
-summary: An 1873 steamer with four names in her lifetime, blown up just outside Cavalaire harbour in 1921
-  — all thirty-seven aboard were picked up.
+summary: A steam cargo ship of 1873 that sank just outside the harbour of Cavalaire in June 1921 and lies
+  on her starboard side at 22 m.
 default_map: drawn:fra-le-ramon-membru-1
 verified: web
 sources:
-- First-hand observation (Dennis Bakhuis)
+- Ville de Cavalaire-sur-Mer, diving brochure 2026 — https://www.cavalairesurmer.fr/wp-content/uploads/2026/02/BROCHURE-PLONGEE-ANGLAIS-2026.pdf
+- Parc national de Port-Cros, Plongée sur l'épave du Ramon Mumbru — https://geotrek-admin.portcros-parcnational.fr/api/fr/sites/6/plongee-sur-lepave-du-ramon-mumbru.pdf
 geo_source: drawn map origin, 2026-09-30 (previous point off the harbour entrance at Cavalaire-sur-Mer,
   approximate was 1063 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from two named sources, built at Hull, cause of the sinking given as uncertain,
+    the builder and the marine life removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -30,17 +36,17 @@ changelog:
 
 ## The ship
 
-A steam cargo ship, 80 m long and 11 m in the beam, built in **1873** by Gilbert and Cooper. She
-worked under four names: **Elguezabal**, then **Ballesteros II**, then **Derwent**, and finally
-**Ramon Membru**.
+The Ramon Membru was a steam cargo ship of 80 by 11 m, built at Hull in 1873. Before that name she
+was called Elguezabal, Ballesteros n°2 and Derwent. The name is also written Ramon Meumbru and Ramon
+Mumbru.
 
 ## The sinking
 
-In early **June 1921**, just outside Cavalaire harbour, an explosion aboard sank her. All
-**thirty-seven** of her crew were picked up by the steamer *Cabo Vilano*.
+She sank in June 1921. The sources do not agree on the cause. One gives an explosion, another says
+she ran onto a rock near Cap Lardier. The crew of 37 was picked up by the steamer Cabo Vilano.
 
-## The dive
+## The wreck
 
-She lies on her starboard side in sand and mud at **12–22 m**, a tangle of plating rather than a
-recognisable ship, but a well-populated one, with morays, groupers and lobsters in the wreckage.
-Visibility here is usually average at best.
+The wreck lies on her starboard side at 22 m, about 400 m from the harbour entrance of Cavalaire.
+Salvage divers took away what they could, so it is a field of frames now. Boats go in and out of the
+harbour close by.

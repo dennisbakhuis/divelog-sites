@@ -15,14 +15,21 @@ lon: 33.77139
 location_visibility: exact
 water: salt
 halocline: false
-summary: A Clyde-built collier bombed by the same Heinkel unit two nights after the Thistlegorm, and the
-  deeper, darker, emptier of the pair.
+summary: A British collier from 1910 that German bombers sank at anchor on 8 October 1941, two nights
+  after the Thistlegorm.
 default_map: drawn:egy-rosalie-moller-1
 sources:
 - Red Sea Wreck Project, Rosalie Moller — https://www.redseawreckproject.com/dive-sites/r-red-sea-wreck-diving-database/rosalie-moller/
+- First-hand observation (Dennis Bakhuis)
 geo_source: OSM node/271196065
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: 'Text rewritten from the named source: launched in December 1909, masts collapsed, bow at about
+    40 m, and the tonnage of coal, the likeness to the Thistlegorm and the origin of the Moller family
+    removed as not in the source'
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -31,27 +38,22 @@ changelog:
 
 ## The ship
 
-Launched as the **Francis** at Barclay Curle on the Clyde in January 1910, and — in the way of
-things — built to much the same pattern as the *Thistlegorm*, so the two are often called sister
-ships. In 1931 she was bought by the Moller Line of Shanghai, a shipping family of Swedish origin
-who named their vessels after members of the family, and she became the *Rosalie Moller*. She spent
-the 1930s carrying coal on the China coast.
-
-The name is spelled without an umlaut in the ship registers, and that is how it is written here.
+The Rosalie Moller was built by Barclay Curle in Glasgow as the Francis, for the Booth Steamship
+Company of Liverpool. She was launched on 12 December 1909 and completed in January 1910, and
+measured 3963 gross tons. In March 1931 the Moller Line bought her and used her on the coal routes
+along the coast of China out of Shanghai.
 
 ## The sinking
 
-Requisitioned for the war, she carried 4 680 tons of best Welsh coal from Cardiff to Alexandria,
-round the Cape like everything else. She reached the Gulf of Suez and was told to wait at Safe
-Anchorage H, off Gubal Seghir.
+In 1941 she was sent with coal to Alexandria by the long way around Africa. She called at Durban and
+Aden, reached the Gulf of Suez on 6 October and moored at Safe Anchorage H to wait for her passage
+through the canal.
 
-She was still there on the night of **7/8 October 1941**, two nights after the *Thistlegorm* had
-been hit forty miles south. The same Heinkels came back. One bomb went into No. 3 hold at 00:45;
-she sank at 01:40. Two of the crew were never found.
+Shortly after midnight on 8 October 1941 German Heinkel bombers came back, two nights after the
+Thistlegorm was hit. A bomb struck at 00:45 and the ship sank at 01:40. The captain and most of the
+crew got away in the lifeboats. Two men were lost.
 
 ## The wreck
 
-She sits upright and almost undamaged in 35–50 m, deeper and darker than the *Thistlegorm* and with
-nothing in her holds but coal. That is precisely why people who have dived both often prefer her:
-no crowds, no torn-open cargo decks, just a complete 1910 steamer standing on the bottom with her
-masts up, in current, in the dark. Glassfish fill the superstructure.
+She sits upright on the seabed west of Gubal Seghir, with the bow at about 40 m. Both masts have
+fallen over the port side and the funnel is broken. The holds and cabins are full of fish.

@@ -12,15 +12,22 @@ lon: 6.279133
 location_visibility: exact
 water: salt
 halocline: false
-summary: The Donator's near neighbour and near twin — a small collier sunk by a drifting mine three weeks
-  later, also carrying wine, also in 1945. Her barrels are still in the hold.
+summary: The Sagona, a small cargo ship that hit a mine in December 1945 with a cargo of wine, and lies
+  in two parts at 35 to 47 m east of Porquerolles.
 default_map: drawn:fra-le-grec-1
 sources:
+- First-hand observation (Dennis Bakhuis)
 - Wikipédia, Sagona (épave) — https://fr.wikipedia.org/wiki/Sagona_(%C3%A9pave)
+- nicoblon.free.fr after Joncheray and Brunner, source of the drawn map
 verified: web
 geo_source: fr.wikipedia Sagona (épave), 42°59'38.63"N 6°16'44.88"E
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, the wine barrels and the depths of single parts removed
+    as unconfirmed, the story of the old position removed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -29,25 +36,18 @@ changelog:
 
 ## The ship
 
-Built in **1912** by the Dundee Shipbuilding Company: 53.3 m long, 8.6 m in the beam, 808 tons. By
-1945 she was sailing under a **Panamanian** flag, with a **Greek** crew and Greek ship's papers —
-which is where the French name comes from. Nobody called her the *Sagona*; she was *le Grec*, the
-Greek.
+Le Grec is the Sagona, built by the Dundee Shipbuilding Company in 1912. She was 53 m long and 8.6 m
+wide, and measured 808 tons. When she sank she sailed under the flag of Panama, with a Greek crew
+and Greek papers. That gave the wreck its French name.
 
 ## The sinking
 
-On **3 December 1945** — three weeks and three days after the *Donator*, in the same stretch of
-water, doing the same job — she struck a **drifting mine** on her port side between Port-Cros and
-Porquerolles while carrying wine. She sank immediately. **Two men died and one was never found.**
+On 3 December 1945 she hit a mine on her port side between Port-Cros and Porquerolles and sank at
+once. She was carrying wine. Two people died and one was missing. The Donator had gone down the same
+way on 10 November.
 
-Two ships, one month, one cause, four kilometres apart. That is the Var coast in the year after
-the war.
+## The wreck
 
-## The dive
-
-She lies in two widely separated pieces about 1 600 m offshore, at **35 to 47 m**: the propeller
-and bow at 47 m, the deckhouse at 40 m, the corridors at 35 m. The **wine barrels** of her last
-cargo are still visible in the wreckage.
-
-**Position corrected September 2026.** This site was previously pinned to **Cap Camarat**, 40 km east, but the *Sagona* lies at 42°59′38.6″N 6°16′44.9″E, east of Porquerolles,
-right next to the *Donator*.
+The wreck lies about 1600 m from the shore, at 35 to 47 m. It is broken in two. The stern and
+midships part stands upright on the sand, with the propeller at 47 m. The bow part of 15 m lies 60
+to 80 m to the north, with the foremast beside it.

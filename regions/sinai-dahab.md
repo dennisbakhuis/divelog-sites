@@ -7,18 +7,14 @@ waters:
 - Red Sea
 ---
 
-Dahab — Egyptian Arabic for *gold* — sits on the south-east shoulder of Sinai, on the Gulf of
-Aqaba. It was a Bedouin fishing settlement of the Muzeina tribe; it became a backpackers' town
-during the Israeli occupation of Sinai between 1967 and 1982, and it has been a diving town ever
-since.
+Dahab lies on the south-east coast of Sinai, on the Gulf of Aqaba. It was once an isolated village
+of Bedouin, with fewer than 30 families in 1980 who lived from fishing and herding goats. Travellers
+came in the 1970s and 1980s, and today it is a small resort and a diving town.
 
-The geography is what makes it. The Gulf of Aqaba is a flooded section of the Dead Sea Transform,
-a strike-slip fault system, so the seabed drops away almost immediately: there is a narrow reef
-flat, then a wall. Nearly everything is a shore dive. You walk in off a coral shelf, turn left or
-right, and the wall does the rest. That is why the site names read like a list of places along a
-road rather than a list of boat moorings — the Lighthouse, Eel Garden, the Islands, Golden Blocks,
-Moray Garden, Three Pools, the Caves, Umm Sid, and north to the Canyon, the Bells and the Blue
-Hole.
+Nearly all dives are shore dives. From south to north the sites include the Caves, Umm Sid, Three
+Pools, Moray Garden and Golden Blocks in Wadi Qnai, the Islands and the Lighthouse at the town, and
+the Canyon, the Blue Hole and the Bells to the north. Gabr el Bint, further south, has no road and
+is reached by boat.
 
-Two sites on that coast are genuinely dangerous and famous for it: the **Blue Hole**, with its
-Arch at 55 m, and the deep end of **Gabr el Bint**. Everything else is forgiving.
+The Blue Hole is the best-known site. It is just over 100 m deep, and the Arch, a tunnel at 55 m, is
+its main hazard.

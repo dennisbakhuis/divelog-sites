@@ -12,26 +12,26 @@ lon: 34.73969
 location_visibility: exact
 water: salt
 halocline: false
-summary: The best-known dugong bay in the Red Sea — a shallow seagrass lagoon, now managed tightly enough
-  that boats are kept out of it altogether.
+summary: A sheltered bay north of Marsa Alam with a large seagrass bed, where turtles nest and dugongs
+  are seen.
 default_map: drawn:egy-marsa-abu-dabab-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- HEPCA, Red Sea dugongs — https://hepca.org/projects/conservation/red-sea-dugongs
 geo_source: OSM, natural=bay Marsa Abu Dabab
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, depths, distance and the list of rules for boats removed as not confirmed by an
+    official source, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-Abu Dabab is a wide sandy bay about 30 km north of Marsa Alam whose floor is a continuous meadow of
-**seagrass** in 5–12 m of water. That meadow supports large green turtles in numbers, and the
-animal people actually come for: **dugongs**. This is the most reliable place in the Red Sea to see
-one, and it is still not reliable.
-
-The bay is inside a nationally protected area and the protection has real teeth. Boats are no longer
-allowed into the bay; the moorings that let safari boats stay overnight were removed; parts of the
-seagrass are closed to divers and snorkellers entirely; and rangers patrol it. The rules exist
-because the animals were being crowded off their own feeding ground.
+Marsa Abu Dabab is a sheltered bay north of Marsa Alam with one of the largest seagrass beds of the
+region. Turtles nest here and dugongs are seen in the bay. Boats and fishing nets are a danger to
+both, and rangers are stationed at the bay.

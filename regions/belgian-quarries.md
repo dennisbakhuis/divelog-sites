@@ -4,10 +4,9 @@ name: The Liège stone quarries
 country: BEL
 ---
 
-The province of Liège was quarried for *petit granit* — the blue-grey Carboniferous limestone that
-faces half the buildings in Wallonia — and when the working faces went below the water table the
-pits filled. **La Gombe** at Esneux and the **Carrière de Lillé** at Sprimont are two of them, run
-as dive centres with platforms, lines and sunken objects at known depths.
+La Gombe at Esneux and the Carrière de Lillé at Sprimont are flooded quarries in the province of
+Liège. Both are set up for diving, with cables along sunken objects. La Gombe is an old sandstone
+quarry on the Ourthe and has belonged to a diving association since 1990.
 
-They are cold, they are deep for their size, and they are the reason a lot of Dutch and Belgian
-divers get their deep and technical training done without leaving the country.
+The Put van Ekeren, on the north side of Antwerp, is a pond that was dug as a water supply for steam
+locomotives.

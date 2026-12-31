@@ -19,13 +19,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: The second Ouysse resurgence, 1.2 km west of Cabouy, and a vertical shaft rather than a horizontal
-  passage.
+summary: A spring near Rocamadour that feeds the Ouysse, with a gallery that goes down to a boulder choke
+  at 77 m and much deeper behind it.
 default_map: drawn:fra-saint-sauveur-1
 verified: web
+sources:
+- First-hand observation (Dennis Bakhuis)
+- FFESSM, Commission nationale de plongée souterraine, bulletins on souterraine.ffessm.fr
+- Survey plan of 1999 (report N. Lasson), published by Plongée Souterraine FFS, source of the drawn map
 geo_source: Published GPS coordinates; the old point (OSM node/1349677129) was 130 m off
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the 1999 survey and the FFESSM bulletin, the reported ban named with a pointer to the federation
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -40,8 +48,12 @@ changelog:
   note: Imported from the personal log
 ---
 
-The other outlet of the **Système de l'Ouysse** below Rocamadour, 1.2 km west of Cabouy. Where
-Cabouy is a pool feeding a horizontal passage, Saint-Sauveur is a *gouffre* — a shaft — and the
-dive is a descent.
+The Gouffre Saint-Sauveur is a spring at Calès that feeds the Ouysse, about 1 km west of Cabouy.
+From the pool the main gallery goes down. There is a restriction at 23 m and a boulder choke at 77
+m, about 380 m from the pool.
 
-A **temporary ban** currently applies to diving beyond the vasque.
+Beyond the choke the cave goes much deeper. Xavier Méniscus reached 195 m here. A diver died in 2001
+during a deep dive.
+
+A temporary ban on diving beyond the open pool has been reported here. Check the current situation
+with the French cave diving federation (plongeesout.ffspeleo.fr) before you go.

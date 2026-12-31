@@ -12,22 +12,25 @@ lon: 5.22489
 location_visibility: exact
 water: fresh
 halocline: false
-summary: An indoor deep dive pool built in the shaft of a former coal mine at Beringen — ten metres of clear warm water.
+summary: An indoor dive tank at Beringen in Belgian Limburg, 10 m deep and 36 m across, with tropical
+  freshwater fish.
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, TODI — https://www.duikersgids.nl/en/todi
 geo_source: OSM way/314957889
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, size and temperature added, the mine shaft and the UNESCO
+    listing removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**TODI** at Beringen in Belgian Limburg is an indoor dive pool: clear, warm, controlled, with
-platforms and objects at set depths, built into the site of the **Beringen colliery** — one of the
-Kempen coal mines that closed in the 1980s and which is now a UNESCO-listed industrial heritage
-site.
-
-Like DiveWorld in Enschede, it serves as a place to practise skills, test equipment and run courses
-in winter without cold, current or poor visibility.
+TODI is an indoor dive centre at be-MINE in Beringen, in Belgian Limburg. The tank is 10 m deep and
+36 m across and holds more than 6 million litres. The water is 23 °C. Thousands of tropical
+freshwater fish swim in it, large catfish among them.

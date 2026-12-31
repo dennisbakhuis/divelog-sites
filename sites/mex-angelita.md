@@ -17,8 +17,8 @@ location_visibility: exact
 water: fresh
 halocline: true
 halocline_m: 30.0
-summary: A sixty-metre shaft with a river of hydrogen sulphide lying across it at thirty metres, complete
-  with dead trees standing up through the cloud.
+summary: An open, round pit near Tulum, close to 60 m deep, with a cloud of hydrogen sulphide at 27 m
+  and dead trees sticking out of it.
 default_map: drawn:mex-angelita-1
 media:
 - id: img-mex-angelita
@@ -37,9 +37,15 @@ media:
   original_name: mex-angelita.jpg
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Cave Ha, Angelita Cenote — https://cave-ha.com/2023/04/08/angelita-cenote/
 geo_source: OSM node/4412196992
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, cloud at 27 m as the named source gives it, the missing link to other caves and
+    the story of the two positions removed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -50,15 +56,14 @@ changelog:
   note: Imported from the personal log
 ---
 
-Angelita — *little angel* — is not a cave. It is an open sinkhole about **60 m** deep with no known
-connection to any other cenote, and that isolation is the reason it looks the way it does.
+Angelita is an open, round pit of about 25 m across and 56 to 60 m deep. Brown leaves and pollen
+often cover the surface.
 
-At **30 m** there is a layer of **hydrogen sulphide**, formed where organic matter decomposing at
-the bottom meets the boundary between the fresh water above and the salt water below. Because no
-water flows through Angelita, nothing disturbs the layer, and it sits as a dense, opaque, grey-green
-cloud with a flat surface. Dead trees and branches that have fallen in over the years stand up
-through it, so from above it resembles a river with a forest on its bank. Inside the cloud it is
-dark, acidic and smells of rotten eggs, and the water below it is anoxic.
+Fresh water reaches to about 30 m, with salt water below. At 27 m lies a cloud of hydrogen sulphide,
+about 3 m thick, that looks like solid clouds seen from an aeroplane. A mound of debris with dead
+trees rises from the bottom and sticks out through the cloud. Below the cloud the pit gets wider
+under the vertical walls.
 
-The position used is the OpenStreetMap one (OSM node/4412196992); another published marker places
-this cenote 3.7 km away.
+---
+
+*Image: [Angelita Cenote - Tulum (5495663441).jpg](https://commons.wikimedia.org/wiki/File:Angelita_Cenote_-_Tulum_(5495663441).jpg) by Serge Melki from Indianapolis, USA, CC BY 2.0, via Wikimedia Commons.*

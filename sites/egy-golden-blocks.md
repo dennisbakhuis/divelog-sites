@@ -12,12 +12,19 @@ lon: 34.4623
 location_visibility: exact
 water: salt
 halocline: false
-summary: Two hard-coral towers the colour of brass standing on a seagrass slope, marked by a single large
-  gorgonian at eighteen metres.
+summary: A shore dive in Wadi Qnai, south of Dahab, with large coral blocks.
 default_map: drawn:egy-golden-blocks-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Wikivoyage, Dahab — https://en.wikivoyage.org/wiki/Dahab
 geo_source: Published dive-site coordinates
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the seagrass bed, the depths and the origin of the name removed as unconfirmed,
+    source added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -28,9 +35,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-**Golden Blocks** is a shore site south of Dahab. The entry leads down a sandy slope with an
-extensive seagrass bed on the right at **16–20 m**, and the route swims out until two hard-coral
-towers appear out of it.
-
-The towers are a distinct warm gold colour, which is where the name comes from. A big gorgonian at
-about **18 m** serves as the marker for finding them.
+Golden Blocks is a shore dive in Wadi Qnai, south of Dahab. It has large coral blocks with a lot of
+marine life around them. The entry is next to the house reef of the Happy Life Village.

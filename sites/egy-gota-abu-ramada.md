@@ -14,14 +14,19 @@ lon: 33.95347
 location_visibility: exact
 water: salt
 halocline: false
-summary: Coral towers on white sand at thirteen metres, so dense with fish that every boat in Hurghada
-  calls it the Aquarium.
+summary: A shallow reef off Hurghada that dive guides call the Aquarium, with coral towers on a sandy
+  plateau at 12 to 15 m.
 default_map: drawn:egy-gota-abu-ramada-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Gota Abu Ramada — https://www.duikersgids.nl/en/dive-spots/gota-abu-ramada
 geo_source: OSM way/92130492
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, list of fish and the remark on long dives removed as unconfirmed, source added
 - revision: 2
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -32,10 +37,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-South-east of Hurghada, a shallow reef of coral pillars and table corals standing on brilliant
-white sand, with a maximum depth of about **15 m** across the whole site. Everybody calls it **the
-Aquarium**, and the nickname fits: the towers hold enormous standing shoals of glassfish, anthias
-and goatfish, with bannerfish and Napoleon wrasse working through them.
-
-Because it is shallow, sheltered and safe it is the classic second or third dive of the day, and
-dives on it tend to run long.
+Gota Abu Ramada is a shallow reef off Hurghada that dive guides call the Aquarium. Coral towers
+stand on a sandy plateau at 12 to 15 m. It is dived from a boat and suits all levels.
