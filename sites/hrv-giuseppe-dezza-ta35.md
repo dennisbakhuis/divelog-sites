@@ -5,7 +5,7 @@ full_name: Giuseppe Dezza - TA35
 short_name: Giuseppe Dezza - TA35
 region: istria-kvarner
 country: HRV
-area: Premantura, Istria
+area: Between Rovinj and Brijuni, Istria
 type: wreck
 lat: 44.97665
 lon: 13.678867
@@ -20,8 +20,12 @@ sources:
 - Wikipedia, Italian destroyer Pilade Bronzetti — https://en.wikipedia.org/wiki/Italian_destroyer_Pilade_Bronzetti
 geo_source: drawn map origin, 2026-09-30 (previous point Rt Kamenjak, Premantura, OSM; the wreck lies
   a few nautical miles offshore at 34 m, approximate was 30269 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Area follows the position of the wreck
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis

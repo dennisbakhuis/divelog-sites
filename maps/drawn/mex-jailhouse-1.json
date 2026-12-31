@@ -1,0 +1,7302 @@
+{
+ "version": 3,
+ "kind": "stickmap",
+ "title": "Jailhouse cave lines",
+ "north": 0.0,
+ "to_scale": true,
+ "nodes": [
+  {
+   "id": "ent",
+   "x": 0.0,
+   "y": 0.0,
+   "type": "entrance",
+   "label": "Cenote Jailhouse",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s1",
+   "x": -7.5,
+   "y": 2.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t-main",
+   "x": -15.8,
+   "y": -3.8,
+   "type": "t",
+   "label": "",
+   "depth": 11,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s2",
+   "x": -13.5,
+   "y": -19.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j1",
+   "x": -15.8,
+   "y": -32.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s3",
+   "x": -21.8,
+   "y": -66.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s4",
+   "x": -21.8,
+   "y": -75.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s5",
+   "x": -14.2,
+   "y": -80.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s6",
+   "x": -14.2,
+   "y": -114.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j2",
+   "x": -9.8,
+   "y": -128.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s7",
+   "x": -15.0,
+   "y": -147.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s8",
+   "x": -43.5,
+   "y": -147.0,
+   "type": "station",
+   "label": "",
+   "depth": 15,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s9",
+   "x": -72.0,
+   "y": -138.8,
+   "type": "station",
+   "label": "Muknal Siphon",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 5,
+   "label_dy": 15
+  },
+  {
+   "id": "s10",
+   "x": -87.8,
+   "y": -144.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s11",
+   "x": -95.2,
+   "y": -151.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j3",
+   "x": -110.2,
+   "y": -147.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s12",
+   "x": -127.5,
+   "y": -164.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t1",
+   "x": -124.5,
+   "y": -180.8,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s13",
+   "x": -144.0,
+   "y": -181.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s14",
+   "x": -174.8,
+   "y": -174.8,
+   "type": "station",
+   "label": "Muknal Siphon",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 0,
+   "label_dy": 18
+  },
+  {
+   "id": "s15",
+   "x": -206.2,
+   "y": -171.0,
+   "type": "station",
+   "label": "",
+   "depth": 16,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j4",
+   "x": -257.2,
+   "y": -192.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s16",
+   "x": -291.8,
+   "y": -194.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s17",
+   "x": -320.2,
+   "y": -201.0,
+   "type": "station",
+   "label": "",
+   "depth": 12,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j5",
+   "x": -330.8,
+   "y": -210.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s18",
+   "x": -340.5,
+   "y": -212.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s19",
+   "x": -342.8,
+   "y": -220.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s20",
+   "x": -334.5,
+   "y": -235.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s21",
+   "x": -341.2,
+   "y": -247.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s22",
+   "x": -364.5,
+   "y": -262.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s23",
+   "x": -375.8,
+   "y": -264.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s24",
+   "x": -387.8,
+   "y": -274.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s25",
+   "x": -396.0,
+   "y": -308.2,
+   "type": "station",
+   "label": "",
+   "depth": 14,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s26",
+   "x": -411.0,
+   "y": -307.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s27",
+   "x": -421.5,
+   "y": -313.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s28",
+   "x": -438.0,
+   "y": -312.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s29",
+   "x": -457.5,
+   "y": -327.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j6",
+   "x": -477.8,
+   "y": -325.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s30",
+   "x": -489.8,
+   "y": -345.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s31",
+   "x": -504.8,
+   "y": -355.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s32",
+   "x": -507.0,
+   "y": -363.0,
+   "type": "station",
+   "label": "",
+   "depth": 9,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s33",
+   "x": -520.5,
+   "y": -368.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e1",
+   "x": -525.0,
+   "y": -359.2,
+   "type": "end",
+   "label": "827 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 0,
+   "label_dy": 12
+  },
+  {
+   "id": "j7",
+   "x": -480.0,
+   "y": -321.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s34",
+   "x": -482.2,
+   "y": -313.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s35",
+   "x": -474.8,
+   "y": -294.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s36",
+   "x": -460.5,
+   "y": -280.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e2",
+   "x": -451.5,
+   "y": -279.8,
+   "type": "end",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j8",
+   "x": -386.2,
+   "y": -265.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s37",
+   "x": -387.8,
+   "y": -255.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s38",
+   "x": -372.0,
+   "y": -249.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s39",
+   "x": -372.0,
+   "y": -234.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e3",
+   "x": -386.2,
+   "y": -234.0,
+   "type": "end",
+   "label": "",
+   "depth": 4,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j9",
+   "x": -333.8,
+   "y": -201.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s40",
+   "x": -349.5,
+   "y": -201.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s41",
+   "x": -353.2,
+   "y": -191.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s42",
+   "x": -352.5,
+   "y": -184.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s43",
+   "x": -363.8,
+   "y": -182.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t2",
+   "x": -363.0,
+   "y": -167.2,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s44",
+   "x": -374.2,
+   "y": -162.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s45",
+   "x": -370.5,
+   "y": -136.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j10",
+   "x": -359.2,
+   "y": -119.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s46",
+   "x": -350.2,
+   "y": -112.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s47",
+   "x": -346.5,
+   "y": -98.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s48",
+   "x": -339.8,
+   "y": -97.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s49",
+   "x": -334.5,
+   "y": -83.2,
+   "type": "station",
+   "label": "",
+   "depth": 14,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s50",
+   "x": -341.2,
+   "y": -76.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s51",
+   "x": -339.8,
+   "y": -70.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s52",
+   "x": -334.5,
+   "y": -69.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e4",
+   "x": -327.0,
+   "y": -59.2,
+   "type": "end",
+   "label": "748 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s53",
+   "x": -362.2,
+   "y": -156.0,
+   "type": "station",
+   "label": "",
+   "depth": 24,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s54",
+   "x": -366.0,
+   "y": -149.2,
+   "type": "station",
+   "label": "Underlying passage",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j11",
+   "x": -361.5,
+   "y": -123.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s55",
+   "x": -360.8,
+   "y": -112.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s56",
+   "x": -348.0,
+   "y": -94.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s57",
+   "x": -351.8,
+   "y": -90.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e5",
+   "x": -349.5,
+   "y": -77.2,
+   "type": "end",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j12",
+   "x": -255.0,
+   "y": -196.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s58",
+   "x": -247.5,
+   "y": -192.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s59",
+   "x": -240.8,
+   "y": -198.0,
+   "type": "station",
+   "label": "",
+   "depth": 24,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t3",
+   "x": -255.0,
+   "y": -201.8,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s60",
+   "x": -248.2,
+   "y": -213.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s61",
+   "x": -256.5,
+   "y": -224.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s62",
+   "x": -272.2,
+   "y": -232.5,
+   "type": "station",
+   "label": "",
+   "depth": 26,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s63",
+   "x": -294.8,
+   "y": -248.2,
+   "type": "station",
+   "label": "Ninth Level",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s64",
+   "x": -320.2,
+   "y": -258.0,
+   "type": "station",
+   "label": "",
+   "depth": 27,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s65",
+   "x": -327.0,
+   "y": -264.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e6",
+   "x": -339.8,
+   "y": -263.2,
+   "type": "end",
+   "label": "604 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 10,
+   "label_dy": -12
+  },
+  {
+   "id": "s66",
+   "x": -264.8,
+   "y": -210.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s67",
+   "x": -291.0,
+   "y": -204.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e7",
+   "x": -298.5,
+   "y": -212.2,
+   "type": "end",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s68",
+   "x": -83.2,
+   "y": -243.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j13",
+   "x": -74.2,
+   "y": -243.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s69",
+   "x": -71.2,
+   "y": -253.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s70",
+   "x": -77.2,
+   "y": -283.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s71",
+   "x": -66.8,
+   "y": -298.5,
+   "type": "station",
+   "label": "",
+   "depth": 9,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s72",
+   "x": -54.0,
+   "y": -308.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s73",
+   "x": -31.5,
+   "y": -309.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t4",
+   "x": -25.5,
+   "y": -302.2,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s74",
+   "x": -9.8,
+   "y": -305.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e8",
+   "x": -0.8,
+   "y": -300.8,
+   "type": "end",
+   "label": "536 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s75",
+   "x": -30.8,
+   "y": -297.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s76",
+   "x": -33.0,
+   "y": -288.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s77",
+   "x": -31.5,
+   "y": -282.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s78",
+   "x": -36.0,
+   "y": -276.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s79",
+   "x": -31.5,
+   "y": -253.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t5",
+   "x": -36.8,
+   "y": -246.0,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s80",
+   "x": -27.0,
+   "y": -242.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s81",
+   "x": -23.2,
+   "y": -234.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s82",
+   "x": -18.0,
+   "y": -231.0,
+   "type": "station",
+   "label": "",
+   "depth": 12,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s83",
+   "x": -5.2,
+   "y": -219.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s84",
+   "x": 11.2,
+   "y": -195.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j14",
+   "x": 6.8,
+   "y": -166.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s85",
+   "x": -53.2,
+   "y": -237.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j15",
+   "x": -64.5,
+   "y": -240.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j16",
+   "x": -72.8,
+   "y": -240.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s86",
+   "x": -73.5,
+   "y": -229.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s87",
+   "x": -81.8,
+   "y": -209.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s88",
+   "x": -90.0,
+   "y": -199.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j17",
+   "x": -104.2,
+   "y": -200.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j18",
+   "x": -116.2,
+   "y": -140.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s89",
+   "x": -126.0,
+   "y": -127.5,
+   "type": "station",
+   "label": "",
+   "depth": 13,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s90",
+   "x": -148.5,
+   "y": -100.5,
+   "type": "station",
+   "label": "White River",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j19",
+   "x": -160.5,
+   "y": -93.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s91",
+   "x": -189.0,
+   "y": -79.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e9",
+   "x": -198.8,
+   "y": -67.5,
+   "type": "end",
+   "label": "",
+   "depth": 8,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j20",
+   "x": -159.8,
+   "y": -90.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s92",
+   "x": -147.8,
+   "y": -69.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s93",
+   "x": -135.0,
+   "y": -69.0,
+   "type": "station",
+   "label": "",
+   "depth": 23,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s94",
+   "x": -126.8,
+   "y": -56.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s95",
+   "x": -98.2,
+   "y": -45.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s96",
+   "x": -81.8,
+   "y": -51.0,
+   "type": "station",
+   "label": "",
+   "depth": 22,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s97",
+   "x": -68.2,
+   "y": -56.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s98",
+   "x": -54.0,
+   "y": -57.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s99",
+   "x": -50.2,
+   "y": -52.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j21",
+   "x": -31.5,
+   "y": -45.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j22",
+   "x": -0.8,
+   "y": -134.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s100",
+   "x": 7.5,
+   "y": -123.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t6",
+   "x": 1.5,
+   "y": -93.0,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s101",
+   "x": 1.5,
+   "y": -77.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s102",
+   "x": 16.5,
+   "y": -42.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s103",
+   "x": 13.5,
+   "y": -33.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j23",
+   "x": 2.2,
+   "y": -33.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s104",
+   "x": 21.8,
+   "y": -78.8,
+   "type": "station",
+   "label": "",
+   "depth": 11,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e10",
+   "x": 11.2,
+   "y": -70.5,
+   "type": "end",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s105",
+   "x": -24.8,
+   "y": 3.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s106",
+   "x": -33.0,
+   "y": 0.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s107",
+   "x": -40.5,
+   "y": 2.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s108",
+   "x": -42.8,
+   "y": 14.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j24",
+   "x": -31.5,
+   "y": 25.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s109",
+   "x": -14.2,
+   "y": 20.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s110",
+   "x": -3.8,
+   "y": 25.5,
+   "type": "station",
+   "label": "",
+   "depth": 11,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s111",
+   "x": -4.5,
+   "y": 37.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s112",
+   "x": -1.5,
+   "y": 45.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s113",
+   "x": 18.0,
+   "y": 51.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s114",
+   "x": 23.2,
+   "y": 70.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s115",
+   "x": 18.8,
+   "y": 85.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t7",
+   "x": 20.2,
+   "y": 102.8,
+   "type": "t",
+   "label": "",
+   "depth": 13,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t8",
+   "x": 28.5,
+   "y": 129.8,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s116",
+   "x": 40.5,
+   "y": 102.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s117",
+   "x": 50.2,
+   "y": 99.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j25",
+   "x": 51.8,
+   "y": 81.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s118",
+   "x": 71.2,
+   "y": 56.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s119",
+   "x": 75.8,
+   "y": 35.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s120",
+   "x": 70.5,
+   "y": 29.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e11",
+   "x": 75.0,
+   "y": 15.0,
+   "type": "end",
+   "label": "",
+   "depth": 5,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j26",
+   "x": 26.2,
+   "y": 56.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s121",
+   "x": 38.2,
+   "y": 55.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j27",
+   "x": 51.0,
+   "y": 76.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s122",
+   "x": 87.0,
+   "y": 121.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j28",
+   "x": 93.0,
+   "y": 114.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s123",
+   "x": 93.0,
+   "y": 85.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s124",
+   "x": 103.5,
+   "y": 74.2,
+   "type": "station",
+   "label": "",
+   "depth": 13,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s125",
+   "x": 123.8,
+   "y": 69.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j29",
+   "x": 145.5,
+   "y": 83.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s126",
+   "x": 150.0,
+   "y": 84.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s127",
+   "x": 206.2,
+   "y": 64.5,
+   "type": "station",
+   "label": "",
+   "depth": 12,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s128",
+   "x": 240.8,
+   "y": 45.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s129",
+   "x": 242.2,
+   "y": 34.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s130",
+   "x": 251.2,
+   "y": 12.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s131",
+   "x": 261.8,
+   "y": 11.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s132",
+   "x": 263.2,
+   "y": 3.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s133",
+   "x": 274.5,
+   "y": -9.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j30",
+   "x": 274.5,
+   "y": -17.2,
+   "type": "jump",
+   "label": "Yaxbe Drifts · 510 m",
+   "depth": 5,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": -58,
+   "label_dy": -3
+  },
+  {
+   "id": "j31",
+   "x": 95.2,
+   "y": 116.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s134",
+   "x": 119.2,
+   "y": 114.0,
+   "type": "station",
+   "label": "",
+   "depth": 16,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j32",
+   "x": 141.8,
+   "y": 90.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j33",
+   "x": 54.8,
+   "y": 128.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s135",
+   "x": 54.8,
+   "y": 142.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s136",
+   "x": 45.8,
+   "y": 173.2,
+   "type": "station",
+   "label": "",
+   "depth": 17,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s137",
+   "x": 45.0,
+   "y": 196.5,
+   "type": "station",
+   "label": "Yaxbe South Vault",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e12",
+   "x": 38.2,
+   "y": 220.5,
+   "type": "end",
+   "label": "355 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s138",
+   "x": 25.5,
+   "y": 138.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s139",
+   "x": 12.8,
+   "y": 147.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j34",
+   "x": 3.8,
+   "y": 180.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j35",
+   "x": -8.2,
+   "y": 177.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s140",
+   "x": -47.2,
+   "y": 154.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s141",
+   "x": -47.2,
+   "y": 132.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s142",
+   "x": -66.8,
+   "y": 115.5,
+   "type": "station",
+   "label": "Yaxbe",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s143",
+   "x": -94.5,
+   "y": 99.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s144",
+   "x": -105.0,
+   "y": 66.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s145",
+   "x": -120.0,
+   "y": 78.8,
+   "type": "station",
+   "label": "",
+   "depth": 21,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s146",
+   "x": -176.2,
+   "y": 69.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j36",
+   "x": -205.5,
+   "y": 72.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s147",
+   "x": -234.0,
+   "y": 84.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j37",
+   "x": -259.5,
+   "y": 84.8,
+   "type": "jump",
+   "label": "Yax Tunich",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 20,
+   "label_dy": -24
+  },
+  {
+   "id": "s148",
+   "x": -267.0,
+   "y": 75.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s149",
+   "x": -294.8,
+   "y": 61.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s150",
+   "x": -308.2,
+   "y": 33.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s151",
+   "x": -312.8,
+   "y": 31.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s152",
+   "x": -318.0,
+   "y": 33.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s153",
+   "x": -322.5,
+   "y": 24.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s154",
+   "x": -307.5,
+   "y": 17.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s155",
+   "x": -305.2,
+   "y": -0.8,
+   "type": "station",
+   "label": "",
+   "depth": 10,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s156",
+   "x": -292.5,
+   "y": -11.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s157",
+   "x": -265.5,
+   "y": -14.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s158",
+   "x": -255.8,
+   "y": -3.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e13",
+   "x": -249.0,
+   "y": -7.5,
+   "type": "end",
+   "label": "512 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j38",
+   "x": 5.2,
+   "y": 183.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s159",
+   "x": 8.2,
+   "y": 186.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s160",
+   "x": 8.2,
+   "y": 192.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s161",
+   "x": 2.2,
+   "y": 195.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s162",
+   "x": 2.6,
+   "y": 203.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s163",
+   "x": -1.9,
+   "y": 192.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s164",
+   "x": -14.2,
+   "y": 192.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s165",
+   "x": -21.8,
+   "y": 198.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t9",
+   "x": -16.5,
+   "y": 219.0,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s166",
+   "x": 1.5,
+   "y": 219.8,
+   "type": "station",
+   "label": "",
+   "depth": 10,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s167",
+   "x": 7.5,
+   "y": 247.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t10",
+   "x": -3.8,
+   "y": 254.2,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s168",
+   "x": -16.5,
+   "y": 272.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s169",
+   "x": -9.0,
+   "y": 277.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s170",
+   "x": 3.0,
+   "y": 280.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e14",
+   "x": 5.2,
+   "y": 288.8,
+   "type": "end",
+   "label": "Passage continues",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s171",
+   "x": -27.0,
+   "y": 223.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s172",
+   "x": -28.5,
+   "y": 228.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s173",
+   "x": -20.2,
+   "y": 231.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s174",
+   "x": -15.8,
+   "y": 247.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j39",
+   "x": -37.5,
+   "y": 25.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s175",
+   "x": -41.2,
+   "y": 30.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s176",
+   "x": -58.5,
+   "y": 30.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s177",
+   "x": -63.0,
+   "y": 55.5,
+   "type": "station",
+   "label": "",
+   "depth": 15,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s178",
+   "x": -66.0,
+   "y": 63.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j40",
+   "x": -89.2,
+   "y": 78.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j41",
+   "x": -30.0,
+   "y": 30.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s179",
+   "x": -12.8,
+   "y": 54.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s180",
+   "x": -17.2,
+   "y": 67.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s181",
+   "x": -18.0,
+   "y": 105.0,
+   "type": "station",
+   "label": "",
+   "depth": 11,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s182",
+   "x": -15.8,
+   "y": 116.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s183",
+   "x": -17.2,
+   "y": 127.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s184",
+   "x": -12.0,
+   "y": 133.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s185",
+   "x": 1.5,
+   "y": 141.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j42",
+   "x": -6.0,
+   "y": 170.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j43",
+   "x": -265.5,
+   "y": 87.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s186",
+   "x": -282.8,
+   "y": 97.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s187",
+   "x": -284.2,
+   "y": 85.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s188",
+   "x": -288.8,
+   "y": 79.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e15",
+   "x": -300.8,
+   "y": 78.8,
+   "type": "end",
+   "label": "",
+   "depth": 23,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j44",
+   "x": -200.2,
+   "y": 66.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s189",
+   "x": -203.2,
+   "y": 44.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e16",
+   "x": -189.0,
+   "y": 25.5,
+   "type": "end",
+   "label": "",
+   "depth": 20,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j45",
+   "x": -205.5,
+   "y": 81.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s190",
+   "x": -208.5,
+   "y": 99.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s191",
+   "x": -212.2,
+   "y": 103.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s192",
+   "x": -238.5,
+   "y": 103.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s193",
+   "x": -235.5,
+   "y": 112.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s194",
+   "x": -239.2,
+   "y": 120.8,
+   "type": "station",
+   "label": "",
+   "depth": 24,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s195",
+   "x": -241.5,
+   "y": 141.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s196",
+   "x": -235.5,
+   "y": 153.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s197",
+   "x": -219.8,
+   "y": 164.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j46",
+   "x": -214.5,
+   "y": 174.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e17",
+   "x": -257.2,
+   "y": 185.2,
+   "type": "end",
+   "label": "588 m",
+   "depth": 26,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 0,
+   "label_dy": 13
+  },
+  {
+   "id": "j47",
+   "x": -212.2,
+   "y": 178.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s198",
+   "x": -200.2,
+   "y": 179.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s199",
+   "x": -182.2,
+   "y": 163.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s200",
+   "x": -175.5,
+   "y": 163.5,
+   "type": "station",
+   "label": "Swiss Siphon",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 0,
+   "label_dy": -18
+  },
+  {
+   "id": "s201",
+   "x": -162.0,
+   "y": 159.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s202",
+   "x": -132.0,
+   "y": 159.8,
+   "type": "station",
+   "label": "",
+   "depth": 22,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s203",
+   "x": -126.8,
+   "y": 176.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s204",
+   "x": -84.8,
+   "y": 183.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s205",
+   "x": -82.5,
+   "y": 192.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t11",
+   "x": -68.2,
+   "y": 200.2,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s206",
+   "x": -46.5,
+   "y": 219.8,
+   "type": "station",
+   "label": "",
+   "depth": 21,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s207",
+   "x": -39.8,
+   "y": 209.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s208",
+   "x": -20.2,
+   "y": 192.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j48",
+   "x": -24.8,
+   "y": 182.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s209",
+   "x": -57.8,
+   "y": 192.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j49",
+   "x": -30.8,
+   "y": 179.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j50",
+   "x": 292.5,
+   "y": -20.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s210",
+   "x": 303.0,
+   "y": -34.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s211",
+   "x": 318.0,
+   "y": -44.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s212",
+   "x": 310.5,
+   "y": -57.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s213",
+   "x": 299.2,
+   "y": -56.2,
+   "type": "station",
+   "label": "",
+   "depth": 3,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s214",
+   "x": 294.8,
+   "y": -70.5,
+   "type": "station",
+   "label": "Mini Dome",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j51",
+   "x": 285.0,
+   "y": -78.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s215",
+   "x": 265.5,
+   "y": -77.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s216",
+   "x": 250.5,
+   "y": -79.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s217",
+   "x": 242.2,
+   "y": -89.2,
+   "type": "station",
+   "label": "",
+   "depth": 21,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s218",
+   "x": 222.0,
+   "y": -104.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s219",
+   "x": 213.0,
+   "y": -116.2,
+   "type": "station",
+   "label": "Mujer Serpiente",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s220",
+   "x": 183.0,
+   "y": -141.0,
+   "type": "station",
+   "label": "",
+   "depth": 22,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t12",
+   "x": 177.8,
+   "y": -159.8,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s221",
+   "x": 157.5,
+   "y": -177.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s222",
+   "x": 153.0,
+   "y": -185.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s223",
+   "x": 124.5,
+   "y": -185.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s224",
+   "x": 118.5,
+   "y": -181.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s225",
+   "x": 108.8,
+   "y": -186.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s226",
+   "x": 102.8,
+   "y": -199.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s227",
+   "x": 105.8,
+   "y": -206.2,
+   "type": "station",
+   "label": "",
+   "depth": 10,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s228",
+   "x": 99.8,
+   "y": -210.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s229",
+   "x": 96.0,
+   "y": -192.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s230",
+   "x": 102.8,
+   "y": -180.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e18",
+   "x": 104.2,
+   "y": -157.5,
+   "type": "end",
+   "label": "1000 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s231",
+   "x": 195.0,
+   "y": -167.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s232",
+   "x": 206.2,
+   "y": -167.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s233",
+   "x": 222.8,
+   "y": -172.5,
+   "type": "station",
+   "label": "",
+   "depth": 22,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s234",
+   "x": 233.2,
+   "y": -168.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s235",
+   "x": 240.8,
+   "y": -173.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s236",
+   "x": 251.2,
+   "y": -171.0,
+   "type": "station",
+   "label": "Vampira",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 10,
+   "label_dy": 15
+  },
+  {
+   "id": "s237",
+   "x": 263.2,
+   "y": -173.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s238",
+   "x": 273.0,
+   "y": -181.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s239",
+   "x": 311.2,
+   "y": -196.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t13",
+   "x": 316.5,
+   "y": -202.5,
+   "type": "t",
+   "label": "",
+   "depth": 14,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s240",
+   "x": 310.5,
+   "y": -220.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e19",
+   "x": 316.5,
+   "y": -231.0,
+   "type": "end",
+   "label": "1010 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s241",
+   "x": 309.0,
+   "y": -208.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s242",
+   "x": 306.0,
+   "y": -217.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e20",
+   "x": 292.5,
+   "y": -221.2,
+   "type": "end",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j52",
+   "x": 284.2,
+   "y": -92.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s243",
+   "x": 291.8,
+   "y": -93.8,
+   "type": "station",
+   "label": "",
+   "depth": 8,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s244",
+   "x": 310.5,
+   "y": -89.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s245",
+   "x": 321.0,
+   "y": -100.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s246",
+   "x": 345.0,
+   "y": -102.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s247",
+   "x": 360.8,
+   "y": -124.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e21",
+   "x": 380.2,
+   "y": -130.5,
+   "type": "end",
+   "label": "811 m",
+   "depth": 10,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j53",
+   "x": 228.8,
+   "y": 72.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s248",
+   "x": 249.0,
+   "y": 90.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s249",
+   "x": 258.8,
+   "y": 90.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s250",
+   "x": 268.5,
+   "y": 95.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s251",
+   "x": 254.2,
+   "y": 113.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s252",
+   "x": 266.2,
+   "y": 129.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s253",
+   "x": 267.8,
+   "y": 144.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s254",
+   "x": 276.8,
+   "y": 148.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s255",
+   "x": 291.8,
+   "y": 143.2,
+   "type": "station",
+   "label": "",
+   "depth": 8,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s256",
+   "x": 295.5,
+   "y": 156.8,
+   "type": "station",
+   "label": "Snakeman's Escape",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": 0,
+   "label_dy": 14
+  },
+  {
+   "id": "s257",
+   "x": 308.2,
+   "y": 156.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s258",
+   "x": 317.2,
+   "y": 144.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s259",
+   "x": 342.8,
+   "y": 134.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s260",
+   "x": 346.5,
+   "y": 138.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t14",
+   "x": 351.8,
+   "y": 138.8,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s261",
+   "x": 360.0,
+   "y": 139.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s262",
+   "x": 368.2,
+   "y": 131.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "t15",
+   "x": 375.0,
+   "y": 129.8,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s263",
+   "x": 385.5,
+   "y": 128.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s264",
+   "x": 383.2,
+   "y": 115.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s265",
+   "x": 403.5,
+   "y": 114.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s266",
+   "x": 408.8,
+   "y": 119.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e22",
+   "x": 428.2,
+   "y": 123.0,
+   "type": "end",
+   "label": "800 m, continues",
+   "depth": 8,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "label_dx": -5,
+   "label_dy": 17
+  },
+  {
+   "id": "s267",
+   "x": 369.8,
+   "y": 123.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j54",
+   "x": 356.2,
+   "y": 122.2,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j55",
+   "x": 351.8,
+   "y": 120.0,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s268",
+   "x": 346.5,
+   "y": 116.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s269",
+   "x": 346.5,
+   "y": 108.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "s270",
+   "x": 336.8,
+   "y": 105.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "e23",
+   "x": 336.0,
+   "y": 99.8,
+   "type": "end",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j56",
+   "x": -382.4,
+   "y": -270.1,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j57",
+   "x": -110.2,
+   "y": -202.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j58",
+   "x": -15.2,
+   "y": -47.3,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j59",
+   "x": -34.5,
+   "y": 22.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j60",
+   "x": -98.6,
+   "y": 82.4,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j61",
+   "x": -25.3,
+   "y": 168.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j62",
+   "x": -19.3,
+   "y": 171.5,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j63",
+   "x": 53.8,
+   "y": 124.7,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j64",
+   "x": 21.8,
+   "y": 57.8,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j65",
+   "x": 221.1,
+   "y": 55.9,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  },
+  {
+   "id": "j66",
+   "x": -199.2,
+   "y": 71.3,
+   "type": "jump",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null
+  }
+ ],
+ "edges": [
+  {
+   "from": "ent",
+   "to": "s1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s1",
+   "to": "t-main",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t-main",
+   "to": "s2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s2",
+   "to": "j1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s3",
+   "to": "s4",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s4",
+   "to": "s5",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s5",
+   "to": "s6",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j2",
+   "to": "s7",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s7",
+   "to": "s8",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s8",
+   "to": "s9",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s9",
+   "to": "s10",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s10",
+   "to": "s11",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s11",
+   "to": "j3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j3",
+   "to": "s12",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s12",
+   "to": "t1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t1",
+   "to": "s13",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s13",
+   "to": "s14",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s14",
+   "to": "s15",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s15",
+   "to": "j4",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j4",
+   "to": "s16",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s17",
+   "to": "j5",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j5",
+   "to": "s18",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s18",
+   "to": "s19",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s19",
+   "to": "s20",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s21",
+   "to": "s22",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s22",
+   "to": "s23",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s23",
+   "to": "j56",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s24",
+   "to": "s25",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s25",
+   "to": "s26",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s26",
+   "to": "s27",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s27",
+   "to": "s28",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s29",
+   "to": "j6",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j6",
+   "to": "s30",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s30",
+   "to": "s31",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s31",
+   "to": "s32",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s32",
+   "to": "s33",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s33",
+   "to": "e1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j7",
+   "to": "s34",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s34",
+   "to": "s35",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s35",
+   "to": "s36",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s36",
+   "to": "e2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j8",
+   "to": "s37",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s37",
+   "to": "s38",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s38",
+   "to": "s39",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s39",
+   "to": "e3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j9",
+   "to": "s40",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s41",
+   "to": "s42",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s43",
+   "to": "t2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t2",
+   "to": "s44",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s44",
+   "to": "s45",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s45",
+   "to": "j10",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j10",
+   "to": "s46",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s46",
+   "to": "s47",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s47",
+   "to": "s48",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s48",
+   "to": "s49",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s49",
+   "to": "s50",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s50",
+   "to": "s51",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s51",
+   "to": "s52",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s52",
+   "to": "e4",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t2",
+   "to": "s53",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s53",
+   "to": "s54",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s54",
+   "to": "j11",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j11",
+   "to": "s55",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s55",
+   "to": "s56",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s56",
+   "to": "s57",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s57",
+   "to": "e5",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j12",
+   "to": "s58",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s58",
+   "to": "s59",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s59",
+   "to": "t3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t3",
+   "to": "s60",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s60",
+   "to": "s61",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s61",
+   "to": "s62",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s62",
+   "to": "s63",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s63",
+   "to": "s64",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s64",
+   "to": "s65",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s65",
+   "to": "e6",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t3",
+   "to": "s66",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s66",
+   "to": "s67",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s67",
+   "to": "e7",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s68",
+   "to": "j13",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j13",
+   "to": "s69",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s69",
+   "to": "s70",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s70",
+   "to": "s71",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s71",
+   "to": "s72",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s72",
+   "to": "s73",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s73",
+   "to": "t4",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t4",
+   "to": "s74",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s74",
+   "to": "e8",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t4",
+   "to": "s75",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s75",
+   "to": "s76",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s76",
+   "to": "s77",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s79",
+   "to": "t5",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t5",
+   "to": "s80",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s80",
+   "to": "s81",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s81",
+   "to": "s82",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s82",
+   "to": "s83",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s83",
+   "to": "s84",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s84",
+   "to": "j14",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s85",
+   "to": "j15",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j16",
+   "to": "s86",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s86",
+   "to": "s87",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s87",
+   "to": "s88",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s88",
+   "to": "j17",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j18",
+   "to": "s89",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s89",
+   "to": "s90",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s90",
+   "to": "j19",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s91",
+   "to": "e9",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j20",
+   "to": "s92",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s92",
+   "to": "s93",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s93",
+   "to": "s94",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s94",
+   "to": "s95",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s95",
+   "to": "s96",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s96",
+   "to": "s97",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s97",
+   "to": "s98",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s98",
+   "to": "s99",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s99",
+   "to": "j21",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j22",
+   "to": "s100",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s100",
+   "to": "t6",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t6",
+   "to": "s101",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s101",
+   "to": "s102",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s102",
+   "to": "s103",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s103",
+   "to": "j23",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s104",
+   "to": "e10",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t-main",
+   "to": "s105",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s105",
+   "to": "s106",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s106",
+   "to": "s107",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s107",
+   "to": "s108",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s108",
+   "to": "j59",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j24",
+   "to": "s109",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s109",
+   "to": "s110",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s110",
+   "to": "s111",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s111",
+   "to": "s112",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s112",
+   "to": "s113",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s114",
+   "to": "s115",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s115",
+   "to": "t7",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t7",
+   "to": "s116",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s116",
+   "to": "s117",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s117",
+   "to": "j25",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s118",
+   "to": "s119",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s119",
+   "to": "s120",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s120",
+   "to": "e11",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j26",
+   "to": "s121",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s122",
+   "to": "j28",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s123",
+   "to": "s124",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s124",
+   "to": "s125",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s125",
+   "to": "j29",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j29",
+   "to": "s126",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s126",
+   "to": "s127",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s128",
+   "to": "s129",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s130",
+   "to": "s131",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s131",
+   "to": "s132",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s132",
+   "to": "s133",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s133",
+   "to": "j30",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j31",
+   "to": "s134",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s134",
+   "to": "j32",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j33",
+   "to": "s135",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s135",
+   "to": "s136",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s136",
+   "to": "s137",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s137",
+   "to": "e12",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t8",
+   "to": "s138",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s138",
+   "to": "s139",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s139",
+   "to": "j34",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j34",
+   "to": "j35",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j35",
+   "to": "j62",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s140",
+   "to": "s141",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s141",
+   "to": "s142",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s142",
+   "to": "s143",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s144",
+   "to": "s145",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s145",
+   "to": "s146",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j36",
+   "to": "s147",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s147",
+   "to": "j37",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j37",
+   "to": "s148",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s148",
+   "to": "s149",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s149",
+   "to": "s150",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s150",
+   "to": "s151",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s151",
+   "to": "s152",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s152",
+   "to": "s153",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s153",
+   "to": "s154",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s154",
+   "to": "s155",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s155",
+   "to": "s156",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s156",
+   "to": "s157",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s157",
+   "to": "s158",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s158",
+   "to": "e13",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j38",
+   "to": "s159",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s159",
+   "to": "s160",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s160",
+   "to": "s161",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s161",
+   "to": "s162",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s162",
+   "to": "s163",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s163",
+   "to": "s164",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s164",
+   "to": "s165",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s165",
+   "to": "t9",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t9",
+   "to": "s166",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s166",
+   "to": "s167",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s167",
+   "to": "t10",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t10",
+   "to": "s168",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s168",
+   "to": "s169",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s169",
+   "to": "s170",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s170",
+   "to": "e14",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t9",
+   "to": "s171",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s171",
+   "to": "s172",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s172",
+   "to": "s173",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s173",
+   "to": "s174",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s174",
+   "to": "t10",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j39",
+   "to": "s175",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s175",
+   "to": "s176",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s177",
+   "to": "s178",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j41",
+   "to": "s179",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s179",
+   "to": "s180",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s180",
+   "to": "s181",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s181",
+   "to": "s182",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s182",
+   "to": "s183",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s183",
+   "to": "s184",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s184",
+   "to": "s185",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s185",
+   "to": "j42",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j43",
+   "to": "s186",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s186",
+   "to": "s187",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s187",
+   "to": "s188",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s188",
+   "to": "e15",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s189",
+   "to": "e16",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j45",
+   "to": "s190",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s190",
+   "to": "s191",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s191",
+   "to": "s192",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s192",
+   "to": "s193",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s193",
+   "to": "s194",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s194",
+   "to": "s195",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s197",
+   "to": "j46",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j47",
+   "to": "s198",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s198",
+   "to": "s199",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s199",
+   "to": "s200",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s200",
+   "to": "s201",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s201",
+   "to": "s202",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s202",
+   "to": "s203",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s203",
+   "to": "s204",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s204",
+   "to": "s205",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s205",
+   "to": "t11",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t11",
+   "to": "s206",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s206",
+   "to": "s207",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s207",
+   "to": "s208",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s208",
+   "to": "j48",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t11",
+   "to": "s209",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j50",
+   "to": "s210",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s210",
+   "to": "s211",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s211",
+   "to": "s212",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s212",
+   "to": "s213",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s213",
+   "to": "s214",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s214",
+   "to": "j51",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j51",
+   "to": "s215",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s215",
+   "to": "s216",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s216",
+   "to": "s217",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s217",
+   "to": "s218",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s218",
+   "to": "s219",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s219",
+   "to": "s220",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s220",
+   "to": "t12",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t12",
+   "to": "s221",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s221",
+   "to": "s222",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s222",
+   "to": "s223",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s223",
+   "to": "s224",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s224",
+   "to": "s225",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s225",
+   "to": "s226",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s226",
+   "to": "s227",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s227",
+   "to": "s228",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s228",
+   "to": "s229",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s229",
+   "to": "s230",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s230",
+   "to": "e18",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t12",
+   "to": "s231",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s231",
+   "to": "s232",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s232",
+   "to": "s233",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s233",
+   "to": "s234",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s234",
+   "to": "s235",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s235",
+   "to": "s236",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s236",
+   "to": "s237",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s237",
+   "to": "s238",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s239",
+   "to": "t13",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s240",
+   "to": "e19",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t13",
+   "to": "s241",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s241",
+   "to": "s242",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s242",
+   "to": "e20",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j52",
+   "to": "s243",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s243",
+   "to": "s244",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s244",
+   "to": "s245",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s245",
+   "to": "s246",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s246",
+   "to": "s247",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s247",
+   "to": "e21",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j53",
+   "to": "s248",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s248",
+   "to": "s249",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s249",
+   "to": "s250",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s251",
+   "to": "s252",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s252",
+   "to": "s253",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s253",
+   "to": "s254",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s254",
+   "to": "s255",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s255",
+   "to": "s256",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s257",
+   "to": "s258",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s259",
+   "to": "s260",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s260",
+   "to": "t14",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t14",
+   "to": "s261",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s262",
+   "to": "t15",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t15",
+   "to": "s263",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s263",
+   "to": "s264",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s264",
+   "to": "s265",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s265",
+   "to": "s266",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t15",
+   "to": "s267",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j54",
+   "to": "t14",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j55",
+   "to": "s268",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s268",
+   "to": "s269",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s269",
+   "to": "s270",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s270",
+   "to": "e23",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j7",
+   "to": "j6",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j56",
+   "to": "s24",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j8",
+   "to": "j56",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j9",
+   "to": "j5",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j12",
+   "to": "j4",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j16",
+   "to": "j13",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j15",
+   "to": "j16",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j17",
+   "to": "j57",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j18",
+   "to": "j3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j20",
+   "to": "j19",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j21",
+   "to": "j58",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j14",
+   "to": "j22",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j22",
+   "to": "j2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j23",
+   "to": "j1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j59",
+   "to": "j24",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j39",
+   "to": "j59",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j41",
+   "to": "j24",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j60",
+   "to": "s144",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j40",
+   "to": "j60",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j42",
+   "to": "j35",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j38",
+   "to": "j34",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j49",
+   "to": "j61",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j62",
+   "to": "j61",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j48",
+   "to": "j62",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j33",
+   "to": "j63",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j26",
+   "to": "j64",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j27",
+   "to": "j25",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j31",
+   "to": "j28",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j32",
+   "to": "j29",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j53",
+   "to": "j65",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j55",
+   "to": "j54",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j52",
+   "to": "j51",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j43",
+   "to": "j37",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j46",
+   "to": "j47",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j45",
+   "to": "j36",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j66",
+   "to": "j36",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j44",
+   "to": "j66",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j11",
+   "to": "j10",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "j50",
+   "to": "j30",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "jump"
+  },
+  {
+   "from": "t8",
+   "to": "j63",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s127",
+   "to": "j65",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j19",
+   "to": "s91",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s238",
+   "to": "s239",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j44",
+   "to": "s189",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s40",
+   "to": "s41",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s113",
+   "to": "j64",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s143",
+   "to": "j60",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s3",
+   "to": "j58",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s114",
+   "to": "j64",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s128",
+   "to": "j65",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s122",
+   "to": "j63",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s16",
+   "to": "s17",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s250",
+   "to": "s251",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j1",
+   "to": "j58",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s121",
+   "to": "j27",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s176",
+   "to": "s177",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s78",
+   "to": "s79",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s178",
+   "to": "j40",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s146",
+   "to": "j66",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s267",
+   "to": "j54",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t1",
+   "to": "j57",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s20",
+   "to": "s21",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t6",
+   "to": "s104",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s129",
+   "to": "s130",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s266",
+   "to": "e22",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t13",
+   "to": "s240",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s196",
+   "to": "s197",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s140",
+   "to": "j61",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s77",
+   "to": "s78",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j28",
+   "to": "s123",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s209",
+   "to": "j49",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t7",
+   "to": "t8",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j57",
+   "to": "s68",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s261",
+   "to": "s262",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j25",
+   "to": "s118",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s42",
+   "to": "s43",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s6",
+   "to": "j2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t5",
+   "to": "s85",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s195",
+   "to": "s196",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s28",
+   "to": "s29",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "e17",
+   "to": "j47",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s259",
+   "to": "s258",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s256",
+   "to": "s257",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  }
+ ],
+ "areas": [],
+ "lines": [],
+ "notes": "Traced from the Jailhouse cave lines map by Dave Marlow (survey and cartography, February 2020, 6015 m surveyed; published by cave-ha.com). It credits J. Coke, L. Conlin, B. Phillips, C. Sutton, C. Weber and T. Young as the main explorers of the Muknal Remote Siphon. The map shows the major passages for navigation and not the entire system. It has no north arrow: north was checked against the QRSS survey Muknal Remote Siphon by James G. Coke IV (2001, AMCS Activities Newsletter 26), whose sheet has magnetic north (2001) up; the two agree to within about 2 degrees. The scale bar in the scan is about 8 % off, so the scale (0.75 m per pixel) comes from the surveyed length, the penetrations printed on the map and the QRSS survey, which agree. Depths are the underlined numbers on the map, in metres. Labels in metres at line ends are the penetration printed on the map. A dot on the map is drawn as a jump to the nearest line; the jump from the upper loop towards the line east of the Muknal Siphon is the least certain. In the west one line passes under another, which the map marks as underlying passage with two arrows. The drawing shows a T at the upper arrow, but the scan does not show whether the lines join there or only cross. Mini Dome has a dot and a short stroke on the map and is only a label here. South Vault is called South Fault on the QRSS survey.",
+ "origin": {
+  "lat": 20.18832,
+  "lon": -87.48985
+ },
+ "underlay": null,
+ "id": "mex-jailhouse-1",
+ "site_id": "mex-jailhouse",
+ "sort": 0,
+ "revision": 1,
+ "updated_at": "2026-12-31T12:00:00+00:00",
+ "changelog": [
+  {
+   "revision": 1,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "First version"
+  }
+ ]
+}

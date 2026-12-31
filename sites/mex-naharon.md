@@ -21,7 +21,8 @@ access:
   note: Turn off MEX 307 here; the site is about 0.4 km further on an unpaved track.
 location_visibility: exact
 water: fresh
-halocline: false
+halocline: true
+halocline_m: 18.3
 summary: A dark cave near Tulum, also called Cristal, where the walls absorb the light and the skeleton
   known as Eve of Naharon was found.
 default_map: drawn:mex-naharon-1
@@ -32,8 +33,12 @@ sources:
 verified: web
 geo_source: OSM node Cenote Cristal, 135 m north of the highway, which fits the survey; the old point
   (way/436959255) was 394 m north of the road
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Halocline at 18.3 m, as the named source says
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis

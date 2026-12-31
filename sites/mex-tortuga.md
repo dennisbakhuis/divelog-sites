@@ -11,8 +11,8 @@ type: cave
 lat: 20.27748
 lon: -87.47545
 access:
-  lat: 20.27027
-  lon: -87.48159
+  lat: 20.26954
+  lon: -87.48086
   note: Turn off QR 109 here; the site is about 1.0 km further on an unpaved track.
 location_visibility: exact
 water: fresh
@@ -25,8 +25,12 @@ sources:
 - Cave Ha, Tortuga Cenote — https://cave-ha.com/2023/05/10/tortuga-cenote/
 - First-hand observation (Dennis Bakhuis)
 geo_source: OSM node/8072931644
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Turn-off corrected to where the shared track leaves the QR 109 (OSM way/866113035)
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis

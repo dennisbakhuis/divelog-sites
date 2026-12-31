@@ -12,7 +12,7 @@ type: sea
 lat: 51.67241
 lon: 4.12663
 location_visibility: exact
-water: fresh
+water: salt
 halocline: false
 summary: A boat dive just outside the harbour of Bruinisse, over a hilly bottom covered with oysters.
 default_map: drawn:nld-plaat-oude-tonge-1
@@ -21,8 +21,12 @@ sources:
 - Duikersgids, Plaat van Oude Tonge — https://www.duikersgids.nl/en/plaat-van-oude-tonge
 - Rijkswaterstaat, Plaat van Oude Tonge — https://www.rijkswaterstaat.nl/nieuws/archief/2024/02/bescherming-natuurgebied-plaat-van-oude-tonge-boekt-broedsucces
 geo_source: OSM way/141929147
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Water is salt, as the text says
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
