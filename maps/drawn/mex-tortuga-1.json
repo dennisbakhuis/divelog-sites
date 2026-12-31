@@ -1956,7 +1956,7 @@
    "x": -75.0,
    "y": 266.0,
    "type": "object",
-   "label": "shell 1",
+   "label": "Fossil turtle shell",
    "depth": null,
    "object_kind": "turtle",
    "left": null,
@@ -3465,7 +3465,7 @@
    ]
   }
  ],
- "notes": "Traced from the cave-ha.com cave lines map (https://cave-ha.com/2023/05/10/tortuga-cenote/). Underlined depths in m; the scan stops where the numbers with an arrow are: they give the penetration from the entrance at that point and the line continues beyond the map, so no line ends are marked. Line starts at the surface tied to a log. The tie-off right after the entrance is a jump to the shallow east line. At T1 (Gateway), the first T, straight on stays in the shallow First Strike Run (fresh water, ~362 m, ↓17 m) and left drops into the deeper saltwater zone (↓24 m, Sam's Short Cut); a jump north leaves from T1 itself and, a few metres down the deep branch, a jump leads back east to the line around Belly Rubber. Passage names, the restrictions and the depths without a number on the cave-ha map come from the 1992–93 Cappelli/Ferra survey (feet converted to metres). The south line reaches Cenote Kim Ha. Positions are approximate.",
+ "notes": "Traced from the cave-ha.com cave lines map (https://cave-ha.com/2023/05/10/tortuga-cenote/). Underlined depths in m; the scan stops where the numbers with an arrow are: they give the penetration from the entrance at that point and the line continues beyond the map, so no line ends are marked. Line starts at the surface tied to a log. The tie-off right after the entrance is a jump to the shallow east line. At T1 (Gateway), the first T, straight on stays in the shallow First Strike Run (fresh water, ~362 m, ↓17 m) and left drops into the deeper saltwater zone (↓24 m, Sam's Short Cut); a jump north leaves from T1 itself and, a few metres down the deep branch, a jump leads back east to the line around Belly Rubber. Passage names, the restrictions and the depths without a number on the cave-ha map come from the 1992–93 Cappelli/Ferra survey (feet converted to metres). The south line reaches Cenote Kim Ha. The cave got its nickname from two fossilised turtle shells; one is marked, the place of the other is not known here. Positions are approximate.",
  "origin": {
   "lat": 20.27748,
   "lon": -87.47545
@@ -3474,9 +3474,15 @@
  "id": "mex-tortuga-1",
  "site_id": "mex-tortuga",
  "sort": 0,
- "revision": 11,
+ "revision": 12,
  "updated_at": "2026-09-29T14:10:57.017420Z",
  "changelog": [
+  {
+   "revision": 12,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The fossil turtle shell has its name"
+  },
   {
    "revision": 11,
    "date": "2026-12-31",
