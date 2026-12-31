@@ -58,8 +58,9 @@ The Dunraven was built by C. Mitchell and Co. in Newcastle upon Tyne and launche
 ## The wreck
 
 She left Liverpool in January 1876 with steel and timber for Bombay, and was loaded there with
-spices, cotton and muslin for the way back. In April 1876 she struck the reef. Fourteen hours later
-she slid off, capsized and sank in 25 m of water.
+spices, cotton and muslin for the way back. In April 1876 she struck the reef south of Beacon Rock,
+at the southern end of what is now the Ras Muhammad National Park. Fourteen hours later she slid
+off, capsized and sank in 25 m of water.
 
 Local fishermen rescued the crew of 25 from the lifeboats. The Board of Trade found Captain Care
 negligent and took his certificate for a year.

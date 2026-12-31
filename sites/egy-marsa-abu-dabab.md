@@ -13,7 +13,7 @@ location_visibility: exact
 water: salt
 halocline: false
 summary: A sheltered bay north of Marsa Alam with a large seagrass bed, where turtles nest and dugongs
-  are seen.
+  are seen. It is accessed only from the shore.
 default_map: drawn:egy-marsa-abu-dabab-1
 sources:
 - First-hand observation (Dennis Bakhuis)
@@ -24,8 +24,8 @@ changelog:
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text rewritten, depths, distance and the list of rules for boats removed as not confirmed by an
-    official source, source added
+  note: Text rewritten, depths and distance removed as unconfirmed, access rules as HEPCA gives them,
+    source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -34,4 +34,9 @@ changelog:
 
 Marsa Abu Dabab is a sheltered bay north of Marsa Alam with one of the largest seagrass beds of the
 region. Turtles nest here and dugongs are seen in the bay. Boats and fishing nets are a danger to
-both, and rangers are stationed at the bay.
+both.
+
+Motor boats may not enter the bay, and safari and day boats may not send guests in. The bay is
+accessed only from the shore. The number of visitors, snorkellers and divers included, is
+controlled. Two rangers of the Red Sea Protectorate are stationed at the bay. Parts of the seagrass
+are reported closed to divers and snorkellers. HEPCA does not mention this, so ask the rangers.

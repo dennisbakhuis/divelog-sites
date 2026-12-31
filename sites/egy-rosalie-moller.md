@@ -56,4 +56,6 @@ crew got away in the lifeboats. Two men were lost.
 ## The wreck
 
 She sits upright on the seabed west of Gubal Seghir, with the bow at about 40 m. Both masts have
-fallen over the port side and the funnel is broken. The holds and cabins are full of fish.
+fallen over the port side and the funnel is broken. The holds and cabins are full of fish. A short
+dive is possible without technical training, but the Red Sea Wreck Project advises to make it a
+technical dive.

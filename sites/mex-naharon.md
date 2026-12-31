@@ -55,8 +55,8 @@ Naharón is also called Cristal. Everything in the cave is dark, and the walls a
 lamp. Tannic acid from a swamp 8 km further west has stained the rock dark brown over thousands of
 years. Below the halocline, at 18 m, the salt water has bleached the rock.
 
-The main line leads to Chac's Room, about 518 m in. Other passages are the Desconocido Dome line to
-the Double Domes, the Southwestern Sacbe and the Southern Sacbe, which runs on towards Mayan Blue.
+The main line leads to Chac's Room. Other passages are the Desconocido Dome line to the Double
+Domes, the Southwestern Sacbe and the Southern Sacbe, which runs on towards Mayan Blue.
 
 ## The exploration
 

@@ -39,6 +39,7 @@ changelog:
 
 The Bells is a chimney in the reef a little north of the Blue Hole. Divers go down through it and
 come out on a ledge at about 27 m. From there they swim south along the wall, to the saddle at about
-7 m that leads into the Blue Hole.
+7 m that leads into the Blue Hole. The wall below the ledge drops far beyond diving depth. Dive
+centres take divers with an advanced certificate here, to 30 m.
 
 At the bottom of the Bells is a small arch at 26 m, which is not the Arch of the Blue Hole.

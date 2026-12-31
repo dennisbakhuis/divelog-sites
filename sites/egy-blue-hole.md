@@ -56,7 +56,16 @@ The Blue Hole is a sinkhole in the reef a few kilometres north of Dahab, on the 
 just over 100 m deep. A shallow opening of about 6 m deep, the saddle, connects it to the sea.
 
 Deeper down is the Arch, a tunnel of 26 m long to the open sea, with its ceiling at 55 m. On the
-seaward side the bottom drops to about 120 m.
+seaward side the bottom falls to about 120 m, and from there the floor drops steeply to more than
+1,000 m.
+
+The Arch looks shorter than it is: divers report a tunnel of less than 10 m. A current often flows
+through it into the hole, which makes the swim longer. Divers who miss the opening can go on down
+past it.
+
+A policeman is reported to be posted at the site to check that divers go with a certified guide, and
+the dive centres are reported to ask for a technical certificate for the Arch. Ask a dive centre in
+Dahab for the rules of the moment.
 
 ## Accidents
 

@@ -35,4 +35,5 @@ changelog:
 
 Umm Gamar is a small island off Hurghada. The name means mother of the moon, which is said to come
 from its crescent shape. The plateau on the south side, at 14 to 24 m, is where the boats moor and
-where most dives are made. On the east side is a deep wall.
+where most dives are made. On the east side is a deep wall. Current is reported at the north end of
+the island.

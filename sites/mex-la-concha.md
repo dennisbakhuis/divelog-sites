@@ -57,8 +57,8 @@ over white sand.
 ## The cave
 
 A narrow gateway in the limestone leads into the cave, which drops straight to 10 m and stays there.
-There are columns, stalagmites, stalactites and helictites, and the visibility is always clear. The
-line to Cenote Fenomeno is 232 m long. There is a sidemount restriction at 229 m from the entrance.
+There are columns, stalagmites, stalactites and helictites, and the water is clear. The line to
+Cenote Fenomeno is 232 m long. There is a sidemount restriction at 229 m from the entrance.
 
 Exploration started in January 2007, when this was part of the Aktun Hu system. Robbie Schmittner
 connected Aktun Hu to the Nohoch Nah Chich part of Sistema Sac Actun on 30 January 2011.

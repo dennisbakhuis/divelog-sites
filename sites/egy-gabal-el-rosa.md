@@ -16,8 +16,7 @@ lon: 34.80933
 location_visibility: exact
 water: salt
 halocline: false
-summary: A bay just south of Brayka Bay, north of Marsa Alam, with a coral garden that is dived from the
-  beach and by boat.
+summary: A bay just south of Brayka Bay, north of Marsa Alam, with a coral garden that is dived by boat.
 default_map: drawn:egy-gabal-el-rosa-1
 verified: web
 sources:
@@ -40,8 +39,7 @@ changelog:
   note: Imported from the personal log
 ---
 
-Gabal el Rosa is a bay just south of Brayka Bay, north of Marsa Alam. It is dived from the beach and
-by boat.
+Gabal el Rosa is a bay just south of Brayka Bay, north of Marsa Alam. It is dived by boat.
 
 In 2007 there was a coral garden with lots of relief, and a spot with lots of soft coral and many
 anemonefish.

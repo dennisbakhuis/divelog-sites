@@ -37,8 +37,8 @@ changelog:
 ---
 
 From November to March a large number of pregnant bull sharks come to the coast off Playa del
-Carmen. They stay until February or March. Divers kneel on the sand in the current to watch them.
-The mooring is about 1.2 km off the beach, south of the ferry pier.
+Carmen. They stay until February or March. Divers kneel on the sand in the current to watch them, at
+about 25 to 30 m. The mooring is about 1.2 km off the beach, south of the ferry pier.
 
 Feeding the sharks is a contested subject in Playa del Carmen. Some dive centres feed them and
 others are against it.

@@ -17,4 +17,5 @@ the Canyon, the Blue Hole and the Bells to the north. Gabr el Bint, further sout
 is reached by boat.
 
 The Blue Hole is the best-known site. It is just over 100 m deep, and the Arch, a tunnel at 55 m, is
-its main hazard.
+its main hazard: it looks shorter than it is, and many divers have died there. The wall at Gabr el
+Bint drops to about 60 m, so depth is a hazard there too.

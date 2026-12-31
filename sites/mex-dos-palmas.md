@@ -58,7 +58,7 @@ steps lead down to a wooden deck.
 ## The cave
 
 Four permanent lines start near the platform. Upstream it is about 1 km against the flow to Cenote
-Dos Ojos, and downstream about 600 m to Cenote Nicte Ha. The cave is about 10 m deep at most.
+Dos Ojos, and downstream about 600 m to Cenote Nicte Ha. The cave is about 11 m deep at most.
 
 Steve Gerrard, Mark Grant, George Irvine and Bill Mee were the first explorers, in September 1992.
 Dos Ojos was a system of its own until 2018, when a team led by Robbie Schmittner connected it to

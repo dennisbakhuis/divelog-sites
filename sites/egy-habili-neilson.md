@@ -28,8 +28,8 @@ changelog:
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text rewritten, size, depths, the nickname and the identification with Sha'ab el Nabaa removed
-    from the text as unconfirmed
+  note: Text rewritten, size, the nickname and the identification with Sha'ab el Nabaa removed from the
+    text as unconfirmed, depth of the reef top kept as reported
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -40,6 +40,8 @@ changelog:
   note: Imported from the personal log
 ---
 
-Habili Neilson is a reef off Abu Dabab, north of Marsa Alam. It is dived from a boat.
+Habili Neilson is a reef off Abu Dabab, north of Marsa Alam. It is dived from a boat. The top of the
+reef is reported to stay 2 to 3 m below the surface. No source was found for this, so ask the dive
+centre.
 
 In 2007 the coral was in good condition, with large schools of glassfish above the reef.

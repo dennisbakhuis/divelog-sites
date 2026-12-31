@@ -53,5 +53,5 @@ overgrown in many colours.
 ## The Barge
 
 Of the Barge only a few metal spars are left, at 10 to 16 m on a flat bottom close to the reef.
-Nobody knows its history. Divers come for the animals: morays of many sizes, scorpionfish and
-stonefish. It is a well-known night dive.
+Nobody knows its history. A regular current runs over it. Divers come for the animals: morays of
+many sizes, scorpionfish and stonefish. It is a well-known night dive.

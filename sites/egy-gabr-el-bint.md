@@ -39,5 +39,5 @@ changelog:
 Gabr el Bint means the grave of the girl. It lies about 15 km south of Dahab and there is no road to
 it. Divers come by boat, or over land by 4x4 and camel.
 
-The wall is cut by chasms, ravines and overhangs and drops to about 60 m. Most dives stay above 30
-m.
+The wall is cut by chasms, ravines and overhangs and drops to about 60 m, so depth can get away from
+a diver here. Most dives stay above 30 m.

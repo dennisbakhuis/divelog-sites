@@ -34,4 +34,5 @@ changelog:
 
 Small Gubal Island, or Gubal Seghir, is the smaller of the two Gubal islands in the Strait of Gubal.
 On its reef lies the Barge, a few metal spars at 10 to 16 m that are known for their morays and as a
-night dive. The wreck of the Ulysses lies on the north side of the island.
+night dive. A regular current runs over it. The wreck of the Ulysses lies on the north side of the
+island.
