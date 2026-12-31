@@ -27,13 +27,15 @@ sources:
 - First-hand observation (Dennis Bakhuis)
 - FFESSM, Commission nationale de plongée souterraine, bulletins on souterraine.ffessm.fr
 - Survey plan of 1999 (report N. Lasson), published by Plongée Souterraine FFS, source of the drawn map
+- The Connexion, British diver found dead in cave in south-west France — https://www.connexionfrance.com/news/british-diver-found-dead-in-cave-in-south-west-france/816344
 geo_source: Published GPS coordinates; the old point (OSM node/1349677129) was 130 m off
 revision: 4
 changelog:
 - revision: 4
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text rewritten from the 1999 survey and the FFESSM bulletin, the reported ban named with a pointer to the federation
+  note: Text rewritten from the 1999 survey and the FFESSM bulletin, the reported ban named with a pointer
+    to the federation
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -53,7 +55,7 @@ From the pool the main gallery goes down. There is a restriction at 23 m and a b
 m, about 380 m from the pool.
 
 Beyond the choke the cave goes much deeper. Xavier Méniscus reached 195 m here. A diver died in 2001
-during a deep dive.
+during a deep dive, and another in September 2026.
 
 A temporary ban on diving beyond the open pool has been reported here. Check the current situation
 with the French cave diving federation (plongeesout.ffspeleo.fr) before you go.

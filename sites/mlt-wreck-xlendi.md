@@ -46,7 +46,8 @@ the island.
 
 The wreck ended up upside down, and the part above the deck was crushed. It rests on a sand slope at
 about 42 m on the shore side and 44 m on the sea side. The propellers, one at each end, are the
-shallowest point at about 32 m. Going inside is not recommended, as the wreck is unstable.
+shallowest point at about 32 m. Going inside is not recommended, as the wreck is unstable. The depth
+is beyond the recreational limit, so it is a decompression dive.
 
 The ferries Karwela and Cominoland were scuttled close by in 2006. The Xlendi lies about 60 m west
 of the Karwela.

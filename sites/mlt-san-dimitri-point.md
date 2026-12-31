@@ -23,11 +23,13 @@ changelog:
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text shortened, Whale Cave and Tal-Barba Cave with their length removed as unconfirmed
+  note: Text shortened, Whale Cave and Tal-Barba Cave with their length removed as unconfirmed, the calm
+    day kept as reported
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-San Dimitri Point is the westernmost point of Gozo and is dived from a boat.
+San Dimitri Point is the westernmost point of Gozo and is dived from a boat. It is reported that the
+point is exposed and can only be dived on a calm day, which a dive centre can confirm.

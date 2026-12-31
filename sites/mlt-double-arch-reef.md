@@ -34,5 +34,5 @@ changelog:
 
 Double Arch is a reef about 200 m off Xwejni Bay on the north coast of Gozo, just outside
 Marsalforn. Two large rock arches stand on top of each other here. The top of the reef is at about
-17 m and the greatest depth is 36 m. Divers swim out from the bay, which takes around 20 minutes
-under water. Barracuda often circle the reef.
+17 m and the greatest depth is 36 to 37 m. Divers swim out from the bay, which takes around 20
+minutes under water. Barracuda often circle the reef.

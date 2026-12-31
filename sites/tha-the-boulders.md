@@ -25,8 +25,8 @@ changelog:
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text rewritten in plain words, depths and the remark about visitors removed as unconfirmed, position
-    as the source gives it, source added
+  note: Text rewritten in plain words, depths and the remark about visitors removed as unconfirmed, current
+    kept, position as the source gives it, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -35,4 +35,4 @@ changelog:
 
 Boulder City is a large granite outcrop about 1 km off the east coast of Similan Island 3, with
 boulders scattered over a flat sandy bottom. The current can bring whale sharks and manta rays now
-and then.
+and then, and it can be strong.

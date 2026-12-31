@@ -53,7 +53,8 @@ changelog:
 
 The Blue Hole is a round hole of about 10 m across in the rock shore at Dwejra, on the west coast of
 Gozo. Divers walk to it over about 200 m of rocks. The hole is about 15 m deep, and an underwater
-arch at about 9 m leads to the open sea. On the other side of the hole is a large cave.
+arch at about 9 m leads to the open sea. On the other side of the hole is a large cave. Outside the
+arch the wall goes much deeper, to more than 30 m.
 
 Next to the Blue Hole stood the Azure Window, a rock arch of about 28 m high. It collapsed after
 heavy storms on 8 March 2017, and nothing of it is visible above water. The remains are now dived as

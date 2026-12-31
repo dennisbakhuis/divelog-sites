@@ -19,4 +19,6 @@ out, as a dye test showed in 1947. The Ressel and Marchepied lie on the Célé n
 starts in the bed of the Lot and Landenouse is near Cajarc. Trou Madame is at Cénevières, Font del
 Truffe near Lacave and Combe Nègre on the Dordogne near Souillac.
 
-The Ressel is the longest of them, explored to about 4 km from the entrance.
+Diving at the Fontaine Saint-Georges and beyond the open pool of Saint-Sauveur has been reported as
+prohibited. Check the current situation with the French cave diving federation
+(plongeesout.ffspeleo.fr) before you go.

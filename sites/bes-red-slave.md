@@ -40,7 +40,7 @@ changelog:
   date: '2026-12-31'
   author: Dennis Bakhuis
   note: Text rewritten in plain words, number and colours of the obelisks and size of the huts removed
-    as the sources differ, sources added
+    as the sources differ, exposure and timed entry kept as reported, sources added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -54,7 +54,8 @@ changelog:
 Red Slave is a marked shore site near the southern tip of Bonaire, next to the second group of slave
 huts. It runs from 6 to 25 m and is recommended for experienced divers only. Horse-eye jacks and
 turtles are seen here, and schools of baitfish that are chased by bigger fish. There can be a lot of
-current.
+current. It is reported that the site is exposed to the wind and that entry and exit have to be
+timed, which a local dive shop can confirm.
 
 The stone huts were built in 1850 as shelter for the enslaved people who worked in the salt pans.
 Some of them lived in Rincon, in the north of the island, and walked home for the weekend. In 1837

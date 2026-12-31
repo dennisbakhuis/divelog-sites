@@ -25,7 +25,7 @@ changelog:
   date: '2026-12-31'
   author: Dennis Bakhuis
   note: Text rewritten in plain words, distance to land, depth and length of the boat ride removed as
-    unconfirmed, source added
+    unconfirmed, current and level kept, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -34,4 +34,5 @@ changelog:
 
 Hin Daeng, the red rock, lies in open sea in Mu Koh Lanta National Marine Park, about 90 km south of
 Phi Phi. Only some bare rocks show above water. The rock is named after its red soft corals and is
-known for manta rays and whale sharks. Hin Muang lies next to it.
+known for manta rays and whale sharks. Hin Muang lies next to it. The current can be strong, and it
+is reported as no site for beginners.

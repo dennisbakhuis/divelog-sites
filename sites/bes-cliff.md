@@ -24,8 +24,8 @@ changelog:
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text rewritten, a small cliff from 6 to 23 m as the source gives it, not a vertical wall with
-    black coral, source added
+  note: Text rewritten, a small cliff from 6 to 23 m as the source gives it, deeper reef from an own dive,
+    not a vertical wall with black coral, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -33,6 +33,6 @@ changelog:
 ---
 
 Cliff is a marked site on the west coast of Bonaire, in front of the Hamlet Oasis villas north of
-Kralendijk. A small cliff lies directly under the buoy, and the site runs from 6 to 23 m. Under
-water is a stone memorial with a plaque and a dive flag, placed by Captain Don for divers who have
-died.
+Kralendijk. A small cliff lies directly under the buoy, and the site is given as 6 to 23 m. The reef
+goes on deeper than that, to at least 27 m. Under water is a stone memorial with a plaque and a dive
+flag, placed by Captain Don for divers who have died.

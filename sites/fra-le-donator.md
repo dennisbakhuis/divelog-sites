@@ -26,7 +26,7 @@ changelog:
   date: '2026-12-31'
   author: Dennis Bakhuis
   note: Text rewritten from the named source, renamed Petite Terre in 1933 and Prosper Schiaffino in 1939,
-    the other ships of the company removed as unconfirmed
+    the other ships of the company removed as unconfirmed, strong current kept
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -46,6 +46,6 @@ Port-Cros and Porquerolles. The mine nearly split the ship in two, and five peop
 
 ## The wreck
 
-The wreck stands upright on flat sand, between 35 and 51 m. The forward hold was torn open by the
-mine, and the bow has come loose and leans to port. The aft holds have the wine tanks. The aft mast
-fell in 1999. On the stern castle is an iron steering wheel.
+The wreck stands upright on flat sand, between 35 and 51 m. The current here can be strong. The
+forward hold was torn open by the mine, and the bow has come loose and leans to port. The aft holds
+have the wine tanks. The aft mast fell around 2000. On the stern castle is an iron steering wheel.

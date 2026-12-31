@@ -27,7 +27,7 @@ changelog:
   date: '2026-12-31'
   author: Dennis Bakhuis
   note: Text rewritten in plain words, year of discovery, length of the ridge, distances and the deepest
-    wall removed as unconfirmed, source added
+    wall removed as unconfirmed, current kept, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -36,4 +36,5 @@ changelog:
 
 Hin Muang, the purple rock, lies next to Hin Daeng in Mu Koh Lanta National Marine Park, about 90 km
 south of Phi Phi. The rock stays under water, and its walls are covered with purple soft corals. One
-side levels out at around 60 m. Manta rays and whale sharks are among the main attractions.
+side levels out at around 60 m. Manta rays and whale sharks are among the main attractions. The
+current can be strong.

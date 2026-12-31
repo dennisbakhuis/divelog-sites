@@ -14,7 +14,7 @@ Lanta, with a cave of three chambers called the Cathedral.
 Hin Daeng (red rock) and Hin Muang (purple rock) are two rocks next to each other in open sea, about
 90 km south of Phi Phi. They are named after the colour of their soft corals. Of Hin Daeng some bare
 rocks show above water, and Hin Muang stays under water. Both are known for manta rays and whale
-sharks.
+sharks, and the current can be strong at both.
 
 ## Sources
 

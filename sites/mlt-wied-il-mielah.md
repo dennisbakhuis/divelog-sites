@@ -25,8 +25,8 @@ changelog:
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text rewritten in plain words, description of the wall and the claim about dive traffic removed
-    as unconfirmed, source added
+  note: Text rewritten in plain words, the claim about dive traffic removed as unconfirmed, depth of the
+    wall from an own dive, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -35,4 +35,4 @@ changelog:
 
 Wied il-Mielaħ is a valley on the north-west coast of Gozo, north of the village of Għarb. It ends
 at the sea in a natural limestone arch, the Wied il-Mielaħ Window. A narrow staircase along the rock
-leads almost down to the water.
+leads almost down to the water. The wall under the arch is deep, more than 40 m.

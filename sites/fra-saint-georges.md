@@ -36,8 +36,8 @@ changelog:
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text rewritten, date of the dye test added, the 114 days and the details of the
-    show cave removed, the reported ban named with a pointer to the federation
+  note: Text rewritten, date of the dye test added, the 114 days and the details of the show cave removed,
+    the reported ban named with a pointer to the federation
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis

@@ -33,5 +33,5 @@ changelog:
 ---
 
 Koh Bida Nok is a tiny limestone island about 2 km south of Phi Phi Leh. Its cliffs drop straight
-into the blue and are covered with soft corals and anemones. Leopard sharks and blacktip reef sharks
-are seen often, and blue-spotted stingrays lie half buried in the sand.
+down and are covered with soft corals and anemones. Leopard sharks and blacktip reef sharks are seen
+often, and blue-spotted stingrays lie half buried in the sand.

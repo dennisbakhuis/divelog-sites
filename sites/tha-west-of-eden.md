@@ -24,8 +24,8 @@ changelog:
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text rewritten in plain words, depths and the claim about the coral removed as unconfirmed, island
-    number explained, source added
+  note: Text rewritten in plain words, depths and the claim about the coral removed as unconfirmed, swell
+    and current kept, island number explained, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -33,4 +33,5 @@ changelog:
 ---
 
 West of Eden lies on the west side of Ko Payu, the island that divers call Similan Island 7. It has
-a hard coral reef and massive granite boulders.
+a hard coral reef and massive granite boulders. There can be swell and current on this side of the
+island.

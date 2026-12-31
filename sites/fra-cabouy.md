@@ -34,8 +34,8 @@ changelog:
 - revision: 4
   date: '2026-12-31'
   author: Dennis Bakhuis
-  note: Text rewritten in plain words, flow and the 1.2 km to Saint-Sauveur removed as unconfirmed, Pou
-    Meyssens added from the survey
+  note: Text rewritten in plain words, the 1.2 km to Saint-Sauveur removed as unconfirmed, flow kept as
+    reported, Pou Meyssens added from the survey
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -54,5 +54,5 @@ The Gouffre de Cabouy is the spring of the Ouysse, a river that runs underground
 below Rocamadour. The spring of Saint-Sauveur, about 1 km to the west, feeds the same river.
 
 The cave is large. The passage is about 30 m deep near the pool and gets gradually shallower further
-in. At 782 m from the entrance a second opening, the Gouffre de Pou Meyssens, reaches the same
-passage.
+in. It is a spring, and noticeable flow against the diver on the way in has been reported. At 782 m
+from the entrance a second opening, the Gouffre de Pou Meyssens, reaches the same passage.

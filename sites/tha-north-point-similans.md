@@ -24,7 +24,7 @@ changelog:
   date: '2026-12-31'
   author: Dennis Bakhuis
   note: Text rewritten in plain words, the chimneys removed as unconfirmed, depths as the source gives
-    them, source added
+    them, current kept, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -32,5 +32,5 @@ changelog:
 ---
 
 North Point lies about 50 m off the north shore of Ko Ba-ngu, Similan Island 9. The boulders start
-at 8 m and the sand lies at 30 to 35 m. It is dived as a drift dive, and it is also called Triple
-Arches.
+at 8 m and the sand lies at 30 to 35 m. There can be current around the point. It is dived as a
+drift dive, and it is also called Triple Arches.
