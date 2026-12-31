@@ -1,0 +1,1378 @@
+{
+ "version": 3,
+ "kind": "stickmap",
+ "title": "Marchepied survey",
+ "north": 0.0,
+ "nodes": [
+  {
+   "id": "entrance",
+   "x": 0.0,
+   "y": 0.0,
+   "type": "entrance",
+   "label": "Marchepied",
+   "depth": 6.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s1",
+   "x": 15.7,
+   "y": 4.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "narrow",
+   "x": 30.1,
+   "y": 10.0,
+   "type": "restriction",
+   "label": "40 m",
+   "depth": 8.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s2",
+   "x": 44.6,
+   "y": 14.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "t63",
+   "x": 55.6,
+   "y": 17.9,
+   "type": "t",
+   "label": "63 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "up1",
+   "x": 58.1,
+   "y": 5.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "up-end",
+   "x": 57.6,
+   "y": -8.3,
+   "type": "end",
+   "label": "",
+   "depth": 2.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s3",
+   "x": 63.5,
+   "y": 22.3,
+   "type": "station",
+   "label": "",
+   "depth": 10.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s4",
+   "x": 63.5,
+   "y": 32.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s5",
+   "x": 61.3,
+   "y": 44.6,
+   "type": "station",
+   "label": "100 m",
+   "depth": 13.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s6",
+   "x": 55.6,
+   "y": 52.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s7",
+   "x": 55.6,
+   "y": 59.1,
+   "type": "station",
+   "label": "",
+   "depth": 16.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s8",
+   "x": 64.7,
+   "y": 61.3,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s9",
+   "x": 74.8,
+   "y": 69.1,
+   "type": "station",
+   "label": "",
+   "depth": 16.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s10",
+   "x": 69.1,
+   "y": 73.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "air150",
+   "x": 61.3,
+   "y": 71.3,
+   "type": "air",
+   "label": "150 m",
+   "depth": 6.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s11",
+   "x": 66.9,
+   "y": 81.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s12",
+   "x": 75.7,
+   "y": 90.2,
+   "type": "station",
+   "label": "",
+   "depth": 4.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s13",
+   "x": 80.1,
+   "y": 97.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "air-b",
+   "x": 87.0,
+   "y": 100.2,
+   "type": "air",
+   "label": "Air",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s14",
+   "x": 81.4,
+   "y": 103.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s15",
+   "x": 75.7,
+   "y": 112.5,
+   "type": "station",
+   "label": "200 m",
+   "depth": 4.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s16",
+   "x": 77.9,
+   "y": 119.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s17",
+   "x": 81.4,
+   "y": 130.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s18",
+   "x": 84.8,
+   "y": 141.4,
+   "type": "station",
+   "label": "250 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s19",
+   "x": 89.2,
+   "y": 154.9,
+   "type": "station",
+   "label": "",
+   "depth": 17.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s20",
+   "x": 84.8,
+   "y": 163.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s21",
+   "x": 87.0,
+   "y": 170.6,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s22",
+   "x": 77.9,
+   "y": 171.6,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s23",
+   "x": 67.9,
+   "y": 164.5,
+   "type": "station",
+   "label": "300 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s24",
+   "x": 63.0,
+   "y": 176.7,
+   "type": "station",
+   "label": "",
+   "depth": 10.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s25",
+   "x": 56.9,
+   "y": 186.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s26",
+   "x": 49.5,
+   "y": 192.6,
+   "type": "station",
+   "label": "",
+   "depth": 8.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s27",
+   "x": 34.8,
+   "y": 187.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s28",
+   "x": 25.0,
+   "y": 181.6,
+   "type": "station",
+   "label": "350 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s29",
+   "x": 12.7,
+   "y": 174.3,
+   "type": "station",
+   "label": "",
+   "depth": 5.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s30",
+   "x": 5.4,
+   "y": 164.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s31",
+   "x": -6.9,
+   "y": 155.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s32",
+   "x": -24.0,
+   "y": 152.2,
+   "type": "station",
+   "label": "400 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s33",
+   "x": -33.8,
+   "y": 149.8,
+   "type": "station",
+   "label": "",
+   "depth": 4.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s34",
+   "x": -31.4,
+   "y": 157.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "air1",
+   "x": -30.1,
+   "y": 169.4,
+   "type": "air",
+   "label": "450 m, air",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s35",
+   "x": -30.1,
+   "y": 177.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s36",
+   "x": -36.3,
+   "y": 191.4,
+   "type": "station",
+   "label": "",
+   "depth": 3.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s37",
+   "x": -43.6,
+   "y": 203.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s38",
+   "x": -44.9,
+   "y": 213.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s1-end",
+   "x": -43.6,
+   "y": 224.5,
+   "type": "air",
+   "label": "Sump 1 end 510 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s39",
+   "x": -51.0,
+   "y": 233.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s40",
+   "x": -58.3,
+   "y": 242.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s41",
+   "x": -62.0,
+   "y": 255.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "sump2",
+   "x": -62.0,
+   "y": 269.9,
+   "type": "station",
+   "label": "Sump 2 (28 m, -5)",
+   "depth": 5.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s42",
+   "x": -59.6,
+   "y": 278.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s43",
+   "x": -41.2,
+   "y": 277.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s44",
+   "x": -26.5,
+   "y": 273.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s45",
+   "x": -15.4,
+   "y": 268.6,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s46",
+   "x": -11.8,
+   "y": 277.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s47",
+   "x": -4.4,
+   "y": 285.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s48",
+   "x": 2.9,
+   "y": 282.1,
+   "type": "station",
+   "label": "670 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s49",
+   "x": 10.3,
+   "y": 277.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "sump3",
+   "x": 17.6,
+   "y": 273.5,
+   "type": "air",
+   "label": "Sump 3 (668 m, -69)",
+   "depth": 4.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s50",
+   "x": 23.8,
+   "y": 284.6,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s51",
+   "x": 27.5,
+   "y": 294.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s52",
+   "x": 32.4,
+   "y": 301.7,
+   "type": "station",
+   "label": "",
+   "depth": 10.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s53",
+   "x": 38.5,
+   "y": 310.3,
+   "type": "station",
+   "label": "750 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "end",
+   "x": 42.2,
+   "y": 318.9,
+   "type": "end",
+   "label": "S3 continues",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  }
+ ],
+ "edges": [
+  {
+   "from": "entrance",
+   "to": "s1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s1",
+   "to": "narrow",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "narrow",
+   "to": "s2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s2",
+   "to": "t63",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t63",
+   "to": "s3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s3",
+   "to": "s4",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s4",
+   "to": "s5",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s5",
+   "to": "s6",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s6",
+   "to": "s7",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s7",
+   "to": "s8",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s8",
+   "to": "s9",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s9",
+   "to": "s10",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s11",
+   "to": "s12",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s12",
+   "to": "s13",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s14",
+   "to": "s15",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s15",
+   "to": "s16",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s16",
+   "to": "s17",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s17",
+   "to": "s18",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s18",
+   "to": "s19",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s19",
+   "to": "s20",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s20",
+   "to": "s21",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s21",
+   "to": "s22",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s22",
+   "to": "s23",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s23",
+   "to": "s24",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s24",
+   "to": "s25",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s25",
+   "to": "s26",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s26",
+   "to": "s27",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s27",
+   "to": "s28",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s28",
+   "to": "s29",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s29",
+   "to": "s30",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s30",
+   "to": "s31",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s31",
+   "to": "s32",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s32",
+   "to": "s33",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s33",
+   "to": "s34",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s34",
+   "to": "air1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "air1",
+   "to": "s35",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s35",
+   "to": "s36",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s36",
+   "to": "s37",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s37",
+   "to": "s38",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s38",
+   "to": "s1-end",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s1-end",
+   "to": "s39",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s39",
+   "to": "s40",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s40",
+   "to": "s41",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s41",
+   "to": "sump2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "sump2",
+   "to": "s42",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s42",
+   "to": "s43",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s43",
+   "to": "s44",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s44",
+   "to": "s45",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s45",
+   "to": "s46",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s46",
+   "to": "s47",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s47",
+   "to": "s48",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s48",
+   "to": "s49",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s49",
+   "to": "sump3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "sump3",
+   "to": "s50",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s50",
+   "to": "s51",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s51",
+   "to": "s52",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s52",
+   "to": "s53",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s53",
+   "to": "end",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t63",
+   "to": "up1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "up1",
+   "to": "up-end",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s10",
+   "to": "air150",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "air150",
+   "to": "s11",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s13",
+   "to": "air-b",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "air-b",
+   "to": "s14",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  }
+ ],
+ "areas": [],
+ "lines": [
+  {
+   "id": "pool",
+   "kind": "shoreline",
+   "label": "",
+   "depth": null,
+   "closed": true,
+   "points": [
+    {
+     "x": -4.4,
+     "y": -1.7
+    },
+    {
+     "x": 0.5,
+     "y": -2.7
+    },
+    {
+     "x": 5.4,
+     "y": -1.2
+    },
+    {
+     "x": 4.9,
+     "y": 1.7
+    },
+    {
+     "x": -0.7,
+     "y": 2.2
+    },
+    {
+     "x": -4.4,
+     "y": 0.7
+    }
+   ]
+  },
+  {
+   "id": "cele",
+   "kind": "shoreline",
+   "label": "Célé",
+   "depth": null,
+   "closed": false,
+   "points": [
+    {
+     "x": -24.0,
+     "y": 2.2
+    },
+    {
+     "x": -14.2,
+     "y": 1.5
+    },
+    {
+     "x": -4.4,
+     "y": 0.7
+    }
+   ]
+  }
+ ],
+ "notes": "Plan traced from the 2007 survey by Nadir Lasson published on plongeesout (Plongée Souterraine FFS), drawn to 750 m; sump 3 continues beyond the plan to a boulder choke at about 1338 m from the entrance (-57 m, low point -69 m), which is not drawn. The entrance is the small spring pool on the Célé bank; the first 40 m are too narrow to turn round in, sump 1 runs 510 m (max -17 m) with small air bells at 150 m and near 190 m, then an air gallery, the 28 m sump 2 and the start of sump 3. Depths and distances are the survey's spot labels; the survey's north is magnetic (2007), the line is drawn on the passage centreline and positions are approximate (within about 5 m). The side passage at 63 m rising to -2 m is drawn as shown on the survey without further detail.",
+ "origin": {
+  "lat": 44.54011,
+  "lon": 1.76501
+ },
+ "underlay": null,
+ "id": "fra-marchepied-1",
+ "site_id": "fra-marchepied",
+ "sort": 0,
+ "revision": 1,
+ "updated_at": "2026-09-29T18:32:28.822869Z",
+ "changelog": [
+  {
+   "revision": 1,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "Moved here from the personal log"
+  }
+ ]
+}

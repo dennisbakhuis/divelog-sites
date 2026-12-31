@@ -21,10 +21,15 @@ location_visibility: exact
 water: fresh
 halocline: false
 summary: A resurgence in the Ouysse basin near Lacave, six kilometres north-east of Rocamadour.
+default_map: drawn:fra-truffe-1
 verified: web
 geo_source: OSM node/4286676101
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

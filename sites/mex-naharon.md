@@ -24,13 +24,18 @@ water: fresh
 halocline: false
 summary: The dark cave — tannic water, black walls, no natural light — and the place where one of the
   oldest human skeletons in the Americas was found.
+default_map: drawn:mex-naharon-1
 sources:
 - Wikipedia, Eve of Naharon — https://en.wikipedia.org/wiki/Eve_of_Naharon
 verified: web
 geo_source: OSM node Cenote Cristal, 135 m north of the highway, which fits the survey; the old point
   (way/436959255) was 394 m north of the road
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

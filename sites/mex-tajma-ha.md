@@ -21,12 +21,17 @@ location_visibility: exact
 water: fresh
 halocline: true
 summary: Its own small system north-west of Minotauro, feeding it but never physically connected.
+default_map: drawn:mex-tajma-ha-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: Published cenote coordinates
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

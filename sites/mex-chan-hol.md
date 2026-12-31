@@ -21,11 +21,16 @@ water: fresh
 halocline: false
 summary: An entrance to Sistema Toh Ha, and the cave that produced the Chan Hol skeletons — among the
   oldest human remains found anywhere in the Americas.
+default_map: drawn:mex-chan-hol-1
 sources:
 - Wikipedia, Chan Hol — https://en.wikipedia.org/wiki/Chan_Hol
 geo_source: Wikipedia (Chan Hol cave, Sistema Toh Ha)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

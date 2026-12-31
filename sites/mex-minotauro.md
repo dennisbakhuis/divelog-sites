@@ -19,11 +19,16 @@ water: fresh
 halocline: false
 summary: A small six-entrance system at Puerto Aventuras that shares its water with Tajma Ha, whose nearest
   passages are sixty metres away, and has never been connected to it.
+default_map: drawn:mex-minotauro-1
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: OSM node/4119697081, Cenote Minotaur
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

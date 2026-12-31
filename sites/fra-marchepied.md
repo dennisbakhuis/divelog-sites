@@ -22,12 +22,17 @@ water: fresh
 halocline: false
 summary: Two and a half kilometres downstream of the Ressel on the same bank, draining the same network
   — and too narrow to turn round in for the first forty metres.
+default_map: drawn:fra-marchepied-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: OSM, natural=spring Marche-Pied, Monteils, Marcilhac-sur-Celé
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

@@ -19,12 +19,17 @@ location_visibility: exact
 water: fresh
 halocline: false
 summary: An independent resurgence into the Lot below Cajarc with no named system behind it — 2 134 m surveyed and 122 m deep.
+default_map: drawn:fra-landenouse-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: GPS on the 2021-2024 survey of Source de Landenouse
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

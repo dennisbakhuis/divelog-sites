@@ -20,13 +20,18 @@ water: fresh
 halocline: false
 summary: The largest diveable mine in Germany — flooded slate workings in the Sauerland, dived on a fixed
   line through square-cut galleries.
+default_map: drawn:deu-nuttlar-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: OSM node/2462086596 Kaiser-Wilhelm-Stollen adit (the dive entrance); the old point was the
   village centre, node/205444224
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

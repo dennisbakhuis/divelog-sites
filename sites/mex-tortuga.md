@@ -20,9 +20,14 @@ halocline: true
 halocline_m: 19.0
 summary: Connected to the Kim Ha line in 2004, and the pair never got a sistema name — 2.5 km of passage
   belonging to nothing in particular.
+default_map: drawn:mex-tortuga-1
 geo_source: OSM node/8072931644
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

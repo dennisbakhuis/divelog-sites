@@ -24,12 +24,17 @@ water: fresh
 halocline: false
 summary: Where the underground river of the Gouffre de Padirac comes back to the surface — proved by a
   dye trace in 1947 that took 114 days to arrive.
+default_map: drawn:fra-saint-georges-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: OSM way/298494648
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

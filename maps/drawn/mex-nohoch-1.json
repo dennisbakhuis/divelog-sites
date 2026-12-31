@@ -1,0 +1,1361 @@
+{
+ "version": 3,
+ "kind": "stickmap",
+ "title": "Nohoch cavern zone",
+ "north": 0.0,
+ "nodes": [
+  {
+   "id": "cenote",
+   "x": 0.0,
+   "y": 0.0,
+   "type": "entrance",
+   "label": "Cenote Nohoch Nah Chich",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "cav-a",
+   "x": -2.8,
+   "y": -13.1,
+   "type": "station",
+   "label": "Cavern line",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c1",
+   "x": -6.0,
+   "y": -17.3,
+   "type": "station",
+   "label": "",
+   "depth": 2.4,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c2",
+   "x": -9.1,
+   "y": -21.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c3",
+   "x": -16.9,
+   "y": -35.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c4",
+   "x": -19.8,
+   "y": -37.5,
+   "type": "station",
+   "label": "",
+   "depth": 4.7,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c5",
+   "x": -21.2,
+   "y": -50.6,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c6",
+   "x": -21.2,
+   "y": -67.1,
+   "type": "station",
+   "label": "",
+   "depth": 6.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c7",
+   "x": -28.8,
+   "y": -82.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c8",
+   "x": -30.4,
+   "y": -90.3,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c9",
+   "x": -35.3,
+   "y": -115.1,
+   "type": "station",
+   "label": "",
+   "depth": 6.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "t1",
+   "x": -39.7,
+   "y": -133.9,
+   "type": "t",
+   "label": "",
+   "depth": 6.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c10",
+   "x": -50.6,
+   "y": -139.5,
+   "type": "station",
+   "label": "",
+   "depth": 1.3,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c11",
+   "x": -58.5,
+   "y": -137.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c12",
+   "x": -56.5,
+   "y": -151.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c13",
+   "x": -60.1,
+   "y": -157.3,
+   "type": "station",
+   "label": "",
+   "depth": 4.5,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c14",
+   "x": -63.7,
+   "y": -163.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c15",
+   "x": -60.9,
+   "y": -168.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c16",
+   "x": -51.4,
+   "y": -172.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c17",
+   "x": -47.4,
+   "y": -178.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c18",
+   "x": -42.7,
+   "y": -185.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c19",
+   "x": -35.5,
+   "y": -190.3,
+   "type": "station",
+   "label": "",
+   "depth": 4.3,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c20",
+   "x": -25.2,
+   "y": -184.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c21",
+   "x": -31.5,
+   "y": -177.6,
+   "type": "station",
+   "label": "",
+   "depth": 1.8,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c22",
+   "x": -37.1,
+   "y": -176.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c23",
+   "x": -41.7,
+   "y": -171.2,
+   "type": "station",
+   "label": "",
+   "depth": 3.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c268",
+   "x": -46.2,
+   "y": -166.1,
+   "type": "station",
+   "label": "268 m · Puerta del Cielo",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c24",
+   "x": -41.1,
+   "y": -161.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c25",
+   "x": -32.3,
+   "y": -150.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c26",
+   "x": -33.1,
+   "y": -140.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c27",
+   "x": -29.2,
+   "y": -116.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c28",
+   "x": -23.8,
+   "y": -110.5,
+   "type": "station",
+   "label": "",
+   "depth": 5.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c29",
+   "x": -23.4,
+   "y": -102.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c30",
+   "x": -25.2,
+   "y": -92.3,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c31",
+   "x": -25.4,
+   "y": -80.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c32",
+   "x": -15.1,
+   "y": -78.8,
+   "type": "station",
+   "label": "",
+   "depth": 6.6,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c33",
+   "x": -11.5,
+   "y": -63.3,
+   "type": "station",
+   "label": "",
+   "depth": 6.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c34",
+   "x": -4.8,
+   "y": -62.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c35",
+   "x": -2.4,
+   "y": -59.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c36",
+   "x": 3.4,
+   "y": -54.6,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c37",
+   "x": 21.6,
+   "y": -46.4,
+   "type": "station",
+   "label": "",
+   "depth": 4.5,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c38",
+   "x": 30.0,
+   "y": -49.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c39",
+   "x": 34.9,
+   "y": -42.3,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c40",
+   "x": 25.0,
+   "y": -32.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "c41",
+   "x": 17.9,
+   "y": -31.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "cav-b",
+   "x": 3.2,
+   "y": -10.3,
+   "type": "station",
+   "label": "487 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "ml-start",
+   "x": -15.9,
+   "y": -22.6,
+   "type": "station",
+   "label": "Cave line",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m42",
+   "x": -19.0,
+   "y": -24.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m43",
+   "x": -21.8,
+   "y": -34.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m44",
+   "x": -32.1,
+   "y": -64.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m45",
+   "x": -35.7,
+   "y": -94.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m46",
+   "x": -39.9,
+   "y": -101.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m47",
+   "x": -46.4,
+   "y": -108.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m48",
+   "x": -45.6,
+   "y": -130.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m49",
+   "x": -63.9,
+   "y": -130.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m50",
+   "x": -73.8,
+   "y": -133.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m51",
+   "x": -77.2,
+   "y": -147.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m52",
+   "x": -75.6,
+   "y": -158.5,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m53",
+   "x": -68.8,
+   "y": -187.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m54",
+   "x": -65.3,
+   "y": -192.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m55",
+   "x": -66.5,
+   "y": -197.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "heavens-gate",
+   "x": -71.6,
+   "y": -205.4,
+   "type": "station",
+   "label": "Heaven's Gate · ~275 m",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "m56",
+   "x": -78.8,
+   "y": -213.3,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "ml-cont",
+   "x": -80.8,
+   "y": -216.1,
+   "type": "station",
+   "label": "Upstream →",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  }
+ ],
+ "edges": [
+  {
+   "from": "cenote",
+   "to": "cav-a",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "cav-a",
+   "to": "c1",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c1",
+   "to": "c2",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c2",
+   "to": "c3",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c3",
+   "to": "c4",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c4",
+   "to": "c5",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c5",
+   "to": "c6",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c6",
+   "to": "c7",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c7",
+   "to": "c8",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c8",
+   "to": "c9",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c9",
+   "to": "t1",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "t1",
+   "to": "c10",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c10",
+   "to": "c11",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c11",
+   "to": "c12",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c12",
+   "to": "c13",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c13",
+   "to": "c14",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c14",
+   "to": "c15",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c15",
+   "to": "c16",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c16",
+   "to": "c17",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c17",
+   "to": "c18",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c18",
+   "to": "c19",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c19",
+   "to": "c20",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c20",
+   "to": "c21",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c21",
+   "to": "c22",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c22",
+   "to": "c23",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c23",
+   "to": "c268",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c268",
+   "to": "c24",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c24",
+   "to": "c25",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c25",
+   "to": "c26",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c26",
+   "to": "t1",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "t1",
+   "to": "c27",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c27",
+   "to": "c28",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c28",
+   "to": "c29",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c29",
+   "to": "c30",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c30",
+   "to": "c31",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c31",
+   "to": "c32",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c32",
+   "to": "c33",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c33",
+   "to": "c34",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c34",
+   "to": "c35",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c35",
+   "to": "c36",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c36",
+   "to": "c37",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c37",
+   "to": "c38",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c38",
+   "to": "c39",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c39",
+   "to": "c40",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c40",
+   "to": "c41",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "c41",
+   "to": "cav-b",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "cav-b",
+   "to": "cenote",
+   "distance": null,
+   "azimuth": null,
+   "note": "cavern line",
+   "style": "line"
+  },
+  {
+   "from": "cenote",
+   "to": "ml-start",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "ml-start",
+   "to": "m42",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m42",
+   "to": "m43",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m43",
+   "to": "m44",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m44",
+   "to": "m45",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m45",
+   "to": "m46",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m46",
+   "to": "m47",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m47",
+   "to": "m48",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m48",
+   "to": "m49",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m49",
+   "to": "m50",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m50",
+   "to": "m51",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m51",
+   "to": "m52",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m52",
+   "to": "m53",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m53",
+   "to": "m54",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m54",
+   "to": "m55",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m55",
+   "to": "heavens-gate",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "heavens-gate",
+   "to": "m56",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  },
+  {
+   "from": "m56",
+   "to": "ml-cont",
+   "distance": null,
+   "azimuth": null,
+   "note": "cave line",
+   "style": "line"
+  }
+ ],
+ "areas": [],
+ "lines": [
+  {
+   "id": "cenote-pool",
+   "kind": "shoreline",
+   "label": "",
+   "depth": null,
+   "closed": true,
+   "points": [
+    {
+     "x": -11.3,
+     "y": -10.5
+    },
+    {
+     "x": -2.0,
+     "y": -11.9
+    },
+    {
+     "x": 10.9,
+     "y": -10.9
+    },
+    {
+     "x": 13.3,
+     "y": 3.0
+    },
+    {
+     "x": 12.9,
+     "y": 16.9
+    },
+    {
+     "x": 2.0,
+     "y": 18.8
+    },
+    {
+     "x": -8.9,
+     "y": 17.9
+    },
+    {
+     "x": -11.9,
+     "y": 5.0
+    }
+   ]
+  }
+ ],
+ "notes": "Traced from the cave-ha.com Nohoch Nah Chich cavern line zone map (A. Vronsky, R. Mykhailov, V. Mitina survey, Nov 2024; 25 m scale bar, north up), which covers only the first ~250 m upstream of the cenote: the 487 m cavern line loop (installed Nov 2024) via Puerta del Cielo, and the start of the permanent cave line, which begins about 23 m past the entrance and continues upstream beyond Heaven's Gate into Nohoch Proper. Depths in m from the same map; penetration labels are line distances along the cavern loop. The Parker Turner line, the rest of the upstream delta and the downstream mainline are not drawn: the only source for them is the 1992 CEDAM (Hutchinson) survey, whose scale and orientation could not be matched to this map reliably. Positions are approximate.",
+ "origin": {
+  "lat": 20.29882,
+  "lon": -87.40388
+ },
+ "underlay": null,
+ "id": "mex-nohoch-1",
+ "site_id": "mex-nohoch",
+ "sort": 0,
+ "revision": 1,
+ "updated_at": "2026-09-29T18:14:54.998524Z",
+ "changelog": [
+  {
+   "revision": 1,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "Moved here from the personal log"
+  }
+ ]
+}

@@ -17,12 +17,17 @@ location_visibility: exact
 water: fresh
 halocline: false
 summary: A flooded slate mine near Willingen with 1.2 km of guide line, known to divers for the miners' boots left underground.
+default_map: drawn:deu-stiefelgrube-christine-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: mine entrance, Schwalefelder Strasse 28, 34508 Willingen; OSM address point
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

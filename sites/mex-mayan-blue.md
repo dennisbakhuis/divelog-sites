@@ -28,13 +28,18 @@ water: fresh
 halocline: true
 halocline_m: 18.0
 summary: An entrance to Ox Bel Ha, the longest underwater cave in the world at nearly 500 km, with tannin-stained fresh water over a halocline at about 18 m.
+default_map: drawn:mex-mayan-blue-1
 sources:
 - Cave Ha, Mayan Blue Cenote — https://cave-ha.com/2024/05/04/mayan-blue-cenote/
 verified: web
 geo_source: OSM way/404630054 Cenote Mayan Blue (Escondido); the old point (way/404630051) was a pool
   600 m WNW
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

@@ -22,9 +22,14 @@ water: fresh
 halocline: false
 summary: An entrance into the Dos Ojos section of Sac Actun, first lined in 1991, and now part of the
   longest underwater cave in the world.
+default_map: drawn:mex-dos-palmas-1
 geo_source: OSM way/405950394
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

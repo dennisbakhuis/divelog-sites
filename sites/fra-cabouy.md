@@ -22,12 +22,17 @@ water: fresh
 halocline: false
 summary: One of the two places where the river Ouysse comes back out of the causse below Rocamadour, after
   disappearing underground kilometres upstream.
+default_map: drawn:fra-cabouy-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: Published survey GPS; the old point (OSM way/590744859) was 140 m north
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
