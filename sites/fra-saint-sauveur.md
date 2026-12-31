@@ -21,10 +21,15 @@ water: fresh
 halocline: false
 summary: The second Ouysse resurgence, 1.2 km west of Cabouy, and a vertical shaft rather than a horizontal
   passage.
+default_map: drawn:fra-saint-sauveur-1
 verified: web
 geo_source: Published GPS coordinates; the old point (OSM node/1349677129) was 130 m off
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

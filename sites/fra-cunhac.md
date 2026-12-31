@@ -17,12 +17,17 @@ water: fresh
 halocline: false
 summary: An independent siphon in the left bank of the Lot below the Saut de la Mounine, named after the
   man who pointed it out to the divers who first explored it in 1994.
+default_map: drawn:fra-cunhac-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: Published GPS coordinates; agrees to 55 m with the Lambert III fix printed on plongeesout.com
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

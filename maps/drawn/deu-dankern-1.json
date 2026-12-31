@@ -903,18 +903,6 @@
     {
      "x": 36.6,
      "y": 40.4
-    },
-    {
-     "x": 46.3,
-     "y": 48.8
-    },
-    {
-     "x": 50.8,
-     "y": 56.8
-    },
-    {
-     "x": 52.9,
-     "y": 63.4
     }
    ]
   },
@@ -958,8 +946,8 @@
      "y": 42.9
     },
     {
-     "x": 43.9,
-     "y": 46.1
+     "x": 37.4,
+     "y": 44.7
     }
    ]
   },
@@ -1120,9 +1108,15 @@
  "id": "deu-dankern-1",
  "site_id": "deu-dankern",
  "sort": 0,
- "revision": 2,
+ "revision": 3,
  "updated_at": "2026-09-29T18:57:50.983733Z",
  "changelog": [
+  {
+   "revision": 3,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The two plateau edges in the south-east end at the shore and no longer run onto the land"
+  },
   {
    "revision": 2,
    "date": "2026-10-10",

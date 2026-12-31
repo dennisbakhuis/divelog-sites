@@ -22,12 +22,17 @@ water: fresh
 halocline: false
 summary: A half-collapsed sinkhole with a derelict bridge over it, a Maya vase on the left-hand line and
   giant ground-sloth bones in a pit on the right.
+default_map: drawn:mex-fenomeno-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: Published cenote coordinates
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

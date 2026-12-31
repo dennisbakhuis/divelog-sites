@@ -23,12 +23,17 @@ water: fresh
 halocline: false
 summary: '"Water cave" in Maya, and Car Wash to everyone else, because taxi drivers used to wash their
   cars in it.'
+default_map: drawn:mex-aktun-ha-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: OSM way/404630053
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

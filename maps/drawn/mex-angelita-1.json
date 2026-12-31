@@ -46,7 +46,7 @@
   {
    "id": "h2s-cloud",
    "kind": "depth",
-   "label": "Hydrogen sulphide cloud 27–30 m",
+   "label": "H2S cloud 27–30 m",
    "depth": 30.0,
    "points": [
     {
@@ -193,7 +193,9 @@
      "x": 12.8,
      "y": -2.3
     }
-   ]
+   ],
+   "label_dx": -13.0,
+   "label_dy": -8.5
   },
   {
    "id": "debris-mound",
@@ -432,9 +434,15 @@
  "id": "mex-angelita-1",
  "site_id": "mex-angelita",
  "sort": 0,
- "revision": 1,
+ "revision": 2,
  "updated_at": "2026-09-29T18:23:16.387897Z",
  "changelog": [
+  {
+   "revision": 2,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The hydrogen sulphide cloud has a shorter name that stands inside the cenote, clear of its rim"
+  },
   {
    "revision": 1,
    "date": "2026-10-10",

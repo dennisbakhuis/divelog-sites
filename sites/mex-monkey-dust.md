@@ -18,9 +18,14 @@ location_visibility: exact
 water: fresh
 halocline: false
 summary: One of the five entrances to Sistema Dos Pisos near Tulum, alongside Balam, Dos Pisos, Dos Pisos Norte and Zooz.
+default_map: drawn:mex-monkey-dust-1
 geo_source: OSM node/6050984397
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

@@ -24,10 +24,15 @@ water: fresh
 halocline: false
 summary: Fed by the Charlan sink at Vidaillac, established by dye trace — the outlet of a system whose
   input is fifteen kilometres away across the causse.
+default_map: drawn:fra-trou-madame-1
 verified: web
 geo_source: OSM node/4143357717
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

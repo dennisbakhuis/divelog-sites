@@ -23,12 +23,17 @@ water: fresh
 halocline: false
 summary: A cenote about 700 m inside the Fenomeno cave, with its own opening in the jungle about 450 m
   west and 400 m north of the entrance you swim in from.
+default_map: drawn:mex-white-river-1
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: 'Map estimate from a published survey: White River cenote about 450 m west and 400 m north
   of Fenomeno (the old point was Fenomeno''s, 596 m off)'
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

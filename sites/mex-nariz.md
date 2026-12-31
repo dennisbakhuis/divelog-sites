@@ -25,12 +25,17 @@ water: fresh
 halocline: true
 summary: A jungle cenote eight kilometres off the highway, on the Sac Actun system, with the dive splitting
   two ways at a T-junction seven metres down.
+default_map: drawn:mex-nariz-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: Published cenote coordinates
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

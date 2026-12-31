@@ -1,0 +1,310 @@
+{
+ "version": 3,
+ "kind": "stickmap",
+ "title": "Stiefelgrube Christine",
+ "north": 0.0,
+ "to_scale": false,
+ "nodes": [
+  {
+   "id": "einstieg",
+   "x": 0.0,
+   "y": 0.0,
+   "type": "entrance",
+   "label": "Einstieg (Bremsberg)",
+   "depth": 0.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s1",
+   "x": 0.0,
+   "y": -17.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "t1",
+   "x": -0.5,
+   "y": -34.5,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s2",
+   "x": 8.0,
+   "y": -43.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s3",
+   "x": 19.5,
+   "y": -60.0,
+   "type": "end",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "t2",
+   "x": -28.0,
+   "y": -36.5,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s5",
+   "x": -28.0,
+   "y": -78.0,
+   "type": "end",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "t3",
+   "x": -64.0,
+   "y": -33.0,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s7",
+   "x": -72.0,
+   "y": -45.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "umkehr",
+   "x": -76.8,
+   "y": -63.0,
+   "type": "marker",
+   "label": "Umkehrpunkt 29.01.2017",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s8",
+   "x": -78.0,
+   "y": -88.0,
+   "type": "end",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s9",
+   "x": -81.0,
+   "y": -21.0,
+   "type": "end",
+   "label": "Kammer mit Pfeilern",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "stiefel",
+   "x": -11.0,
+   "y": -35.5,
+   "type": "station",
+   "label": "Stiefel",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "schild",
+   "x": -46.0,
+   "y": -34.2,
+   "type": "station",
+   "label": "Schild",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  }
+ ],
+ "edges": [
+  {
+   "from": "einstieg",
+   "to": "s1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s1",
+   "to": "t1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t1",
+   "to": "s2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s2",
+   "to": "s3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "t2",
+   "to": "s5",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "t3",
+   "to": "s7",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s7",
+   "to": "umkehr",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "umkehr",
+   "to": "s8",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "t3",
+   "to": "s9",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "t1",
+   "to": "stiefel",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "stiefel",
+   "to": "t2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t2",
+   "to": "schild",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "schild",
+   "to": "t3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  }
+ ],
+ "areas": [],
+ "lines": [],
+ "notes": "Schematic only and not to scale: redrawn from a diver's hand sketch of January 2017, the route in along the Bremsberg from the entry, left at the T along the main gallery past the boots and a sign, then up a side gallery to the turn point. The sketch has no scale and no north: distances assume about 100 m of penetration for a 22-minute dive with 25 bar used, and the orientation is arbitrary (north up is not real north). No published plan of the flooded levels was found; the mine has about 1.2 km of permanent line on the 23 m and 41 m levels (Sabine Kerkau, UnterWasserWelt).",
+ "origin": {
+  "lat": 51.298428,
+  "lon": 8.611831
+ },
+ "underlay": null,
+ "id": "deu-stiefelgrube-christine-1",
+ "site_id": "deu-stiefelgrube-christine",
+ "sort": 0,
+ "revision": 2,
+ "updated_at": "2026-09-29T18:30:43.378493Z",
+ "changelog": [
+  {
+   "revision": 2,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "Marked as not to scale, because the sketch has no scale"
+  },
+  {
+   "revision": 1,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "Moved here from the personal log"
+  }
+ ]
+}

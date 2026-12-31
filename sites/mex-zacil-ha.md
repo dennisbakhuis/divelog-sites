@@ -21,9 +21,14 @@ water: fresh
 halocline: false
 summary: The upstream end of Sistema Aktun Ha, two hundred metres up the road from Car Wash and connected
   to it along the main line.
+default_map: drawn:mex-zacil-ha-1
 geo_source: OSM node/4694441902
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

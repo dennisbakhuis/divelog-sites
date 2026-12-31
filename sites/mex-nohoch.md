@@ -28,12 +28,17 @@ water: fresh
 halocline: false
 summary: '"Giant birdcage" in Maya — the cave that held the world record for the longest underwater system
   through the 1990s, before being absorbed into Sac Actun.'
+default_map: drawn:mex-nohoch-1
 sources:
 - Wikipedia, Sistema Nohoch Nah Chich — https://en.wikipedia.org/wiki/Sistema_Nohoch_Nah_Chich
 verified: web
 geo_source: OSM node/13138337118
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

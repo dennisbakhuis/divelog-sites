@@ -20,12 +20,17 @@ water: fresh
 halocline: false
 summary: Entered through a slot in the limestone that drops straight to ten metres, with two and a half
   kilometres of line and water that is reliably clear.
+default_map: drawn:mex-la-concha-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: Published cenote coordinates
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis

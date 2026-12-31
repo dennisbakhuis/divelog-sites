@@ -19,11 +19,16 @@ water: fresh
 halocline: true
 summary: '"Two floors" — a compact 14 km system with five entrances and a ceiling never more than twenty-five
   metres down.'
+default_map: drawn:mex-dos-pisos-1
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: OSM node/13387694587
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis

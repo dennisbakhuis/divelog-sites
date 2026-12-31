@@ -20,12 +20,17 @@ location_visibility: exact
 water: fresh
 halocline: false
 summary: One of the great exploration caves of Europe — a window into a flooded network draining 330 km² of the Causse de Gramat.
+default_map: drawn:fra-ressel-1
 sources:
 - Divernet, Stanton and Mallinson at the Ressel — https://divernet.com/scuba-diving/the-last-adventure-ric-stanton-and-jason-mallinsons-groundbreaking-dive-into-emergence-du-ressel/
 verified: web
 geo_source: OSM way/1333484918
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Drawn map added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
