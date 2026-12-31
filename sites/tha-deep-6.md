@@ -12,21 +12,23 @@ lon: 97.636748
 location_visibility: exact
 water: salt
 halocline: false
-summary: Boulders and pinnacles off the north tip of Similan 7, soft-coral covered, from 5 m down to 40 m.
+summary: A site at the northern tip of Similan Island 7, with current around the point.
 default_map: drawn:tha-deep-6-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point north of Ko Payu, OSM Similan island 6; approximate
   was 762 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text shortened, depths and the ranking of the site removed as unconfirmed, island number explained
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-Off the northern tip of **Ko Payu**, Similan Island 7. A field of pinnacles and boulder clusters
-running from 5 m down to 40 m, heavily dressed in soft coral and sea fans.
-
-It is generally rated among the top two or three sites in the archipelago, and it is the one where
-the Similan pattern is clearest — the deeper the west-facing granite, the bigger the rocks and the
-stronger the current.
+Deep Six lies at the northern tip of Ko Payu, the island that divers call Similan Island 7. There
+can be current around the point.

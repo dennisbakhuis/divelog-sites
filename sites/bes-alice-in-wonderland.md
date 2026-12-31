@@ -12,24 +12,24 @@ lon: -68.28529
 location_visibility: exact
 water: salt
 halocline: false
-summary: The classic example of Bonaire's southern double reef — an inner reef, a sand valley, and a second
-  reef beyond it that most divers never realise is there.
+summary: A marked site on the double reef in the south-west of Bonaire, from 9 to 30 m.
 default_map: drawn:bes-alice-in-wonderland-1
 sources:
-- First-hand observation (Dennis Bakhuis)
+- InfoBonaire, Alice in Wonderland — https://infobonaire.com/alice-in-wonderland/
 geo_source: OSM node/635881804
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, depths of the sand valley and the state of the outer reef removed
+    as unconfirmed, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-The south coast of Bonaire has something the rest of the island does not: a **double reef**. An
-inner reef starts at about 5 m and slopes down to a **sand valley at 18–20 m**; out across the
-sand, a **second reef** rises again and drops away into deep water.
-
-Alice in Wonderland is the site named for it. The first reef is the one most divers visit;
-reaching the second reef means crossing the sand valley and needs extra planning. The outer reef
-is less visited, in better condition, and has the bigger animals.
+Alice in Wonderland is a marked site on the south-west coast of Bonaire, where the reef is double:
+behind the first reef lies a sand channel, and behind that a second reef. The site runs from 9 to 30
+m. The crossing between the two reefs is the deep part, so it asks for an eye on the depth gauge.

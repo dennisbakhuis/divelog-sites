@@ -6,23 +6,20 @@ waters:
 - Mediterranean Sea
 ---
 
-Gozo is a small island of soft Globigerina limestone and hard Upper Coralline limestone sitting in
-clear, nutrient-poor Mediterranean water. The combination gives it the two things it is known for:
-almost no fish and extraordinary rock. Arches, chimneys, tunnels, caves, and walls that drop
-straight off the shoreline into 50 m of 30-metre visibility.
+Gozo is the second island of Malta. Most sites here are shore dives along a limestone coast with
+arches, tunnels and caves.
 
-Nearly everything is a shore dive, reached by driving to the end of a lane and walking down a
-concrete ramp with your kit.
+At Dwejra on the west coast are the Inland Sea, a lagoon connected to the open sea by a tunnel of
+about 80 m, the Blue Hole and Crocodile Rock. The Azure Window, a rock arch of about 28 m high,
+stood here until it collapsed after heavy storms on 8 March 2017.
 
-The centre of it is **Dwejra** on the west coast, which packs three of the island's set pieces into
-one bay: the **Inland Sea**, a lagoon joined to the open Mediterranean by an 80 m tunnel through
-the cliff; the **Blue Hole**, a limestone shaft dropping through the shore platform and out onto
-the wall at about 26 m; and **Crocodile Rock** on the seaward side. Above the Blue Hole stood the
-**Azure Window**, a 28 m limestone arch. On 8 March 2017, in a storm, the pillar failed and the
-whole arch went into the sea. Nothing of it shows above water now.
+On the north coast are Reqqa Point, the Double Arch off Xwejni and the rock arch of Wied il-Mielaħ.
+San Dimitri Point, the westernmost point of the island, is a boat dive. On the south coast are the
+pinnacle of Ras il-Ħobż and the scuttled ferries off Xatt l-Aħmar, among them the Xlendi. Żurrieq
+Reef is on the main island of Malta, near the Blue Grotto.
 
-The north coast has the wall sites: **Reqqa Point**, the deepest shore wall on the island, and
-**Double Arch** off Xwejni, two stacked natural arches in the reef. The west has **San Dimitri
-Point**, the island's westernmost tip, with caves cut into the cliff. On the south coast
-**Ras il-Ħobż** has the Middle Finger, a pinnacle rising from over 40 m to within 10 m of the
-surface, and **Xatt l-Aħmar** is where Gozo's scuttled wrecks lie, including the **MV Xlendi**.
+## Sources
+
+- Wikipedia, *Azure Window* — https://en.wikipedia.org/wiki/Azure_Window
+- Wikipedia, *Inland Sea, Gozo* — https://en.wikipedia.org/wiki/Inland_Sea,_Gozo
+- Malta Dives, *MV Xlendi* — https://maltadives.com/5201

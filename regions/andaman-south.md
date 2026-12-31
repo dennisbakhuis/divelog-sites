@@ -6,18 +6,18 @@ waters:
 - Andaman Sea
 ---
 
-South of Phuket the geology changes from Similan granite to karst limestone — the same rock that
-makes the Phang Nga sea stacks and the cliffs of Phi Phi. Underwater it produces sheer walls,
-caverns and chimneys instead of boulder piles.
+South of the Similan Islands the rock changes from granite to limestone. Koh Bida Nok and Koh Bida
+Nai are two small limestone islands south of the Phi Phi islands, with cliffs that drop straight
+down and a sand bottom where leopard sharks rest. Koh Haa is a group of small islands near Koh
+Lanta, with a cave of three chambers called the Cathedral.
 
-**Koh Bida Nok** and **Koh Bida Nai** are two limestone islets south of Phi Phi Leh, their walls
-dropping to about 25 m over sand, and they are the reliable place in Thailand to find leopard
-sharks lying on the bottom. **Koh Haa**, further south towards Koh Lanta, is a ring of five islets
-around a sheltered lagoon, with a large air-filled cavern known as the Cathedral and a chimney that
-runs from 18 m up into the rock.
+Hin Daeng (red rock) and Hin Muang (purple rock) are two rocks next to each other in open sea, about
+90 km south of Phi Phi. They are named after the colour of their soft corals. Of Hin Daeng some bare
+rocks show above water, and Hin Muang stays under water. Both are known for manta rays and whale
+sharks.
 
-Out in open water sit the two pinnacles that make the trip: **Hin Daeng** (Red Rock) and **Hin
-Muang** (Purple Rock), 500 m apart, 70 km from the nearest land. Hin Daeng barely breaks the
-surface; Hin Muang never does, which is why it took until the 1980s to be found. Hin Muang's wall
-is the deepest in Thailand, running past 70 m, and its purple name comes from the soft coral that
-covers it. Both are manta and whale-shark sites, and both carry serious current.
+## Sources
+
+- Dive The World, *Phi Phi Islands diving sites* — https://dive-the-world.com/diving-sites-thailand-phi-phi-islands.php
+- Dive The World, *Hin Daeng and Hin Muang* — https://dive-the-world.com/diving-sites-thailand-hin-daeng-hin-muang.php
+- Lonely Planet, *Ko Haa* — https://www.lonelyplanet.com/points-of-interest/ko-haa/1525254

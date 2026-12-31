@@ -14,14 +14,21 @@ lon: -68.40097
 location_visibility: exact
 water: salt
 halocline: false
-summary: A north-west coast site between Karpata and Nukove that does not appear on the standard maps.
+summary: A remote shore site on the north-west coast of Bonaire with dense coral.
 default_map: drawn:bes-candy-land-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Candyland — https://www.duikersgids.nl/en/candyland
+- InfoBonaire, Dive site map — https://infobonaire.com/scuba-diving/dive-site-map/
 geo_source: Published dive-site coordinates, Candyland
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, guesses about the name and the number of visitors removed, sources
+    added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -32,10 +39,8 @@ changelog:
   note: Imported from the personal log
 ---
 
-On the north-west coast, between **Karpata** and **Nukove**. It is not one of the 65 Bonaire dive
-sites carried in OpenStreetMap and it is missing from several of the printed site lists, which
-suggests it is either a local name for a stretch of reef between two marked sites, or a marker
-that has come and gone.
-
-The coast here is ironshore terrace with a steep drop-off close in, and it is among the least
-visited diving on the island because it is a long drive from town.
+Candyland is a remote shore site on the north-west coast of Bonaire, and not one of the marked sites
+of the marine park. Entry is from a steep rocky shore, with a narrow channel through the reef in
+front of it, and there can be strong surge. As everywhere on Bonaire, divers need the nature tag of
+the marine park. The coral is dense and at its best between 8 and 15 m. Black coral grows below 21
+m.

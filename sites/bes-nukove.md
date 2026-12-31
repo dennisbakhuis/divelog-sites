@@ -12,23 +12,26 @@ lon: -68.41207
 location_visibility: exact
 water: salt
 halocline: false
-summary: A narrow channel cut through the ironshore to give divers a way in — and behind it, some of the
-  best elkhorn coral left on the island.
+summary: A remote shore site on the north-west coast of Bonaire, known for coral in very good condition.
 default_map: drawn:bes-nukove-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- InfoBonaire, Nukove — https://infobonaire.com/nukove/
+- Duikersgids, Nukove — https://www.duikersgids.nl/en/nukove-doblet
 geo_source: OSM way/128629046
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, the cut through the ironshore and the elkhorn coral removed as
+    unconfirmed, sources added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-The north-west coast here is **ironshore**: sharp, pitted, fossil limestone that is nearly
-impossible to walk over in fins. At Nukove a **narrow cut** has been made through it, just wide
-enough for one diver at a time, and that channel is the only reason the site is accessible at all.
-
-Beyond it the reef has stands of **elkhorn coral** — a species that has been lost from most of the
-Caribbean — and a drop-off close inshore.
+Nukove is a marked shore site on the north-west coast of Bonaire, on a deserted beach at the end of
+an unpaved road. It runs from 5 to 30 m. The coral is among the best preserved on the island and
+many of the larger fish species live here. The site is best suited to experienced divers.

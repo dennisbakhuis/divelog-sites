@@ -12,18 +12,24 @@ lon: 14.0361
 location_visibility: exact
 water: salt
 halocline: false
-summary: The main house reef of the Krnica dive centre, with both a shallow shelf and an edge.
+summary: A reef off Krnica on the east coast of Istria, dived from a boat, from about 11 m down to about
+  30 m.
 default_map: drawn:hrv-the-reef-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point Krnica, Istria, OSM; house reef of the dive centre,
   approximate was 2645 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, geology and sea grass removed as unconfirmed, depths from own dives
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-The principal house site at **Krnica**, on the east coast of Istria facing the Kvarner. The northern
-Adriatic here is shallow and the rock is karst limestone, so the profile is a shelf with sea grass
-and boulders and then a step down — a proper edge to go over, not just a shelf.
+The reef lies off Krnica, on the east coast of Istria, and is dived from a boat. The shallow part is
+at about 11 m and the bottom goes down to about 30 m. There can be a light current.

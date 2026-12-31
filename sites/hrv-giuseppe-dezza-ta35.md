@@ -12,15 +12,21 @@ lon: 13.678867
 location_visibility: exact
 water: salt
 halocline: false
-summary: An Italian destroyer of 1916 that became a German torpedo boat in 1943 and was broken in two
-  by a mine in 1944 — the halves seventy metres apart, guns still trained out.
+summary: An Italian destroyer of 1915 that sailed for the German navy as TA35 and was broken in two by
+  a mine off Istria on 17 August 1944.
 default_map: drawn:hrv-giuseppe-dezza-ta35-1
 sources:
 - Caretta Diving, Giuseppe Dezza — https://www.caretta-diving.eu/ship-wrecks/giuseppe-dezza/
+- Wikipedia, Italian destroyer Pilade Bronzetti — https://en.wikipedia.org/wiki/Italian_destroyer_Pilade_Bronzetti
 geo_source: drawn map origin, 2026-09-30 (previous point Rt Kamenjak, Premantura, OSM; the wreck lies
   a few nautical miles offshore at 34 m, approximate was 30269 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, launched in 1915 and renamed in 1921, not 1916 and 1929, position of the bow and
+    distance between the parts given as the sources differ, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -29,22 +35,17 @@ changelog:
 
 ## The ship
 
-Launched in **1916** as the Italian destroyer **Pilade Bronzetti**, of the Rosolino Pilo class. In
-1929 she was renamed **Giuseppe Dezza**. After the Italian armistice of September 1943 the Germans
-took her over, rebuilt her as a torpedo boat, and recommissioned her as **TA35** in the
-Kriegsmarine.
+The ship was launched on 26 October 1915 as the Italian destroyer Pilade Bronzetti, of the Rosolino
+Pilo class. On 16 January 1921 she was renamed Giuseppe Dezza, and in 1929 she was reclassified as a
+torpedo boat. The Germans captured her on 11 September 1943 and took her into service as TA35 on 9
+June 1944. Her three tall, narrow funnels gave her the nickname "Three Pipes".
 
 ## The sinking
 
-On **17 August 1944**, in the Fažana channel between Pula and Rovinj, she hit a mine. She broke in
-two. **Seventy-one men died.**
+On 17 August 1944 at 04:58 she hit a mine in the Fažana channel, on the route between Pula and
+Rovinj. She broke in two and sank quickly. 71 of the crew died.
 
-## The dive
+## The wreck
 
-The two halves lie about **70 m apart** in around 34 m of water, far enough that it takes two dives
-to see both. The larger **stern section sits upright** on the flat bottom; the **bow lies on its
-port side**.
-
-The armament is still there and is the reason people dive her: two **10.2 cm L/45 guns**, and two
-**20 mm quadruple mounts** — one gun platform has fallen over, the other is still in place with the
-barrels sticking out. She is shallow enough and open enough to be a straightforward dive.
+The wreck lies at 32 to 37 m. The stern stands upright, and its gun is well preserved. About the bow
+the sources differ: upright and about 60 m from the stern, or on its side and about 200 m away.

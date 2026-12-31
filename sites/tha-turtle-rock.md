@@ -12,19 +12,22 @@ lon: 97.636534
 location_visibility: exact
 water: salt
 halocline: false
-summary: The north-west corner of Similan 8, where coral on rock gives way to reef patches and a sand
-  floor at twenty-five metres.
+summary: A site on the north-west side of Ko Similan, Similan Island 8.
 default_map: drawn:tha-turtle-rock-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point north-west of Ko Similan (Similan 8); approximate
   was 501 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text shortened, depths and Sail Rock removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-On the **north-west of Ko Similan**, Island 8 — the largest island in the group and the one with
-Sail Rock on it. The site is a mix: a rocky side carrying coral communities, patches of reef to the
-west, and a sand bottom at about 25 m, with the rocky area averaging 15–20 m.
+Turtle Rock lies on the north-west side of Ko Similan, Island 8. There can be swell.

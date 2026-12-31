@@ -12,8 +12,8 @@ lon: 13.577778
 location_visibility: exact
 water: salt
 halocline: false
-summary: An Austrian Lloyd passenger liner that ran at full speed into her own navy's minefield in the
-  second week of the First World War, killing 127 — the Adriatic's worst civilian shipping disaster.
+summary: An Austrian passenger steamer that ran into a minefield of her own navy off Istria on 13 August
+  1914, with 127 dead.
 default_map: drawn:hrv-baron-gautsch-1
 media:
 - id: img-hrv-baron-gautsch
@@ -30,9 +30,16 @@ media:
   original_name: hrv-baron-gautsch.jpg
 sources:
 - Wikipedia, SS Baron Gautsch — https://en.wikipedia.org/wiki/SS_Baron_Gautsch
+- Istria Tourist Board, Top 5 shipwrecks along the coast of Istria — https://www.istra.hr/en/experience/sun-and-sea/top-5-shipwrecks-along-the-coast-of-istria
 geo_source: drawn map origin, 2026-09-30 (previous point OSM way/301611424 was 15827 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, the first officer left the bridge and the court held him and the
+    captain responsible, claims about the victims and the worst disaster removed as not in the source,
+    permit rule added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -45,32 +52,28 @@ changelog:
 
 ## The ship
 
-Built by **Gourlay Brothers** at Dundee and launched on **3 May 1908**, she ran for
-**Österreichischer Lloyd** on the Adriatic coastal service between Trieste and Kotor — a handsome,
-modern passenger ship on a comfortable route.
+The Baron Gautsch was built by Gourlay Brothers in Dundee for the Österreichischer Lloyd and
+launched on 3 May 1908. She was 84.5 m long and sailed between Trieste and Kotor.
 
 ## The sinking
 
-On **13 August 1914**, ten days into the war, she was carrying passengers and supplies north
-towards Trieste. The Austro-Hungarian Navy had just laid defensive minefields across the approaches
-to **Pula**, its main base, and the ship's officers had been told at a naval conference exactly
-where they were.
+On 13 August 1914 she left Veli Lošinj at 11:00 for Trieste. At 14:00 First Officer Josef Luppis
+handed the watch to Second Officer Tenze and left the bridge without the captain's knowledge.
+Captain Paul Winter was asleep in his cabin. At 14:45, seven nautical miles from the Brijuni
+islands, the ship ran at full speed into a minefield that the Austro-Hungarian navy had just laid.
+She sank within five to seven minutes of the first explosion.
 
-The captain was not on the bridge. **Second Officer Tenze** had taken the watch without his
-knowledge, disregarded the warnings, and put the ship into the minefield **at full speed**. She
-struck two mines in quick succession and sank in minutes.
+127 passengers and crew died. The destroyers Csepel, Triglav and Balaton saved 159 people from the
+water. Winter and Luppis were placed under house arrest, and an Admiralty court found both
+responsible.
 
-**One hundred and twenty-seven people died**, most of them women, children and crew. Destroyers
-pulled 159 survivors out of the water. Captain Winter and First Officer Luppis were put under house
-arrest in Pula and found responsible by an Admiralty court.
+## The wreck
 
-## The dive
-
-She lies on her keel in **28–40 m** off Rovinj, largely intact and unmistakably a passenger ship —
-the promenade deck, the davits, the portholes all still read. She was entered on the **Register of
-Croatian Cultural Monuments in 1995**, which makes her a protected site: nothing may be taken, and
-she is also a grave.
+The wreck lies between 28 and 40 m. It has been in the Register of Croatian Cultural Monuments since
+October 1995, and it may only be dived with a dive centre that holds a permit from the Croatian
+Ministry of Culture. It is reported that nothing may be taken from the wreck, which the dive centre
+can confirm.
 
 ---
 
-*Image: [BaronGautsch.jpg](https://commons.wikimedia.org/wiki/File:BaronGautsch.jpg) — unknown, Public domain, via Wikimedia Commons.*
+*Image: [BaronGautsch.jpg](https://commons.wikimedia.org/wiki/File:BaronGautsch.jpg), author unknown, Public domain, via Wikimedia Commons.*

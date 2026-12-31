@@ -12,24 +12,24 @@ lon: 97.654179
 location_visibility: exact
 water: salt
 halocline: false
-summary: The sheltered east side of Similan 9 — soft coral on a gentle slope, and the dive the boat does
-  before anyone has eaten.
+summary: A reef on the east side of Similan Island 9, also written down as Breakfast Bay.
 default_map: drawn:tha-breakfast-bay-1
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point Breakfast Bend, east side of Ko Bangu (Similan
   9); approximate was 2608 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text shortened, depths, origin of the name and the note about the old position removed from the
+    text
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Breakfast Bend**, also recorded as *Breakfast Bay*, is on the **east side of Ko Bangu**, Similan
-Island 9. It is the sheltered side: a gentle slope of hard coral, soft coral and sea fans from about
-5 m to 30 m, no current to speak of, and the reef running north along the coast for a long way.
-
-The name is operational. Liveaboards moored at Island 9 overnight dive it as the first dive of the
-day, before breakfast. Three Trees and North Point are on the same island.
+Breakfast Bend is a reef on the east side of Ko Ba-ngu, Similan Island 9. The name is also written
+down as Breakfast Bay. In November 2013 a lot of the coral here was dead.

@@ -16,24 +16,27 @@ lon: 14.2794
 location_visibility: exact
 water: salt
 halocline: false
-summary: A pinnacle rising from over forty metres to within ten of the surface, standing just off the
-  shore with a thirty-five-metre channel behind it.
+summary: A pinnacle off the south coast of Gozo that rises from more than 40 m to about 10 m below the
+  surface, also called the Middle Finger.
 default_map: drawn:mlt-ras-il-hobz-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Malta Dives, Middle Finger — https://maltadives.com/5601
 geo_source: OSM node/4159831401
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, meaning of the name and depth of the channel removed as unconfirmed,
+    source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-Ras il-Ħobż — *bread cape* — is at **Mġarr ix-Xini** on the south coast of Gozo: a shore dive onto a
-single **pinnacle** that rises from more than 40 m of water to about 10 m below the surface. Divers
-call it the **Middle Finger**, for reasons that are clear from the profile.
-
-The narrow channel between the pinnacle and the shore bottoms out at **35 m**, so the standard dive
-runs down the channel, round the base and up the tower in a spiral. The site is a single object,
-visible as a whole, and the depth of the dive is entirely up to the diver.
+Ras il-Ħobż lies on the south coast of Gozo, near Mġarr ix-Xini. Just off the shore a pinnacle rises
+from more than 40 m to about 10 m below the surface. Divers call it the Middle Finger. Entry from
+the shore is easy, and the most interesting parts are above 25 m. Further out the bottom slopes to
+more than 80 m. Amberjacks, dentex and morays are seen here.
