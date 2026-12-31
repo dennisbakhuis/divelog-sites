@@ -63,9 +63,10 @@ The Arch looks shorter than it is: divers report a tunnel of less than 10 m. A c
 through it into the hole, which makes the swim longer. Divers who miss the opening can go on down
 past it.
 
-A policeman is reported to be posted at the site to check that divers go with a certified guide, and
-the dive centres are reported to ask for a technical certificate for the Arch. Ask a dive centre in
-Dahab for the rules of the moment.
+At this depth the Arch is a dive for people with technical training. A policeman is reported to be
+posted at the site to check that divers go with a certified guide, and the dive centres are reported
+to ask for a technical certificate for the Arch. Ask a dive centre in Dahab for the rules of the
+moment.
 
 ## Accidents
 
