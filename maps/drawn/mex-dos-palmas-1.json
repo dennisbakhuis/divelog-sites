@@ -953,6 +953,18 @@
    "color": null
   },
   {
+   "id": "j-ns",
+   "x": -226.7,
+   "y": -82.1,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
    "id": "s63",
    "x": -203.6,
    "y": -86.8,
@@ -2573,6 +2585,18 @@
    "color": null
   },
   {
+   "id": "vl1",
+   "x": -227.6,
+   "y": -111.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
    "id": "s189",
    "x": -235.8,
    "y": -125.4,
@@ -2910,9 +2934,21 @@
   },
   {
    "id": "s215",
-   "x": -222.4,
-   "y": -98.6,
+   "x": -225.1,
+   "y": -92.2,
    "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "j-vl",
+   "x": -224.0,
+   "y": -111.2,
+   "type": "t",
    "label": "",
    "depth": null,
    "object_kind": null,
@@ -2970,8 +3006,8 @@
   },
   {
    "id": "s220",
-   "x": -182.2,
-   "y": -120.0,
+   "x": -185.6,
+   "y": -125.2,
    "type": "station",
    "label": "",
    "depth": null,
@@ -2984,6 +3020,54 @@
    "id": "s221",
    "x": -251.8,
    "y": -254.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "pr1",
+   "x": -245.1,
+   "y": -253.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "pr2",
+   "x": -243.9,
+   "y": -247.6,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "pr3",
+   "x": -241.6,
+   "y": -244.0,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "pr4",
+   "x": -245.0,
+   "y": -235.6,
    "type": "station",
    "label": "",
    "depth": null,
@@ -3042,8 +3126,8 @@
   },
   {
    "id": "s226",
-   "x": -418.0,
-   "y": -37.0,
+   "x": -414.7,
+   "y": -31.6,
    "type": "station",
    "label": "",
    "depth": null,
@@ -3222,8 +3306,8 @@
   },
   {
    "id": "s241",
-   "x": -440.5,
-   "y": 22.0,
+   "x": -445.0,
+   "y": 21.6,
    "type": "station",
    "label": "",
    "depth": null,
@@ -3270,8 +3354,8 @@
   },
   {
    "id": "s245",
-   "x": -418.0,
-   "y": -37.0,
+   "x": -432.5,
+   "y": -28.7,
    "type": "station",
    "label": "",
    "depth": null,
@@ -3282,8 +3366,8 @@
   },
   {
    "id": "s246",
-   "x": -399.2,
-   "y": -34.3,
+   "x": -400.5,
+   "y": -29.7,
    "type": "station",
    "label": "",
    "depth": null,
@@ -3305,10 +3389,10 @@
    "color": null
   },
   {
-   "id": "s248",
-   "x": -409.9,
-   "y": 13.9,
-   "type": "station",
+   "id": "j-sw2",
+   "x": -399.1,
+   "y": -2.4,
+   "type": "t",
    "label": "",
    "depth": null,
    "object_kind": null,
@@ -3366,8 +3450,8 @@
   },
   {
    "id": "s253",
-   "x": -396.5,
-   "y": 3.2,
+   "x": -401.3,
+   "y": 4.3,
    "type": "station",
    "label": "",
    "depth": null,
@@ -3473,18 +3557,6 @@
    "color": null
   },
   {
-   "id": "d3",
-   "x": -251.3,
-   "y": -69.1,
-   "type": "station",
-   "label": "",
-   "depth": 8.0,
-   "object_kind": null,
-   "left": null,
-   "right": null,
-   "color": null
-  },
-  {
    "id": "d4",
    "x": 88.9,
    "y": -83.1,
@@ -3515,6 +3587,114 @@
    "type": "station",
    "label": "",
    "depth": 4.0,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "vr1",
+   "x": -269.5,
+   "y": -211.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "vr2",
+   "x": -273.8,
+   "y": -214.3,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "j-vr",
+   "x": -275.4,
+   "y": -221.8,
+   "type": "t",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "sw1",
+   "x": -399.2,
+   "y": -40.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "sw2",
+   "x": -423.3,
+   "y": -27.3,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "dg1",
+   "x": -243.8,
+   "y": -70.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "dg2",
+   "x": -254.5,
+   "y": -64.3,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "dg3",
+   "x": -264.7,
+   "y": -54.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "sw3",
+   "x": -433.0,
+   "y": 25.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
    "object_kind": null,
    "left": null,
    "right": null,
@@ -4163,15 +4343,15 @@
    "style": "line"
   },
   {
-   "from": "j-diag",
-   "to": "s62",
+   "from": "s62",
+   "to": "j-ns",
    "distance": null,
    "azimuth": null,
    "note": "",
    "style": "line"
   },
   {
-   "from": "s62",
+   "from": "j-ns",
    "to": "s63",
    "distance": null,
    "azimuth": null,
@@ -5267,15 +5447,15 @@
    "style": "line"
   },
   {
-   "from": "j-diag",
-   "to": "d3",
+   "from": "j-vl",
+   "to": "vl1",
    "distance": null,
    "azimuth": null,
    "note": "",
-   "style": "line"
+   "style": "unsurveyed"
   },
   {
-   "from": "d3",
+   "from": "vl1",
    "to": "s188",
    "distance": null,
    "azimuth": null,
@@ -5331,14 +5511,6 @@
    "style": "line"
   },
   {
-   "from": "s194",
-   "to": "j-t1",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
    "from": "j-t1",
    "to": "j-t2",
    "distance": null,
@@ -5357,14 +5529,6 @@
   {
    "from": "s195",
    "to": "s196",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "s196",
-   "to": "s197",
    "distance": null,
    "azimuth": null,
    "note": "",
@@ -5507,7 +5671,23 @@
    "style": "line"
   },
   {
+   "from": "j-ns",
+   "to": "s215",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
    "from": "s215",
+   "to": "j-vl",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j-vl",
    "to": "s216",
    "distance": null,
    "azimuth": null,
@@ -5548,6 +5728,38 @@
   },
   {
    "from": "j-t2",
+   "to": "pr4",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "pr4",
+   "to": "pr3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "pr3",
+   "to": "pr2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "pr2",
+   "to": "pr1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "pr1",
    "to": "s221",
    "distance": null,
    "azimuth": null,
@@ -5581,22 +5793,6 @@
   {
    "from": "s224",
    "to": "s225",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "j-w1",
-   "to": "s226",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "s226",
-   "to": "s227",
    "distance": null,
    "azimuth": null,
    "note": "",
@@ -5731,14 +5927,6 @@
    "style": "line"
   },
   {
-   "from": "j-w1",
-   "to": "s246",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
    "from": "s246",
    "to": "s247",
    "distance": null,
@@ -5748,14 +5936,14 @@
   },
   {
    "from": "s247",
-   "to": "s248",
+   "to": "j-sw2",
    "distance": null,
    "azimuth": null,
    "note": "",
    "style": "line"
   },
   {
-   "from": "s248",
+   "from": "s254",
    "to": "s249",
    "distance": null,
    "azimuth": null,
@@ -5780,6 +5968,14 @@
   },
   {
    "from": "s252",
+   "to": "j-sw2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j-sw2",
    "to": "s253",
    "distance": null,
    "azimuth": null,
@@ -5837,6 +6033,126 @@
   {
    "from": "ent-line",
    "to": "j-ent",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s194",
+   "to": "vr1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "vr1",
+   "to": "vr2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "vr2",
+   "to": "j-vr",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "s196",
+   "to": "j-vr",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j-vr",
+   "to": "s197",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "j-w1",
+   "to": "s246",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "j-w1",
+   "to": "sw1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "sw1",
+   "to": "s226",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s226",
+   "to": "sw2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "sw2",
+   "to": "s227",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s62",
+   "to": "dg1",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "dg1",
+   "to": "dg2",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "dg2",
+   "to": "dg3",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "dg3",
+   "to": "j-diag",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "s249",
+   "to": "sw3",
    "distance": null,
    "azimuth": null,
    "note": "",
@@ -5903,7 +6219,7 @@
    ]
   }
  ],
- "notes": "Traced from the guidelines on Rory O'Keefe's Survey Down map of Cenote Dos Palmas (Jan 2022, 11,432 m surveyed; lines as highlighted on cave-ha.com), north up, scale from the map's 100 m bar via the Dos Palmas to Nicte-Ha distance (406 m). Only the major guidelines are drawn; penetration labels are the map's distances from Dos Palmas (upstream mainline 580 m, then about 380 m more to Dos Ojos; downstream mainline to Nicte-Ha 540 m) and depths are the few legible guideline depths. The short tie from the north line to the upstream mainline next to the entrance is hidden under the map's labels and was inferred from the penetration figures; a few side lines whose ties were not visible are left unconnected. Positions are approximate.",
+ "notes": "Traced from the guidelines on Rory O'Keefe's Survey Down map of Cenote Dos Palmas (Jan 2022, 11,432 m surveyed; lines as highlighted on cave-ha.com), north up, scale from the map's 100 m bar via the Dos Palmas to Nicte-Ha distance (406 m). Only the major guidelines are drawn; penetration labels are the map's distances from Dos Palmas (upstream mainline 580 m, then about 380 m more to Dos Ojos; downstream mainline to Nicte-Ha 540 m) and depths are the few legible guideline depths. The short tie from the north line to the upstream mainline next to the entrance is hidden under the map's labels and was inferred from the penetration figures. Short gaps between line ends on the survey are dashed: the link is inferred, no line is drawn there. This holds for both ends of the first part of the Vault Room line, for the line in the room at the 490 m mark, which ends at a restriction, and for the side lines that stop just short of the mainline. A few side lines that stop short of the other lines on the survey are left unconnected. Positions are approximate.",
  "origin": {
   "lat": 20.32437,
   "lon": -87.38303
@@ -5912,14 +6228,24 @@
  "id": "mex-dos-palmas-1",
  "site_id": "mex-dos-palmas",
  "sort": 0,
- "revision": 1,
+ "revision": 2,
  "updated_at": "2026-09-29T18:25:02.770769Z",
  "changelog": [
+  {
+   "revision": 2,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The Vault Room line, the line to the 490 m mark, the diagonal line north of the mainline and the south-western side lines follow the survey, gaps between line ends are dashed, and two links through rock were removed."
+  },
   {
    "revision": 1,
    "date": "2026-12-31",
    "author": "Dennis Bakhuis",
    "note": "Moved here from the personal log"
   }
+ ],
+ "retired_nodes": [
+  "d3",
+  "s248"
  ]
 }

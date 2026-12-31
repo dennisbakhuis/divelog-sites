@@ -186,10 +186,10 @@
   },
   {
    "id": "t-dr",
-   "x": 101.4,
-   "y": 152.0,
-   "type": "t",
-   "label": "",
+   "x": 125.3,
+   "y": 141.2,
+   "type": "station",
+   "label": "183 m",
    "depth": null,
    "object_kind": null,
    "left": null,
@@ -225,8 +225,8 @@
    "x": -369.2,
    "y": -162.9,
    "type": "end",
-   "label": "Dreamland · 610 m →",
-   "depth": 9.1,
+   "label": "Dreamland →",
+   "depth": 15.2,
    "object_kind": null,
    "left": null,
    "right": null,
@@ -246,8 +246,8 @@
   },
   {
    "id": "e-lotus",
-   "x": -309.1,
-   "y": -45.6,
+   "x": -320.7,
+   "y": -39.1,
    "type": "end",
    "label": "Lotus Rooms",
    "depth": null,
@@ -366,23 +366,11 @@
   },
   {
    "id": "e-down",
-   "x": 155.7,
-   "y": 289.6,
+   "x": 183.2,
+   "y": 284.5,
    "type": "end",
    "label": "354 m →",
    "depth": 21.3,
-   "object_kind": null,
-   "left": null,
-   "right": null,
-   "color": null
-  },
-  {
-   "id": "e-p800",
-   "x": 130.3,
-   "y": 144.8,
-   "type": "end",
-   "label": "244 m",
-   "depth": null,
    "object_kind": null,
    "left": null,
    "right": null,
@@ -858,8 +846,8 @@
   },
   {
    "id": "s40",
-   "x": -330.9,
-   "y": -57.9,
+   "x": -341.7,
+   "y": -59.4,
    "type": "station",
    "label": "",
    "depth": null,
@@ -870,9 +858,9 @@
   },
   {
    "id": "s41",
-   "x": -318.6,
-   "y": -50.7,
-   "type": "station",
+   "x": -335.9,
+   "y": -44.9,
+   "type": "t",
    "label": "",
    "depth": null,
    "object_kind": null,
@@ -994,7 +982,7 @@
    "y": 41.3,
    "type": "station",
    "label": "",
-   "depth": 9.1,
+   "depth": 18.3,
    "object_kind": null,
    "left": null,
    "right": null,
@@ -1161,7 +1149,7 @@
    "x": 50.7,
    "y": 83.3,
    "type": "station",
-   "label": "Satan's Methole",
+   "label": "Satan's Silthole",
    "depth": 19.8,
    "object_kind": null,
    "left": null,
@@ -1242,8 +1230,8 @@
   },
   {
    "id": "s72",
-   "x": 86.9,
-   "y": 132.5,
+   "x": 93.4,
+   "y": 107.9,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1254,8 +1242,8 @@
   },
   {
    "id": "s73",
-   "x": 119.5,
-   "y": 184.6,
+   "x": 143.4,
+   "y": 189.7,
    "type": "station",
    "label": "The Drain",
    "depth": null,
@@ -1266,8 +1254,8 @@
   },
   {
    "id": "s74",
-   "x": 132.5,
-   "y": 210.0,
+   "x": 146.2,
+   "y": 207.8,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1278,8 +1266,8 @@
   },
   {
    "id": "s75",
-   "x": 141.2,
-   "y": 231.7,
+   "x": 148.4,
+   "y": 223.7,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1290,8 +1278,8 @@
   },
   {
    "id": "s76",
-   "x": 148.4,
-   "y": 257.0,
+   "x": 166.5,
+   "y": 254.8,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1302,8 +1290,8 @@
   },
   {
    "id": "s77",
-   "x": 154.2,
-   "y": 275.1,
+   "x": 176.7,
+   "y": 274.4,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1313,9 +1301,129 @@
    "color": null
   },
   {
-   "id": "s78",
+   "id": "s79",
+   "x": 86.2,
+   "y": 112.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s80",
+   "x": 99.2,
+   "y": 107.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s81",
+   "x": 107.9,
+   "y": 115.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s82",
    "x": 115.8,
-   "y": 141.2,
+   "y": 126.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s83",
+   "x": 128.9,
+   "y": 151.3,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s84",
+   "x": 131.0,
+   "y": 165.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s85",
+   "x": 136.8,
+   "y": 178.1,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s86",
+   "x": 156.4,
+   "y": 238.9,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s87",
+   "x": -358.4,
+   "y": -28.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s88",
+   "x": -354.0,
+   "y": -36.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s89",
+   "x": -349.0,
+   "y": -45.6,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1719,24 +1827,8 @@
    "style": "line"
   },
   {
-   "from": "t-n1",
-   "to": "s40",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
    "from": "s40",
    "to": "s41",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "s41",
-   "to": "e-lotus",
    "distance": null,
    "azimuth": null,
    "note": "",
@@ -2127,48 +2219,8 @@
    "style": "line"
   },
   {
-   "from": "s71",
-   "to": "s72",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "s72",
-   "to": "t-dr",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "t-dr",
-   "to": "s73",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
    "from": "s73",
    "to": "s74",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "s74",
-   "to": "s75",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "s75",
-   "to": "s76",
    "distance": null,
    "azimuth": null,
    "note": "",
@@ -2191,20 +2243,156 @@
    "style": "line"
   },
   {
-   "from": "t-dr",
-   "to": "s78",
+   "from": "s71",
+   "to": "s79",
    "distance": null,
    "azimuth": null,
    "note": "",
    "style": "line"
   },
   {
-   "from": "s78",
-   "to": "e-p800",
+   "from": "s79",
+   "to": "s72",
    "distance": null,
    "azimuth": null,
    "note": "",
    "style": "line"
+  },
+  {
+   "from": "s72",
+   "to": "s80",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s80",
+   "to": "s81",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s81",
+   "to": "s82",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s82",
+   "to": "t-dr",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t-dr",
+   "to": "s83",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s83",
+   "to": "s84",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s84",
+   "to": "s85",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s85",
+   "to": "s73",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s74",
+   "to": "s75",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s75",
+   "to": "s86",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s86",
+   "to": "s76",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t-w",
+   "to": "s87",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s87",
+   "to": "s88",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s88",
+   "to": "s89",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s89",
+   "to": "s41",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s41",
+   "to": "e-lotus",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t-n1",
+   "to": "s40",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
   }
  ],
  "areas": [],
@@ -2259,7 +2447,7 @@
    ]
   }
  ],
- "notes": "Drawn along the passage centrelines of the 1988–90 Coke / de Groot / Young survey of Cenote Carwash (upstream 1467 m, downstream 1122 m; 300 ft scale bar, magnetic north up), so the lines show the passages, not the exact permanent line. Depths are the survey's floor depths and penetrations the survey's P marks, converted from feet. Upstream runs west past Luke's Hope, whose open-sky section and position about 200 m west match Cenote Zacil Ha; downstream runs south toward Tulum. The cavern line loops through the cavern zone on the pool's north side (cavern map on cave-ha.com, not drawn). Positions are approximate.",
+ "notes": "Drawn along the passage centrelines of the 1988–90 Coke / de Groot / Young survey of Cenote Carwash (upstream 1467 m, downstream 1122 m; 300 ft scale bar, magnetic north up), so the lines show the passages, not the exact permanent line. Depths are the survey's floor depths and penetrations the survey's P marks, converted from feet. Upstream runs west past Luke's Hope, whose open-sky section and position about 200 m west match Cenote Zacil Ha; downstream runs south toward Tulum. The short passage between the 533 m mark and the Lotus Rooms is dashed (unsurveyed) on the survey. The cavern line loops through the cavern zone on the pool's north side (cavern map on cave-ha.com, not drawn). Positions are approximate.",
  "origin": {
   "lat": 20.27424,
   "lon": -87.48641
@@ -2268,14 +2456,24 @@
  "id": "mex-aktun-ha-1",
  "site_id": "mex-aktun-ha",
  "sort": 0,
- "revision": 1,
+ "revision": 2,
  "updated_at": "2026-09-29T18:22:50.936252Z",
  "changelog": [
+  {
+   "revision": 2,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The Drain and the Lotus Rooms were put on the surveyed passages, Satan's Silthole got its right name, and two depths and two distances were corrected."
+  },
   {
    "revision": 1,
    "date": "2026-12-31",
    "author": "Dennis Bakhuis",
    "note": "Moved here from the personal log"
   }
+ ],
+ "retired_nodes": [
+  "s78",
+  "e-p800"
  ]
 }

@@ -5397,18 +5397,24 @@
    ]
   }
  ],
- "notes": "Passage centrelines of the flooded middle haulage level (Mittlere Förderstrecke): the Kaiser Wilhelm system and the Katze system, traced by skeletonising the GUE survey plans by Torsten Schnitter (2013-2018, published on bergwerktauchen.de) and aligned on their Gesamtplan; depths are the plan's water-depth badges put on the nearest station. Lines are passage centres, not the actual guideline; where passages of different levels overlap in plan the drawing shows false junctions. The Einstieg is assumed to be where the main dry access adit meets the water; the deep level (Tiefe Sohle, to 38 m) is left out and only its connections are marked. The site's coordinates are the village centre of Nuttlar, so the map is placed only approximately. Origin placed on the Kaiser-Wilhelm-Stollen adit (OSM node/2462086596); the plan is not georeferenced beyond that.",
+ "notes": "Passage centrelines of the flooded middle haulage level (Mittlere Förderstrecke): the Kaiser Wilhelm system and the Katze system, traced by skeletonising the GUE survey plans by Torsten Schnitter (2013-2018, published on bergwerktauchen.de) and aligned on their Gesamtplan; depths are the plan's water-depth badges put on the nearest station. Lines are passage centres, not the actual guideline; where passages of different levels overlap in plan the drawing shows false junctions. The Einstieg is assumed to be where the main dry access adit meets the water; the deep level (Tiefe Sohle, to 38 m) is left out and only its connections are marked. The plan is not georeferenced: the outer end of the drawn dry adit is taken as its mouth and placed on the Kaiser-Wilhelm-Stollen adit in OpenStreetMap (node/2462086596), so the position is approximate.",
  "origin": {
-  "lat": 51.36708,
-  "lon": 8.42748
+  "lat": 51.364861,
+  "lon": 8.428831
  },
  "underlay": null,
  "id": "deu-nuttlar-1",
  "site_id": "deu-nuttlar",
  "sort": 0,
- "revision": 2,
+ "revision": 3,
  "updated_at": "2026-09-30T16:01:33.443320Z",
  "changelog": [
+  {
+   "revision": 3,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The map is placed with the mouth of the dry adit on the Kaiser-Wilhelm-Stollen, about 260 m further south-south-east"
+  },
   {
    "revision": 2,
    "date": "2026-12-31",

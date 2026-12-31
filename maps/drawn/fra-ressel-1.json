@@ -2093,18 +2093,6 @@
    "color": null
   },
   {
-   "id": "is-t",
-   "x": -793.9,
-   "y": -783.1,
-   "type": "t",
-   "label": "",
-   "depth": null,
-   "object_kind": null,
-   "left": null,
-   "right": null,
-   "color": null
-  },
-  {
    "id": "is5",
    "x": -790.9,
    "y": -796.6,
@@ -4023,6 +4011,90 @@
    "left": null,
    "right": null,
    "color": null
+  },
+  {
+   "id": "is4b",
+   "x": -791.6,
+   "y": -787.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "co6",
+   "x": -797.6,
+   "y": -792.2,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "co7",
+   "x": -801.7,
+   "y": -805.7,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "co8",
+   "x": -804.1,
+   "y": -817.6,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "co9",
+   "x": -809.1,
+   "y": -823.6,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "co10",
+   "x": -813.5,
+   "y": -832.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "co11",
+   "x": -807.4,
+   "y": -834.8,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
   }
  ],
  "edges": [
@@ -5443,22 +5515,6 @@
    "style": "line"
   },
   {
-   "from": "is4",
-   "to": "is-t",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "is-t",
-   "to": "is5",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
    "from": "is5",
    "to": "is6",
    "distance": null,
@@ -5517,14 +5573,6 @@
   {
    "from": "co4",
    "to": "co5",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "co5",
-   "to": "is-t",
    "distance": null,
    "azimuth": null,
    "note": "",
@@ -6753,6 +6801,78 @@
    "azimuth": null,
    "note": "",
    "style": "line"
+  },
+  {
+   "from": "is4",
+   "to": "is4b",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "is4b",
+   "to": "is5",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "co5",
+   "to": "co6",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "co6",
+   "to": "co7",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "co7",
+   "to": "co8",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "co8",
+   "to": "co9",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "co9",
+   "to": "co10",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "co10",
+   "to": "co11",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "co11",
+   "to": "lac-isler",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
   }
  ],
  "areas": [],
@@ -6795,7 +6915,7 @@
    ]
   }
  ],
- "notes": "Plan traced from the HFGK / INGO / LVH Steiermark survey (H. Jantschke, M. Schafheutle and others, 1991-2005) published by Plongée Souterraine FFS, eight plan sheets stitched with the published overview layout; the joins between sheets 5, 6 and 7 were shifted about 15 m to make the passage continuous. The first sump runs 1850 m from the entrance in the Célé to Lac Isler, with the Passage supérieur (-10) and Passage inférieur with the Cloche air bell between the 1st T at 180 m and Puits 1 near 330 m, then the deep zone past Puits 2-4 to -83 at Puits 7; beyond are Lac T, the RJ gallery, sumps 2-6 and the Kreidhalle about 3 km in. Depths are the survey's spot depths in metres (sheets 7-8 underlined sump-6 depths); penetration labels are the survey's distances from the entrance. Line stations are drawn on the passage centreline, not the actual line; positions are approximate, within roughly 5-10 m.",
+ "notes": "Plan traced from the HFGK / INGO / LVH Steiermark survey (H. Jantschke, M. Schafheutle and others, 1991-2005) published by Plongée Souterraine FFS, eight plan sheets stitched with the published overview layout; the joins between sheets 5, 6 and 7 were shifted about 15 m to make the passage continuous. The first sump runs 1850 m from the entrance in the Célé to Lac Isler, with the Passage supérieur (-10) and Passage inférieur with the Cloche air bell between the 1st T at 180 m and Puits 1 near 330 m, then the deep zone past Puits 2-4 to -83 at Puits 7; beyond are Lac T, the RJ gallery, sumps 2-6 and the Kreidhalle about 4 km in. The CO2-Promenade crosses above the end of sump 1 without joining it and reaches Lac Isler from the west. Depths are the survey's spot depths in metres (sheets 7-8 underlined sump-6 depths); penetration labels are the survey's distances from the entrance. Line stations are drawn on the passage centreline, not the actual line; positions are approximate, within roughly 5-10 m.",
  "origin": {
   "lat": 44.56185,
   "lon": 1.77266
@@ -6804,9 +6924,18 @@
  "id": "fra-ressel-1",
  "site_id": "fra-ressel",
  "sort": 0,
- "revision": 1,
+ "retired_nodes": [
+  "is-t"
+ ],
+ "revision": 2,
  "updated_at": "2026-09-29T18:25:30.762699Z",
  "changelog": [
+  {
+   "revision": 2,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The CO2-Promenade crosses over sump 1 without a junction and is drawn on to Lac Isler"
+  },
   {
    "revision": 1,
    "date": "2026-12-31",

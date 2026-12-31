@@ -3,6 +3,7 @@
  "kind": "stickmap",
  "title": "Stiefelgrube Christine",
  "north": 0.0,
+ "to_scale": false,
  "nodes": [
   {
    "id": "einstieg",
@@ -281,7 +282,7 @@
  ],
  "areas": [],
  "lines": [],
- "notes": "Schematic only: redrawn from a diver's hand sketch of January 2017, the route in along the Bremsberg from the entry, left at the T along the main gallery past the boots and a sign, then up a side gallery to the turn point. The sketch has no scale and no north: distances assume about 100 m of penetration for a 22-minute dive with 25 bar used, and the orientation is arbitrary (north up is not real north). No published plan of the flooded levels was found; the mine has about 1.2 km of permanent line on the 23 m and 41 m levels (Sabine Kerkau, UnterWasserWelt).",
+ "notes": "Schematic only and not to scale: redrawn from a diver's hand sketch of January 2017, the route in along the Bremsberg from the entry, left at the T along the main gallery past the boots and a sign, then up a side gallery to the turn point. The sketch has no scale and no north: distances assume about 100 m of penetration for a 22-minute dive with 25 bar used, and the orientation is arbitrary (north up is not real north). No published plan of the flooded levels was found; the mine has about 1.2 km of permanent line on the 23 m and 41 m levels (Sabine Kerkau, UnterWasserWelt).",
  "origin": {
   "lat": 51.298428,
   "lon": 8.611831
@@ -290,9 +291,15 @@
  "id": "deu-stiefelgrube-christine-1",
  "site_id": "deu-stiefelgrube-christine",
  "sort": 0,
- "revision": 1,
+ "revision": 2,
  "updated_at": "2026-09-29T18:30:43.378493Z",
  "changelog": [
+  {
+   "revision": 2,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "Marked as not to scale, because the sketch has no scale"
+  },
   {
    "revision": 1,
    "date": "2026-12-31",

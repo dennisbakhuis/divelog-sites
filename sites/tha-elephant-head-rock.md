@@ -18,16 +18,21 @@ default_map: drawn:tha-elephant-head-rock-1
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: OSM, Ko Hin Pousar (Elephant Head)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: The description names the three rocks above water, as on the map
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Hin Pousar**, between Similan Islands 7 and 8. Above water a single rock breaks the surface in a
-shape that reads, with some goodwill, as a half-submerged elephant. Below it, the site is a textbook
+**Hin Pousar**, between Similan Islands 7 and 8. Above water one long rock and two smaller ones
+break the surface, in a shape that reads, with some goodwill, as a half-submerged elephant. Below
+it, the site is a textbook
 example of what Similan granite does: enormous rounded boulders piled on each other by nothing more
 than weathering and gravity, leaving a three-dimensional maze of swim-throughs, tunnels, arches and
 vertical canyons.

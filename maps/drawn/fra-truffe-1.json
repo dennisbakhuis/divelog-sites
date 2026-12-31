@@ -429,7 +429,7 @@
    "x": 620.6,
    "y": 433.1,
    "type": "end",
-   "label": "Sump, pt 1123 m",
+   "label": "Sump, pt 1173 m",
    "depth": null,
    "object_kind": null,
    "left": null,
@@ -525,7 +525,7 @@
    "x": 572.6,
    "y": 190.9,
    "type": "end",
-   "label": "Sump, pt 1114 m",
+   "label": "Sump",
    "depth": null,
    "object_kind": null,
    "left": null,
@@ -923,7 +923,7 @@
    ]
   }
  ],
- "notes": "Plan of the Font del Truffe from the entrance pool through sumps 1 to 4 and the dry river passage to the two terminal sumps near pt 1123 m, traced from the 1974-76 survey (topography Verlhac, Dayma and others) on plongeesout.ffspeleo.fr; depths and sump lengths come from its developed section. Point labels (pt) are the survey's cumulative distances; the deeper sumps S5-S14 beyond are not drawn. Positions are approximate, the plan is an old small-scale drawing.",
+ "notes": "Plan of the Font del Truffe from the entrance pool through sumps 1 to 4 and the dry river passage to the terminal sump at pt 1173 m and a second one at the end of the north branch, traced from the 1974-76 survey (topography Verlhac, Dayma and others) on plongeesout.ffspeleo.fr; depths and sump lengths come from its developed section. Point labels (pt) are the survey's cumulative distances; the deeper sumps S5-S14 beyond are not drawn. Positions are approximate, the plan is an old small-scale drawing.",
  "origin": {
   "lat": 44.82502,
   "lon": 1.55079
@@ -932,9 +932,15 @@
  "id": "fra-truffe-1",
  "site_id": "fra-truffe",
  "sort": 0,
- "revision": 1,
+ "revision": 2,
  "updated_at": "2026-09-29T18:25:22.148814Z",
  "changelog": [
+  {
+   "revision": 2,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The distance at the terminal sump is 1173 m, as on the survey"
+  },
   {
    "revision": 1,
    "date": "2026-12-31",

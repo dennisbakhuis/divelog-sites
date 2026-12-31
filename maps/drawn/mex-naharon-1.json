@@ -992,7 +992,7 @@
    "id": "t-dd",
    "x": -406.9,
    "y": -423.2,
-   "type": "t",
+   "type": "station",
    "label": "Double Domes · 610 m",
    "depth": null,
    "object_kind": null,
@@ -1266,8 +1266,8 @@
   },
   {
    "id": "s81",
-   "x": -391.3,
-   "y": -430.3,
+   "x": -374.3,
+   "y": -414.7,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1278,8 +1278,8 @@
   },
   {
    "id": "s82",
-   "x": -373.6,
-   "y": -433.8,
+   "x": -358.7,
+   "y": -430.3,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1290,8 +1290,8 @@
   },
   {
    "id": "s83",
-   "x": -348.7,
-   "y": -439.5,
+   "x": -343.1,
+   "y": -435.2,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1931,6 +1931,30 @@
    "type": "station",
    "label": "",
    "depth": 21.3,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "s129",
+   "x": -365.8,
+   "y": -427.4,
+   "type": "station",
+   "label": "",
+   "depth": null,
+   "object_kind": null,
+   "left": null,
+   "right": null,
+   "color": null
+  },
+  {
+   "id": "t-hg",
+   "x": -369.3,
+   "y": -402.6,
+   "type": "t",
+   "label": "",
+   "depth": null,
    "object_kind": null,
    "left": null,
    "right": null,
@@ -2715,14 +2739,6 @@
    "style": "line"
   },
   {
-   "from": "s72",
-   "to": "s73",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
    "from": "s73",
    "to": "t-dd",
    "distance": null,
@@ -2789,22 +2805,6 @@
   {
    "from": "s80",
    "to": "dd-end",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "t-dd",
-   "to": "s81",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "s81",
-   "to": "s82",
    "distance": null,
    "azimuth": null,
    "note": "",
@@ -3273,6 +3273,46 @@
    "azimuth": null,
    "note": "",
    "style": "line"
+  },
+  {
+   "from": "s82",
+   "to": "s129",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s129",
+   "to": "s81",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "s81",
+   "to": "t-hg",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "unsurveyed"
+  },
+  {
+   "from": "s72",
+   "to": "t-hg",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "t-hg",
+   "to": "s73",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
   }
  ],
  "areas": [],
@@ -3371,7 +3411,7 @@
    ]
   }
  ],
- "notes": "Upstream guidelines of Cenote Naharón (Cristal), traced from the cave-ha.com Naharón cave lines map, which draws the lines over the 1988-89 survey by J. G. Coke and T. M. Young (AMCS); the survey's feet scale bar sets the scale and north is up. The line starts at the pool (dashed, not surveyed) and runs north as the Main Line; Chac's Room is about 518 m in, the O.T. Loop and Caballos de Fuego beyond (p.2500 ft = 762 m); the Halo-line, P.T. Connector, Dutch Connection and Jump Side are cross-links between it and the western line to the Double Domes and Hidden Gemelo. Two jumps south lead through the Southwestern Sacbe (west to the Trifurcate) and the Southern Sacbe, which runs south past the highway toward Mayan Blue (2300 ft = 701 m). Jump positions follow the cave-ha drawing and are approximate; the pool outline is from OpenStreetMap, and depths are the survey's floor depths in feet converted to metres. Positions are approximate, typically within 10 m.\n The survey's magnetic north arrow is within about 3 degrees of grid north and the highway runs at 70 degrees, as in OSM.",
+ "notes": "Upstream guidelines of Cenote Naharón (Cristal), traced from the cave-ha.com Naharón cave lines map, which draws the lines over the 1988-89 survey by J. G. Coke and T. M. Young (AMCS); the survey's feet scale bar sets the scale and north is up. The line starts at the pool (dashed, not surveyed) and runs north as the Main Line; Chac's Room is about 518 m in, the O.T. Loop and Caballos de Fuego beyond (p.2500 ft = 762 m); the Halo-line, P.T. Connector, Dutch Connection and Jump Side are cross-links between it and the western line to the Double Domes and Hidden Gemelo. The west end of the Hidden Gemelo meets the western line just south-east of the Double Domes; the cave-ha line stops shortly before it and the last part of the passage is dashed (unsurveyed) on the survey. Two jumps south lead through the Southwestern Sacbe (west to the Trifurcate) and the Southern Sacbe, which runs south past the highway toward Mayan Blue (2300 ft = 701 m). Jump positions follow the cave-ha drawing and are approximate; the pool outline is from OpenStreetMap, and depths are the survey's floor depths in feet converted to metres. Positions are approximate, typically within 10 m.\n The survey's magnetic north arrow is within about 3 degrees of grid north and the highway runs at 70 degrees, as in OSM.",
  "origin": {
   "lat": 20.2003,
   "lon": -87.5006
@@ -3380,9 +3420,15 @@
  "id": "mex-naharon-1",
  "site_id": "mex-naharon",
  "sort": 0,
- "revision": 6,
+ "revision": 7,
  "updated_at": "2026-09-30T16:04:06.741310Z",
  "changelog": [
+  {
+   "revision": 7,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The west end of the Hidden Gemelo now follows the surveyed passage and meets the western line south-east of the Double Domes."
+  },
   {
    "revision": 6,
    "date": "2026-12-31",

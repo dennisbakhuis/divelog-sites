@@ -205,8 +205,8 @@
   },
   {
    "id": "m8",
-   "x": 26.0,
-   "y": -427.5,
+   "x": 23.0,
+   "y": -417.5,
    "type": "station",
    "label": "",
    "depth": null,
@@ -1688,22 +1688,6 @@
    "style": "jump"
   },
   {
-   "from": "x0",
-   "to": "m8",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
-   "from": "m8",
-   "to": "xt",
-   "distance": null,
-   "azimuth": null,
-   "note": "",
-   "style": "line"
-  },
-  {
    "from": "xt",
    "to": "xne",
    "distance": null,
@@ -1714,6 +1698,14 @@
   {
    "from": "xt",
    "to": "xse",
+   "distance": null,
+   "azimuth": null,
+   "note": "",
+   "style": "line"
+  },
+  {
+   "from": "x0",
+   "to": "xt",
    "distance": null,
    "azimuth": null,
    "note": "",
@@ -1773,9 +1765,15 @@
  "id": "mex-xulo-1",
  "site_id": "mex-xulo",
  "sort": 0,
- "revision": 2,
+ "revision": 3,
  "updated_at": "2026-10-03T11:18:04.985471Z",
  "changelog": [
+  {
+   "revision": 3,
+   "date": "2026-12-31",
+   "author": "Dennis Bakhuis",
+   "note": "The east–west line near the far end no longer joins the main line where the two cross."
+  },
   {
    "revision": 2,
    "date": "2026-12-31",
