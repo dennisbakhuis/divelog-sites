@@ -13,7 +13,7 @@ type: sea
 lat: 51.6426059
 lon: 4.0994598
 location_visibility: exact
-water: fresh
+water: salt
 halocline: false
 summary: A site at the old ferry harbour of Anna Jacobapolder on Sint Philipsland, with peat plates further
   out and very strong current at spring tide.
@@ -22,8 +22,12 @@ sources:
 - First-hand observation (Dennis Bakhuis)
 - Duikersgids, Anna Jacobapolder — https://www.duikersgids.nl/en/anna-jacobapolder
 geo_source: OSM way/415368777 (Anna Jacobapolder De Sluis, old ferry harbour, approximate)
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Water is salt, as the text says
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis

@@ -20,7 +20,8 @@ access:
   note: Roadside on QR 109.
 location_visibility: exact
 water: fresh
-halocline: false
+halocline: true
+halocline_m: 21.0
 summary: A roadside cenote on the highway from Tulum to Cobá, known as Car Wash, with a cave line upstream
   to Cenote Zacil Ha.
 default_map: drawn:mex-aktun-ha-1
@@ -30,8 +31,12 @@ sources:
 - Cave Ha, Carwash Cenote — https://cave-ha.com/2024/05/04/carwash-cenote/
 - Survey of 1988 to 1990 by Coke, de Groot and Young, source of the drawn map
 geo_source: OSM way/404630053
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Halocline at 21 m, as the named source says
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
