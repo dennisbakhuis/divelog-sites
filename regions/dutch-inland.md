@@ -4,25 +4,23 @@ name: Dutch inland lakes
 country: NLD
 ---
 
-Almost none of these lakes are natural. The Netherlands has been digging holes in itself for
-centuries and then letting them fill, and every generation of digging left a different kind of
-diving.
+Most Dutch inland dive sites are lakes that were dug, for peat, sand or gravel.
 
-**Peat.** From the Golden Age onward, peat was cut for fuel and shipped to the cities. The
-**Vinkeveense Plassen** are the classic case: the turf went to Amsterdam, and what was left was
-shallow water divided by *legakkers*, the long narrow banks where the wet peat was laid out to dry.
+The Vinkeveense Plassen began as peat diggings. The peat was cut from the Golden Age on and went to
+Amsterdam. The long narrow strips of land in the lakes are the legakkers, on which the wet peat was
+laid out to dry. Much later the sand under the peat was dug out in places, for the A2 motorway and
+for Amsterdam-Zuidoost. That left pits of about 50 m deep. The dive sites are at the sand islands,
+of which only a few can be reached by road.
 
-**Sand for the motorways.** In the 1960s and 70s the same lakes were dug again, far deeper, for
-sand — the A2 motorway and the Amsterdam-Zuidoost development both came out of Vinkeveen, which
-is why a peat lake now has holes 50 m deep in it and a string of spoil islands, the
-**Zandeilanden**, along its southern edge. The same thing happened all over the country:
-**Bussloo**, **Slijk-Ewijk**, **De Beldert**, **Bronsbergen** and the rest are motorway and
-dyke-building borrow pits that were landscaped into recreation lakes afterwards.
+Bussloo was dug between 1968 and 1977 for sand for the A1 motorway. The Oostvoornse Meer was closed
+off from the sea in 1966 and gave the sand for the Maasvlakte. Its water is brackish.
 
-**River gravel.** In Limburg the Maas floodplain was worked for gravel, leaving deep, clear-ish
-pits like the **Boschmolenplas** and **De Grote Hegge** at Thorn.
+In most of these lakes clubs and dive centres have sunk things to look at, such as boats, buses and
+platforms, and the nose of a Boeing 707 in De Beldert. Several lakes are run by a dive centre or a
+foundation and need a reservation or a permit.
 
-What they share: fresh water, a thermocline that in summer puts 20 °C over 6 °C, visibility that
-depends entirely on the algae and the last person to swim past, and an economy of sunken objects —
-boats, cars, aircraft, a bus, garden gnomes — put there by clubs to give people something to find.
-Most Dutch dive training happens in lakes like these.
+## Sources
+
+- Wikipedia (nl), Vinkeveense Plassen: https://nl.wikipedia.org/wiki/Vinkeveense_Plassen
+- Wikipedia (nl), Oostvoornse Meer: https://nl.wikipedia.org/wiki/Oostvoornse_Meer
+- Fietsnetwerk, the history of Bussloo and Voorst: https://fietsnetwerk.nl/en/routes/cycle-route-a-lesson-in-the-history-of-bussloo-and-voorst

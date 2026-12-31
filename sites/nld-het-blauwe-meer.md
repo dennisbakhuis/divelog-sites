@@ -12,15 +12,20 @@ lon: 5.06287
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A clear light-blue lake in Noord-Brabant with a Cessna on the bottom and a line joining six wrecks
-  — access by appointment only.
+summary: A clear lake at Loon op Zand in Noord-Brabant, 24 m deep, with a Cessna and a line along six
+  wrecks, dived by appointment only.
 default_map: drawn:nld-het-blauwe-meer-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Blauwe Meer — https://www.duikersgids.nl/en/blauwe-meer
 geo_source: Published dive-site coordinates, Blauwe Meer
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, dive taxi and training rig removed as not in the source
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -31,14 +36,11 @@ changelog:
   note: Imported from the personal log
 ---
 
-'t Blauwe Meer at **Loon op Zand** is run by the Dive Company and is not open for walk-in diving:
-diving is **by appointment and reservation only**.
+'t Blauwe Meer is a lake at Loon op Zand in Noord-Brabant. It is run by the dive centre Dive
+Company, and diving is paid and by appointment only.
 
-Clear, pale-blue fresh water with visibility usually between 5 and 15 m, and a maximum depth of
-about **24–28 m**. Big shoals of perch, large eels, pike and carp. On the bottom there is a
-**Cessna** aircraft wreck, a flexible underwater training rig, and **Wreck Alley** — a line
-connecting six wrecks. There is a beach entry and a *duiktaxi* to run divers out to different parts
-of the lake.
+The lake is 24 m deep, with a sandy bottom and visibility of 5 to 15 m. Entry is from a beach,
+straight into the dive area. On the bottom are a Cessna and Wreck Alley, six wrecks connected by a
+line. Perch, pike, eel and schools of small fish live here.
 
-Not to be confused with **Het Blauwe Meer in Dinxperlo**, an open-air swimming pool 0.80 to 1.40 m
-deep.
+There are heated changing rooms, showers and a filling station.

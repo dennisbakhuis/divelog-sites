@@ -12,15 +12,20 @@ lon: 4.9462
 location_visibility: exact
 water: fresh
 halocline: false
-summary: The Scuba-Academie boat, which takes you to whichever Vinkeveen island the conditions favour
-  — usually 8 or 9.
+summary: Boat dives at islands 8 and 9 of the Vinkeveense Plassen, which have no road.
 default_map: drawn:nld-bootduik-v-u-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Eiland 8 — https://www.duikersgids.nl/en/eiland-8
+- Duikersgids, Eiland 9 — https://www.duikersgids.nl/en/eiland-9
 geo_source: Published dive-site coordinates, midway between Eiland 8 and Eiland 9
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, name of the boat operator removed as unconfirmed, sources added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -31,9 +36,8 @@ changelog:
   note: Imported from the personal log
 ---
 
-Scuba-Academie runs a boat from the Baambrugse Zuwe at Vinkeveen out to any of the **Zandeilanden**,
-the sand islands in the lake. This entry is that boat dive, named *Zandeiland 8 / 9* because that is
-where it usually goes. Zandeiland 4 is the exception among the islands, being the one that can be
-reached by car.
+This entry is for boat dives at Zandeiland 8 and Zandeiland 9 in the Vinkeveense Plassen, when it is
+not known at which of the two the dive was. Both islands can only be reached by boat, and the local
+dive schools run trips to them.
 
-The position is the water between islands 8 and 9, rather than the departure point on the Baambrugse Zuwe.
+The position is the water between the two islands. Both have their own entry.

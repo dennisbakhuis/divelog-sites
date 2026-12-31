@@ -12,8 +12,8 @@ lon: 3.912929
 location_visibility: exact
 water: salt
 halocline: false
-summary: Diving under the pillars of a five-kilometre bridge in a tidal estuary — and in April and May,
-  under the cuttlefish that come in to breed.
+summary: A dive at the first pillars of the Zeelandbrug, the bridge of 5 km over the Oosterschelde, where
+  cuttlefish are seen from April and May.
 default_map: drawn:nld-zeelandbrug-1
 media:
 - id: img-nld-zeelandbrug
@@ -31,9 +31,16 @@ media:
   original_name: nld-zeelandbrug.jpg
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikipedia (nl), Zeelandbrug — https://nl.wikipedia.org/wiki/Zeelandbrug
+- Duikersgids, Zeelandbrug — https://www.duikersgids.nl/en/zeelandbrug
 geo_source: drawn map origin, 2026-09-30 (previous point OSM way/399737655 was 2375 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named sources, reason for building the bridge corrected, claims about
+    the best place for cuttlefish removed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -44,21 +51,25 @@ changelog:
   note: Imported from the personal log
 ---
 
-The **Zeelandbrug** crosses the Oosterschelde between Schouwen-Duiveland and Noord-Beveland: 5 022 m
-long, opened in **1965**, and at the time the longest bridge in Europe. It is not part of the Delta
-Works — it was built to replace the ferry, while the Delta plan was still arguing about whether to
-dam the estuary at all.
+## The bridge
 
-The dive is on the north side, among the concrete pillars in 10–20 m. The pillars are colonised
-top to bottom — dead man's fingers, anemones, sponges, sea squirts — and they concentrate everything
-that lives in the estuary into a small, findable area. Lobsters and conger eels live in the rock
-armour at their feet.
+The Zeelandbrug crosses the Oosterschelde between Schouwen-Duiveland and Noord-Beveland. It is 5022
+m long and was built from 1963 to 1965 by the province of Zeeland, because the ferry could no longer
+handle the traffic. Queen Juliana opened it on 15 December 1965. Until 1972 it was the longest
+bridge in Europe.
 
-It is a **slack-water dive**: the current through the Oosterschelde runs hard and the tide tables
-decide when a dive is possible.
+## The dive
 
-## Sepia season
+The site is on the Zierikzee side. Entry is by one of the stairs on the dyke. The dive goes over the
+dyke and a reef of large blocks of stone, some of them 2 m high, to the first pillar, which is fully
+overgrown. Divers with more experience can reach the second pillar. The depth goes to 21 m and
+visibility is 1 to 6 m.
 
-For a few weeks in **April and May**, common cuttlefish — *Sepia officinalis* — come into the
-Oosterschelde in numbers to mate and lay their eggs, and the Zeelandbrug is the best-known place in
-the Netherlands to see them. The Dutch diving calendar bends around it.
+The water is salt and tidal, and the current is sometimes strong, so the site is dived around slack
+water. Parking is only allowed in the marked bays. Cuttlefish are seen from April and May, and
+seahorses from about May to October. Lobsters, sea bass, starfish and sea slugs live here. The area
+is a mussel plot, and there is no diving while it is being fished.
+
+---
+
+*Image: [Oosterschelde 2023 Zeelandbrug (1).jpg](https://commons.wikimedia.org/wiki/File:Oosterschelde_2023_Zeelandbrug_(1).jpg) by Dkvtig, CC BY-SA 4.0, via Wikimedia Commons.*

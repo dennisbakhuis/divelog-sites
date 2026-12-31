@@ -12,18 +12,32 @@ lon: 3.68456
 location_visibility: exact
 water: salt
 halocline: false
-summary: A salt marsh entry on the Veerse Meer at Arnemuiden, by Harbour Village; also spelled Silveren Schor.
+summary: A site on the Veerse Meer at Arnemuiden, with high walls of clay and peat that drop quickly to
+  about 20 m.
 default_map: drawn:nld-silveren-schor-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, Zilveren Schor — https://www.duikersgids.nl/en/zilveren-schor
+- Wikipedia (nl), Veerse Meer — https://nl.wikipedia.org/wiki/Veerse_Meer
 geo_source: Het Zilveren Schor, Arnemuiden, OSM relation/13892090
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, walls, depth and access added from the named sources
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-A *schor* is a salt marsh. The **Zilveren Schor** is on the Veerse Meer at Arnemuiden, by Harbour
-Village — a marked entry on the lake shore.
+The Zilveren Schor is on the Veerse Meer at Arnemuiden, next to Harbour Village. The name is also
+written Silveren Schor. The water is salt to brackish and has no tide.
 
-The name also appears as *Silveren*; OSM has *Zilveren*.
+The site is dived by boat. From the shore the only way in is through Harbour Village. The bottom is
+sand and peat and drops quickly to about 20 m. Along it are high vertical walls of clay, giant
+blocks of peat and walls that hang far over, some worn out into small caves. The walls can be
+unstable, so stay out from under them.
+
+Sea squirts, mussels, eels, crabs and shrimps live here, mostly in the caves.

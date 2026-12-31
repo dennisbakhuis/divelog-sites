@@ -12,12 +12,21 @@ lon: 3.96928
 location_visibility: exact
 water: salt
 halocline: false
-summary: A 1.1 km traverse along the Oosterschelde shore from Kattendijke to Wemeldinge, done on one tide.
+summary: A dive along the Oosterschelde dyke from De Tetjes at Kattendijke to De Stelhoeve at Wemeldinge,
+  about a kilometre.
 default_map: drawn:nld-tetjes-stelhoeve-1
 verified: web
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, De Tetjes — https://www.duikersgids.nl/en/de-tetjes
 geo_source: Published dive-site coordinates, De Tetjes
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, bottom and current of De Tetjes added from the named source, direction of the
+    tide removed as unconfirmed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -28,5 +37,9 @@ changelog:
   note: Imported from the personal log
 ---
 
-A traverse: in at **De Tetjes** at Kattendijke, out at **De Stelhoeve** at Wemeldinge, 1.1 km along
-the Oosterschelde shore, riding the flood.
+This entry is for a dive in one direction along the south shore of the Oosterschelde: in at De
+Tetjes near Kattendijke and out at De Stelhoeve at Wemeldinge, about a kilometre to the east.
+
+De Tetjes is a small beach, also called Nieuwe Sluis. The bottom is basalt blocks with flats of sand
+between them. The current is strong and variable, and can carry a diver past the dams onto silt. De
+Stelhoeve has its own entry.

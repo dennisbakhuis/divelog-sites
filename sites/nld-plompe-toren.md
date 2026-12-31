@@ -14,8 +14,8 @@ lon: 3.77227
 location_visibility: exact
 water: salt
 halocline: false
-summary: You park beside a fifteenth-century church tower standing alone on the dyke — all that is left
-  of the village of Koudekerke, which the sea took four hundred years ago.
+summary: An Oosterschelde site below the Plompe Toren, the church tower of 1468 that is all that is left
+  of the village of Koudekerke.
 default_map: drawn:nld-plompe-toren-1
 media:
 - id: img-nld-plompe-toren
@@ -34,10 +34,17 @@ media:
   original_name: nld-plompe-toren.jpg
 sources:
 - Wikipedia (nl), Plompe Toren (Koudekerke) — https://nl.wikipedia.org/wiki/Plompe_Toren_(Koudekerke)
+- Duikersgids, Plompe Toren — https://www.duikersgids.nl/en/plompe-toren
+- First-hand observation (Dennis Bakhuis)
 verified: web
 geo_source: Published dive-site coordinates, Plompe Toren (stek 44)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named sources, description of the dive corrected, Natuurmonumenten manages
+    the tower
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -48,29 +55,28 @@ changelog:
   note: Imported from the personal log
 ---
 
-## The village that is not there
+## The tower
 
-**Koudekerke** stood on the south coast of Schouwen. In **1468** Lodewijk van Gruuthuse bought the
-area and built a new church to replace one that had decayed. It did not help: the Scheldt was
-shifting its course northwards and eating the southern edge of the island.
+The Plompe Toren is the only thing left of Koudekerke, a village on the south coast of Schouwen. In
+1468 Lodewijk van Gruuthuse bought the area and built a new church, because the old one had fallen
+into disrepair.
 
-In **1581** a new *inlaagdijk* — a fallback dyke, built inland of a coast that is being lost — was
-run **straight through the village**. That was the signal to leave, and the villagers did. The
-church was demolished in **1583**. Only the tower was kept.
+In 1581 a new inner dyke was laid straight through the village. In 1583 the people left and the
+church was pulled down. The tower, 23 m high, was kept as a beacon for the ships that passed here on
+their way to Antwerp.
 
-It was kept for a reason. The Westerschelde was not yet the navigable route it became, so every ship
-bound for **Antwerp** came past this coast, and the tower was their seamark. A 23 m brick tower of
-1468 outlived the village it was built for by four and a half centuries because it was useful to
-shipping.
-
-It was restored in 1935, 1962 and 1974, taken over by Natuurmonumenten in 1997, and restored again
-in 2019–20.
+The tower was restored in 1935, 1962, 1974 and in 2019 and 2020. Natuurmonumenten has managed it
+since 1997. Inside is an exhibition about the village.
 
 ## The dive
 
-The site is the **Koudekerksche Inlaag** below it — the strip of water between the old dyke and the
-new one — on the Oosterschelde shore. Shallow, silty, tidal, and dived on the slack.
+The dive starts from a concrete staircase on the dyke. Right after the entry the bottom is stony,
+with sea anemones, dead man's fingers and large fields of brittle stars. Further out it is sand and
+oyster beds, down to 35 m.
+
+The current can be strong, so the site is for experienced divers, at high or low water. Visibility
+is often limited.
 
 ---
 
-*Image: [Plompe Toren Koudekerke R02.jpg](https://commons.wikimedia.org/wiki/File:Plompe_Toren_Koudekerke_R02.jpg) — Marc Ryckaert, CC BY-SA 4.0, via Wikimedia Commons.*
+*Image: [Plompe Toren Koudekerke R02.jpg](https://commons.wikimedia.org/wiki/File:Plompe_Toren_Koudekerke_R02.jpg) by Marc Ryckaert, CC BY-SA 4.0, via Wikimedia Commons.*

@@ -12,18 +12,32 @@ lon: 5.746418
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A flooded extraction pit at Mill in the Peel, eastern North Brabant.
+summary: De Kuilen, a recreation lake between Mill and Langenboom in North Brabant, with peat walls and
+  a fossil sea bed.
 default_map: drawn:nld-mill-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, De Kuilen Mill — https://www.duikersgids.nl/en/dive-spots/de-kuilen-mill
 geo_source: drawn map origin, 2026-09-30 (previous point OSM relation/2725428 (village centre, approximate)
   was 2830 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, name of the lake and the bottom added from the named source, remark about the
+    position removed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-A flooded extraction pit at **Mill** in eastern North Brabant.
+The dive site at Mill is De Kuilen, a recreation lake between Mill and Langenboom in North Brabant.
+It is up to 35 m deep. Access is free.
 
-The position is the village centre, which is honest rather than precise.
+Entry is from the beach. After about 50 m the plants give way to sediment, and then to a peat area
+with canyons, blocks and crevices. In the walls is a fossil sea bed with old shells and remains of
+sharks and whales. The walls can be unstable.
+
+Carp, pike, pikeperch, roach and perch live here. There are surfers on the lake.

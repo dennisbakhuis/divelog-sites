@@ -15,12 +15,19 @@ lon: 4.0994598
 location_visibility: exact
 water: fresh
 halocline: false
-summary: The Veenplaten off the Anna Jacobapolder harbour in the Krammer, dived from the dive boat Tertius;
-  not a wreck, Tertius is the boat.
+summary: A site at the old ferry harbour of Anna Jacobapolder on Sint Philipsland, with peat plates further
+  out and very strong current at spring tide.
 default_map: drawn:nld-anna-jacoba-tertius-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, Anna Jacobapolder — https://www.duikersgids.nl/en/anna-jacobapolder
 geo_source: OSM way/415368777 (Anna Jacobapolder De Sluis, old ferry harbour, approximate)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, depth of the peat plates removed as unconfirmed
 - revision: 2
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -31,9 +38,11 @@ changelog:
   note: Imported from the personal log
 ---
 
-**Anna Jacobapolder** is the old ferry harbour on the Sint Philipsland side of the **Krammer**. The
-dive at this site is a boat dive on the **Veenplaten**, the peat banks off the harbour at 5–8 m, run from
-the dive boat **Tertius**, which also runs boat dives at Bruinisse.
+Anna Jacobapolder is the old ferry harbour on Sint Philipsland, across the water from Bruinisse. The
+water is salt and tidal.
 
-Despite the name of the entry, there is no wreck called *Tertius* here: Tertius is the name of the
-dive boat.
+From the shore the entry is by a rope, a bench or the concrete stairs on the north side. The bottom
+is sediment, oysters and sand and goes down to 35 m. Further out are peat plates. The current varies
+and is very strong at spring tide.
+
+Tertius in the name of this entry is a dive boat from Bruinisse, not a wreck.

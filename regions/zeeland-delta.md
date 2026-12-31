@@ -8,58 +8,44 @@ waters:
 - Krammer-Volkerak
 ---
 
-Almost every Dutch sea dive happens inside a landscape that was deliberately rebuilt after a
-single night.
+## The Delta Works
 
-On 1 February 1953 a spring tide met a north-westerly gale and the sea came over the dykes of
-Zeeland, South Holland and North Brabant. The flood killed 1 836 people. Within three weeks the
-government had appointed a Delta Commission, and the plan it produced — the Deltaplan — set out
-to shorten the Dutch coastline by damming the sea arms of the Rhine–Meuse–Scheldt delta. Work ran
-from 1954 to 1997 and cost 8.2 billion guilders. It also, incidentally, created most of the Dutch sea
-dive sites.
-
-The commission did something quietly radical on the way: it put a price on a human life (about
-€2.2 million in 2008 money) and used it to calculate how much protection each region could
-justify. North and South Holland were to be safe against the storm that comes once in ten
-thousand years. That calculation is still the basis of Dutch flood law.
+In the night of 31 January to 1 February 1953 the sea broke through the dykes of Zeeland, South
+Holland and North Brabant. In the Netherlands 1836 people died. After the flood the Delta Works
+closed off most of the sea arms of the delta. They were built between 1954 and 1997, and at
+completion the costs were put at 8.2 billion guilders. Most Dutch sea dive sites are in the waters
+that the dams left behind.
 
 ## The Grevelingen
 
-The **Grevelingendam** closed the eastern end in 1965 and the **Brouwersdam** closed the western
-end in 1971, and between them they left a 14 000-hectare body of water with no tide and no river.
-It is the largest saltwater lake in Europe. Cut off, it began to go brackish on rainwater and
-polder drainage, so in 1978 a sluice was cut through the Brouwersdam to let the North Sea back in
-on a controlled basis.
+The Grevelingendam was finished in 1965 and the Brouwersdam in 1971. Since then the Grevelingen is a
+lake without tide. After the closure the water slowly turned brackish from rain and polder water, so
+in 1978 a sluice was built in the Brouwersdam to let sea water in. For divers that means sea life
+with hardly any current. The deep water has had a shortage of oxygen since 1971.
 
-For divers the result is unusual: sea water, sea life, and no current worth the name. Visibility
-is often better than the Oosterschelde because nothing stirs the bottom. The price is oxygen —
-with no tide to mix the column, the deep parts of the lake go anoxic in late summer and the life
-there dies back each year. Restoring a real tidal exchange through the Brouwersdam has been under
-discussion for two decades.
-
-Sites here: Koepeltje, Dreischor Gemaal, Dreischor Loswal, Dreischor Langeweg, Den Osse haven,
-Scharendijke, Scharendijke Kabbelaar, Bommenede.
+Sites here: Koepeltje, Scharendijke, Den Osse, Bommenede and the three at Dreischor.
 
 ## The Oosterschelde
 
-The Oosterschelde was supposed to be dammed too. It was not, and that is the most interesting
-thing about it. Fishermen who worked the oyster and mussel beds and a young environmental movement
-fought the closure through the 1970s, and in 1976 the government changed the design: instead of a
-dam, a **storm surge barrier** with 62 steel gates that stand open and are only dropped when a
-surge is forecast. The Oosterscheldekering opened in 1986. The estuary stayed salt, and stayed
-tidal.
+The Oosterschelde was first planned, and partly built, as a closed dam. After protests the last four
+kilometres got a barrier with 62 steel doors, which only close for a storm surge. It was opened on 4
+October 1986. So the Oosterschelde is still salt and tidal, and the tide decides when a site can be
+dived.
 
-It did not stay the same. The barrier's piers narrow the mouth, so less water moves in and out on
-each tide — the range dropped from roughly 3.4 m to 3.0 m and the currents weakened with it. The
-tidal flats are no longer fed enough sand to rebuild what the waves take, a problem the Dutch call
-*zandhonger*, sand hunger; the shoals are slowly flattening and the Rijkswaterstaat now
-periodically dumps sand to hold them. What divers get in exchange is a sheltered salt estuary with
-sharp tidal windows: you dive the slack, and the tables on the dyke tell you when it is.
+Sites here: the Zeelandbrug and the Plompe Toren on Schouwen-Duiveland, De Stelhoeve and De Tetjes
+on Zuid-Beveland, and Zoetersbout, the Zijpe, Anna Jacobapolder and the Plaat van Oude Tonge around
+Bruinisse.
 
-Sites here: Zeelandbrug, Kerkepad, Zijpe, Zoetersbout, De Stelhoeve, Tetjes, Plaat Oude Tonge,
-Plompe Toren, Silveren Schor, Anna Jacoba.
+## The Veerse Meer
+
+The Veerse Meer was closed off by the Zandkreekdam in 1960 and the Veerse Gatdam in 1961. The water
+is brackish and has almost no tide. Since 2004 salt water from the Oosterschelde flows in and out
+through the Katse Heule, an opening in the Zandkreekdam. The Zilveren Schor is on this lake.
 
 ## Sources
 
-- Wikipedia, *Delta Works* — https://en.wikipedia.org/wiki/Delta_Works
-- Wikipedia, *Grevelingenmeer* — https://en.wikipedia.org/wiki/Grevelingenmeer
+- Wikipedia, Delta Works: https://en.wikipedia.org/wiki/Delta_Works
+- Wikipedia, North Sea flood of 1953: https://en.wikipedia.org/wiki/North_Sea_flood_of_1953
+- Wikipedia, Grevelingenmeer: https://en.wikipedia.org/wiki/Grevelingenmeer
+- Wikipedia, Oosterscheldekering: https://en.wikipedia.org/wiki/Oosterscheldekering
+- Wikipedia (nl), Veerse Meer: https://nl.wikipedia.org/wiki/Veerse_Meer

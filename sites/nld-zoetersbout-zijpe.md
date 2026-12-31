@@ -12,11 +12,18 @@ lon: 4.08984
 location_visibility: exact
 water: salt
 halocline: false
-summary: The Zoetersbout entry on the Zijpe at Bruinisse, under its combined name.
+summary: Another name for Zoetersbout, a shore dive along an overgrown dyke wall on the Zijpe at Bruinisse.
 default_map: drawn:nld-zoetersbout-zijpe-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, Zoetersbout — https://www.duikersgids.nl/en/zoetersbout
 geo_source: OSM node/838074325
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -27,5 +34,9 @@ changelog:
   note: Imported from the personal log
 ---
 
-Not a traverse, whatever the name suggests: *Zoetersbout / Zijpe* is simply a name for the Zoetersbout
-entry — the Zijpe is the channel it sits on. Tidal, and dived on the slack.
+Zoetersbout Zijpe is another name for Zoetersbout, a site at Bruinisse on the Zijpe, the channel of
+the Oosterschelde between Schouwen-Duiveland and Sint Philipsland. The water is salt and tidal.
+
+It is an easy shore dive along a dyke wall that is densely overgrown. The current is limited and
+variable, and can be strong near the pier. The dive guide reports that diving outside slack water is
+for experienced divers only.

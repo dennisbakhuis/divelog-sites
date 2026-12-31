@@ -14,19 +14,32 @@ lon: 3.982602
 location_visibility: exact
 water: salt
 halocline: false
-summary: An Oosterschelde entry at Wemeldinge with a steep drop off the dyke into a tidal channel, dived at slack water.
+summary: An Oosterschelde site at Wemeldinge, in front of the holiday park De Stelhoeve, that goes down
+  to 35 m.
 default_map: drawn:nld-de-stelhoeve-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, De Stelhoeve — https://www.duikersgids.nl/en/de-stelhoeve
 geo_source: drawn map origin, 2026-09-30 (previous point OSM way/371937369 was 194 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the site is on the south shore and not the north shore, depth and entry from the
+    named source
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**De Stelhoeve** is on the north shore of the Oosterschelde at Wemeldinge, and it is one of the
-Zeeland sites where the bottom really goes: a slope off the dyke armour dropping into a tidal
-channel.
+De Stelhoeve is on the Oosterschelde at Wemeldinge, on the south shore, in front of the holiday park
+of the same name. The water is salt and tidal.
 
-Slack water only.
+Entry is by a broad staircase on the dyke, across the road from the park. At low water you walk over
+oysters to the water. The bottom is oyster beds, dumped rock and sand, and goes down to 35 m.
+
+The current is variable, and the site is dived at high or low water. Visibility is best at high
+water. There are many sea slugs, lobsters and spider crabs. In October 2012 a seal came within a few
+metres of divers at the surface.

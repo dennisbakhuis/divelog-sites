@@ -14,14 +14,21 @@ lon: 3.87965
 location_visibility: exact
 water: salt
 halocline: false
-summary: 'Den Osse Kerkweg on the Grevelingen near Brouwershaven: reef edges, concrete slabs, reefballs and a drowned dyke.'
+summary: A site at Den Osse on the Grevelingen, also known as Kerkepad, with reef balls and concrete slabs
+  that slope down to 15 m.
 default_map: drawn:nld-kerkepad-1
 verified: inferred
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Den Osse Nieuwe Kerkweg — https://www.duikersgids.nl/en/den-osse-nieuwe-kerkweg
 geo_source: Published dive-site coordinates, Den Osse Nieuwe Kerkweg
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, Kerkepad is a known name of this site according to the named source, depth of
+    26 m and visibility removed as unconfirmed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -32,12 +39,13 @@ changelog:
   note: Imported from the personal log
 ---
 
-**Den Osse Kerkweg** is one of the three main dive sites on the Grevelingen, along with Scharendijke
-and Dreischor Gemaal. The name *Kerkepad* (church path) is a variant of *kerkweg* (church road); no
-dive site called Kerkepad exists in Zeeland, and the identification with Den Osse Kerkweg is
-inferred rather than confirmed.
+Den Osse Nieuwe Kerkweg is a site at Den Osse on the Grevelingen, near Brouwershaven. Kerkepad is
+one of its other names, like Meeuwenstein and Trapje van Irene. The water is salt and has no tide.
 
-The site is on the **Grevelingen** near Brouwershaven: reef edges, old concrete slabs, reefballs and
-the remains of a drowned dyke, in water with no tide and visibility that gets to twelve metres. It
-is known for its biodiversity — dead man's fingers and the sea dahlia anemone among them — and it
-works for beginners and for divers who want to go down the edge. Depths at the site reach **26 m**.
+Entry is from the shore, down a jetty with steps. To the right of the jetty are reef balls, which
+were placed in the spring of 2002. Concrete slabs slope down to 15 m, and straight ahead of the
+jetty is an old groyne. The bottom is concrete, old dyke remains, oyster beds, stones and sand, and
+goes down to 30 m.
+
+Crabs and lobsters live in the holes of the reef balls. There are dahlia anemones, sea squirts and
+eels. The site is popular, also for night dives.
