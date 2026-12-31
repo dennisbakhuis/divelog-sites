@@ -41,5 +41,8 @@ This entry is for a dive in one direction along the south shore of the Oostersch
 Tetjes near Kattendijke and out at De Stelhoeve at Wemeldinge, about a kilometre to the east.
 
 De Tetjes is a small beach, also called Nieuwe Sluis. The bottom is basalt blocks with flats of sand
-between them. The current is strong and variable, and can carry a diver past the dams onto silt. De
+between them. The current is strong and variable. The two dams make it treacherous, and at low water
+it can carry a diver east of the dams onto silt, where it is hard to reach the shore. The dive guide
+lists De Tetjes for experienced Oosterschelde divers and very experienced current divers. In 2026 it
+reported that an access to the beach was closed for a breeding bird, so check there before going. De
 Stelhoeve has its own entry.

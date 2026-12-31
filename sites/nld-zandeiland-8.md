@@ -42,6 +42,6 @@ and the local dive schools run trips to it.
 
 On the east side lies a former cargo barge of 16 m, with its engine room intact. To the west are
 peat walls and a weedy part known as the snoekentuin (pike garden). The bottom is sand and peat and
-goes down to 24 m.
+goes down to 24 m. Pleasure boats come here, so a surface marker buoy is needed.
 
 Pike, pikeperch, perch, eel, carp and crayfish live here.

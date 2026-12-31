@@ -37,6 +37,7 @@ changelog:
 Zoetersbout Zijpe is another name for Zoetersbout, a site at Bruinisse on the Zijpe, the channel of
 the Oosterschelde between Schouwen-Duiveland and Sint Philipsland. The water is salt and tidal.
 
-It is an easy shore dive along a dyke wall that is densely overgrown. The current is limited and
-variable, and can be strong near the pier. The dive guide reports that diving outside slack water is
-for experienced divers only.
+It is a shore dive along a dyke wall that is densely overgrown. The current is limited and variable,
+and can be strong near the pier. The dive guide reports that diving outside slack water is for
+experienced divers only. The shipping channel is close, so it warns not to make a free ascent and to
+put out a dive flag.

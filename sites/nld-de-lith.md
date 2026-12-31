@@ -34,8 +34,9 @@ changelog:
 The dive site at Lith is the Lithse Ham, a lake in North Brabant that is open to the river Maas. It
 is up to 24 m deep, with a bottom of clay and sand.
 
-Most divers enter from the beach. The jetty of the local dive club is on club grounds. In front of
-that jetty are wrecks and pipes, to the left are clay mounds between 3 and 6 m, and to the
-north-west lies a city bus.
+Most divers enter from the beach. It is too shallow there to jump in. The jetty of the local dive
+club is on club grounds. In front of that jetty are wrecks and pipes, to the left are clay mounds
+between 3 and 6 m, and to the north-west lies a city bus.
 
-Access is free. Pike, pikeperch, bream and tench live here.
+Access is free. There are pleasure boats and fishing gear to watch out for. Pike, pikeperch, bream
+and tench live here.

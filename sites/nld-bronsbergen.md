@@ -41,7 +41,8 @@ changelog:
 The Bronsbergermeer is a lake at Zutphen in Gelderland with two dive sites.
 
 The north side goes to 24 m. It is known for its clay wall, with large blocks of clay at depth, and
-there are pipes, small wrecks and cages. The south side goes to 15 m, with sand and many plants.
+there are pipes, small wrecks and cages. The walls can be unstable. The south side goes to 15 m,
+with sand and many plants.
 
 Diving needs a permit. The sites are for clubs and schools that are affiliated with the local
-foundation OWWZ. Guests need written permission, for a fee.
+foundation OWWZ. Guests need written permission, for a fee, and have to be able to show it.

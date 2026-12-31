@@ -75,7 +75,8 @@ with sea anemones, dead man's fingers and large fields of brittle stars. Further
 oyster beds, down to 35 m.
 
 The current can be strong, so the site is for experienced divers, at high or low water. Visibility
-is often limited.
+is often limited. There can be fyke nets, and on weekdays fishing boats come close to the site while
+they fish.
 
 ---
 

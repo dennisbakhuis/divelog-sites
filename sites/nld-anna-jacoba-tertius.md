@@ -43,6 +43,10 @@ water is salt and tidal.
 
 From the shore the entry is by a rope, a bench or the concrete stairs on the north side. The bottom
 is sediment, oysters and sand and goes down to 35 m. Further out are peat plates. The current varies
-and is very strong at spring tide.
+and is very strong at spring tide, and the dive guide says not to dive then. It also warns not to
+make a free ascent outside the little harbour, as there is a lot of boat traffic and the shipping
+channel is close. Come back shallow and use a buoy. There is no diving in the harbour while the
+mussel fishers are at work, and there are fyke nets in the lobster season, from the end of March to
+the middle of July.
 
 Tertius in the name of this entry is a dive boat from Bruinisse, not a wreck.

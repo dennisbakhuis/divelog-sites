@@ -36,4 +36,5 @@ Access is free.
 
 At the beach the entry is from a paved bank next to a large car park. The bottom is sand and clay
 and goes down to 25 m. Deeper it gets cold and dark quickly, and visibility is often low. There is a
-sailing and surf school close by.
+sailing and surf school close by. The dive guide reported restrictions on access between 2023 and
+2025, so check there before going.

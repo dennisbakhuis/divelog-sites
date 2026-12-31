@@ -38,7 +38,8 @@ De Beldert is a lake at Zoelen, near Tiel in Gelderland. It is 21 m deep, with v
 m.
 
 There is a dive centre on the shore with a filling station. Entry is from two jetties, one of which
-is for technical divers. Diving costs a few euros per diver per day.
+is for technical divers. Diving costs a few euros per diver per day. Night dives are by appointment,
+and a solo dive has to be reported in the shop first.
 
 Under water are a trawler and the nose section of a Boeing 707. Sturgeon live here, next to pike,
 perch and eel.

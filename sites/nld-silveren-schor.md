@@ -35,9 +35,11 @@ changelog:
 The Zilveren Schor is on the Veerse Meer at Arnemuiden, next to Harbour Village. The name is also
 written Silveren Schor. The water is salt to brackish and has no tide.
 
-The site is dived by boat. From the shore the only way in is through Harbour Village. The bottom is
-sand and peat and drops quickly to about 20 m. Along it are high vertical walls of clay, giant
-blocks of peat and walls that hang far over, some worn out into small caves. The walls can be
-unstable, so stay out from under them.
+The site is dived by boat. From the shore the only way in is through Harbour Village. The dive guide
+says to report to the manager of the grounds, where a day ticket is sold, and advises against diving
+in summer. It lists the site for advanced and experienced divers. There is a lot of pleasure
+boating. The bottom is sand and peat and drops quickly to about 20 m. Along it are high vertical
+walls of clay, giant blocks of peat and walls that hang far over, some worn out into small caves.
+The walls can be unstable, so stay out from under them.
 
 Sea squirts, mussels, eels, crabs and shrimps live here, mostly in the caves.

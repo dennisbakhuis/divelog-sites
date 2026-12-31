@@ -48,4 +48,5 @@ shallow plateau and a slope, to the structure. Its overgrown pillars start at ab
 is silt, sand and stones and goes down to 25 m.
 
 Visibility is 2 to 6 m and drops when the pumps are running. Parking is limited and groups are not
-allowed. Lobsters, crabs, gobies, sea scorpions, anemones and dead man's fingers live here.
+allowed. There can be fishing nets. Lobsters, crabs, gobies, sea scorpions, anemones and dead man's
+fingers live here.

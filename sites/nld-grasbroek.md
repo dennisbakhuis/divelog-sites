@@ -15,8 +15,8 @@ lon: 6.64488
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A sand-extraction lake on a campsite at Bornerbroek in Overijssel, about 12 m deep, with an underwater
-  house on the bottom.
+summary: A sand-extraction lake on a campsite at Bornerbroek in Overijssel, with a small wreck and an
+  underwater house on the bottom.
 default_map: drawn:nld-grasbroek-1
 sources:
 - First-hand observation (Dennis Bakhuis)
@@ -36,9 +36,12 @@ changelog:
 ---
 
 't Grasbroek is a sand-extraction lake at Bornerbroek in Overijssel, on the grounds of the campsite
-of the same name. It is about 12 m deep, with a sharp thermocline from 8 m. Visibility is 1 to 5 m.
+of the same name. Dive guides give a depth of about 12 m, but a dive to 16 m has been logged here.
+There is a sharp thermocline from 8 m. Visibility is 1 to 5 m.
 
-Entry is from a jetty with a ladder. There is an entrance fee of a few euros and parking is paid.
+Entry is from a jetty with a ladder. It is too shallow to jump from the jetty, and there can be
+fishing lines. A night dive is only possible in consultation with the manager. There is an entrance
+fee of a few euros and parking is paid.
 
 A white line on the bottom leads along the objects. Among them are a small wreck and the Twents
 Onderwaterhuis, an underwater house that dive guides also call Arcadis. It has a telephone and a

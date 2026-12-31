@@ -41,4 +41,6 @@ Directly under the rock is a swim-through with its bottom at 18 m. There is some
 down to about 15 m.
 
 The site is cold and fairly deep, and a dry suit is recommended. It can only be reached by boat,
-about 5.5 km from Hout Bay harbour.
+about 5.5 km from Hout Bay harbour. Swell from the south-west can cause a strong surge in the cracks
+and swim-throughs. The site has been in the Table Mountain National Park Marine Protected Area since
+2004, and a permit is required.

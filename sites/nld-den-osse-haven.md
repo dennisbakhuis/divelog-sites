@@ -36,7 +36,9 @@ Den Osse Haven is at the marina of Den Osse near Brouwershaven, on the Greveling
 salt and has no tide.
 
 Entry is from the end of the pier or from the small shell beach, into shallow water first. The
-bottom is stones, oysters and sand, with basalt blocks, and goes down to 30 m. Dahlia anemones,
-pipefish, sea scorpions, starfish and lobsters live here.
+stones at the pier are slippery. The bottom is stones, oysters and sand, with basalt blocks, and
+goes down to 30 m. There can be fishing gear of professional fishermen. Dahlia anemones, pipefish,
+sea scorpions, starfish and lobsters live here.
 
-Other names for the site are Den Osse Golfbreker, Ossehoek and Blokkendam.
+Parking is only allowed on the harbour plateau, where there is no room for groups. Other names for
+the site are Den Osse Golfbreker, Ossehoek and Blokkendam.

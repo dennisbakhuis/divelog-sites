@@ -48,4 +48,5 @@ jetty is an old groyne. The bottom is concrete, old dyke remains, oyster beds, s
 goes down to 30 m.
 
 Crabs and lobsters live in the holes of the reef balls. There are dahlia anemones, sea squirts and
-eels. The site is popular, also for night dives.
+eels. The site is very busy, also for night dives. There are fishing nets, which divers have to stay
+away from. From the car park divers cross a busy road, and parking is only allowed in the bays.

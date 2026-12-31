@@ -50,4 +50,6 @@ Only islands 1, 4 and 5 can be reached by road. In front of Zandeiland 4 is a di
 with red and white buoys, where other water sports are not allowed. In it are a bus, several boat
 wrecks and an underwater trail. Entry is from the shore and there is enough parking.
 
-Divers need the yearly dive pass of the recreation board that manages the lake.
+Divers need a dive pass of the recreation board that manages the lake, for a day or a year, and have
+to carry it. It is sold at the dive centre at the lake. The dive guide advises not to dive outside
+the marked zone.

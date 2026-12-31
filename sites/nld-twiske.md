@@ -36,7 +36,8 @@ Het Twiske is a recreation area at Oostzaan, north of Amsterdam. The dive site i
 park in the Stootersplas.
 
 Entry is from a jetty, onto a bottom of sand and sediment that slopes down gradually. Under water
-are two large sea containers, large boulders and many small shipwrecks, along five routes. The dive
-guide advises to stay above about 10 m.
+are two large sea containers, large boulders and many small shipwrecks, along five routes. The park
+lies at about 10 m. The dive guide lists the lake itself as 30 m deep.
 
-Parking is paid. Roach, eel, pike, perch and pikeperch live here.
+Parking is paid, and only allowed in the marked bays. Roach, eel, pike, perch and pikeperch live
+here.

@@ -35,11 +35,14 @@ changelog:
 ---
 
 De Grote Hegge is a lake at Thorn in Limburg. Close to the bank lies a sunken barge of 50 m long, 8
-m wide and 6 m high, known as the Prussian wreck. Its deck is partly buried. The depth is 9.5 m at
-most.
+m wide and 6 m high, known as the Prussian wreck. Its deck is partly buried. The wreck lies between
+4 m and about 9.5 m. The dive guide lists the lake itself as 40 m deep.
 
 The open hold is for every diver. The inside is only for very experienced wreck or cave divers. The
-entry points are behind a barrier that can be locked. Visibility is best in April and May.
+entry points are behind the barrier of a holiday park. Divers register with the park in advance and
+report to its reception with their certification card. The dive guide reports that diving is not
+allowed in July and August, except by arrangement, so check with the park first. Visibility is best
+in April and May.
 
 Thorn grew around an abbey for women of the high nobility. It was founded around 975 and dissolved
 by the French in 1797.

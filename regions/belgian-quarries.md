@@ -9,4 +9,4 @@ Liège. Both are set up for diving, with cables along sunken objects. La Gombe i
 quarry on the Ourthe and has belonged to a diving association since 1990.
 
 The Put van Ekeren, on the north side of Antwerp, is a pond that was dug as a water supply for steam
-locomotives.
+locomotives. Diving there needs a permit of the diving association AVOS.

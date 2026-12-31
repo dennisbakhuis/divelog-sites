@@ -41,6 +41,6 @@ local dive schools run trips to it.
 
 Around the island are peat walls, sand gullies and, to the south, zones with water plants. In places
 the bottom is covered with mussels. The dive guide gives a depth of 20 m. To the south-east is a pit
-of more than 50 m.
+of more than 50 m. There are pleasure boats on the lake, and a surface marker buoy is advised.
 
 Large pike and pikeperch live here, next to perch, eel and crayfish.

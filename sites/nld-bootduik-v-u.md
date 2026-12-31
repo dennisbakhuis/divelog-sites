@@ -36,8 +36,8 @@ changelog:
   note: Imported from the personal log
 ---
 
-This entry is for boat dives at Zandeiland 8 and Zandeiland 9 in the Vinkeveense Plassen, when it is
-not known at which of the two the dive was. Both islands can only be reached by boat, and the local
-dive schools run trips to them.
+Zandeiland 8 and Zandeiland 9 in the Vinkeveense Plassen can only be reached by boat, and the local
+dive schools run trips to them. This is the place for a boat dive when it is not known at which of
+the two it was. Pleasure boats come here, so use a surface marker buoy.
 
 The position is the water between the two islands. Both have their own entry.

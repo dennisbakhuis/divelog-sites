@@ -44,4 +44,5 @@ The boat ramp makes an easy entry. The pier at the south-eastern entry is slippe
 a Land Rover, a Suzuki, a small boat and a training platform. Pike, pikeperch, eel and crayfish live
 here.
 
-Access is free. Parking is paid in the high season.
+Diving under the water-ski track is forbidden. After a night dive divers have to leave before 22:00,
+as later there is no way out of the car park. Access is free. Parking is paid in the high season.

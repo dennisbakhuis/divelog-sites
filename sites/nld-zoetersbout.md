@@ -34,10 +34,12 @@ Zoetersbout is at Bruinisse on the Zijpe, the channel of the Oosterschelde betwe
 Schouwen-Duiveland and Sint Philipsland. It is also called Zoetersbout Zijpe. The water is salt and
 tidal.
 
-It is an easy shore dive. You park in the verge and enter over a sandy flat, where there are stairs
-for divers. The dive goes along a dyke wall that is densely overgrown. The bottom is oyster beds,
-rubble and sand.
+It is a shore dive. You park in the verge and enter over a sandy flat, where there are stairs for
+divers. At low water the entry is awkward and can be slippery. The dive goes along a dyke wall that
+is densely overgrown. The bottom is oyster beds, rubble and sand.
 
 The current is limited and variable. Near the pier, to the left, it can be strong. The dive guide
-reports that diving outside slack water is for experienced divers only. Lobsters, eels and squat
-lobsters live here all year. There are also hermit crabs, cuttlefish, sea bass and seahorses.
+reports that diving outside slack water is for experienced divers only. The shipping channel is
+close, so it warns not to make a free ascent and to put out a dive flag. There can be fishing gear
+of professional fishermen. Lobsters, eels and squat lobsters live here all year. There are also
+hermit crabs, cuttlefish, sea bass and seahorses.

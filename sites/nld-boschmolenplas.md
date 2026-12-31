@@ -38,8 +38,8 @@ changelog:
 The Boschmolenplas is a lake at Panheel, near Heel in Limburg. It is 32 m deep and has a sandy
 bottom.
 
-Entry is only through the dive centre, and diving is paid. There are four entry points with
-walkways, stairs and ramps. Under water are several wrecks, a container and six platforms at
-different depths.
+Entry is only through the dive centre, and diving is paid. Divers have to bring their certification
+card. Solo diving and buddy lines are not allowed. There are four entry points with walkways, stairs
+and ramps. Under water are several wrecks, a container and six platforms at different depths.
 
 Freshwater jellyfish live here, next to pike, perch, pikeperch, carp and catfish.

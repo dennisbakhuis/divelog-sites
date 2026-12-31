@@ -41,5 +41,7 @@ Entry is by a broad staircase on the dyke, across the road from the park. At low
 oysters to the water. The bottom is oyster beds, dumped rock and sand, and goes down to 35 m.
 
 The current is variable, and the site is dived at high or low water. Visibility is best at high
-water. There are many sea slugs, lobsters and spider crabs. In October 2012 a seal came within a few
-metres of divers at the surface.
+water. The site lies next to a shipping channel with pleasure boats, and the dive guide warns not to
+make a free ascent and to use a dive flag. It lists the site for experienced Oosterschelde divers.
+There are many sea slugs, lobsters and spider crabs. In October 2012 a seal came within a few metres
+of divers at the surface.

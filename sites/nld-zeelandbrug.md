@@ -66,9 +66,10 @@ overgrown. Divers with more experience can reach the second pillar. The depth go
 visibility is 1 to 6 m.
 
 The water is salt and tidal, and the current is sometimes strong, so the site is dived around slack
-water. Parking is only allowed in the marked bays. Cuttlefish are seen from April and May, and
-seahorses from about May to October. Lobsters, sea bass, starfish and sea slugs live here. The area
-is a mussel plot, and there is no diving while it is being fished.
+water. The dive guide lists it for experienced Oosterschelde divers. Parking is only allowed in the
+marked bays. Cuttlefish are seen from April and May, and seahorses from about May to October.
+Lobsters, sea bass, starfish and sea slugs live here. The area is a mussel plot, and there is no
+diving while it is being fished.
 
 ---
 

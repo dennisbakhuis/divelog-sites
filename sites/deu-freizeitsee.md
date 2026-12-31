@@ -31,4 +31,4 @@ changelog:
 ---
 
 The Freizeitsee at Lathen is a recreation lake in the Emsland. It has two basins that are joined
-around an island. No dive map of the lake was found.
+around an island.

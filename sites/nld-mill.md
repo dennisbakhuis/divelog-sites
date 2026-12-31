@@ -38,6 +38,8 @@ It is up to 35 m deep. Access is free.
 
 Entry is from the beach. After about 50 m the plants give way to sediment, and then to a peat area
 with canyons, blocks and crevices. In the walls is a fossil sea bed with old shells and remains of
-sharks and whales. The walls can be unstable.
+sharks and whales. The walls are unstable and can partly collapse, certainly when someone digs in
+them.
 
-Carp, pike, pikeperch, roach and perch live here. There are surfers on the lake.
+Carp, pike, pikeperch, roach and perch live here. There are surfers on the lake, and a buoy can be
+useful.

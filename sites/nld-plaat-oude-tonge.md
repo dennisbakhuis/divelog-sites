@@ -38,7 +38,8 @@ The water is salt and tidal.
 
 The bottom is hilly and covered with oysters, with hills of 4 to 10 m high, and goes down to 20 m.
 There are mussel hanging cultures, which cannot always be dived. The current is moderate to strong
-and variable. Rijkswaterstaat reports that the plate itself is a protected nature area that may not
-be entered. Rijkswaterstaat has the current rules.
+and variable, and the dive guide lists the site for experienced Oosterschelde divers. Kitesurfers
+can be active here in strong wind. Rijkswaterstaat reports that the plate itself is a protected
+nature area that may not be entered. Rijkswaterstaat has the current rules.
 
 Pipefish, crabs, flatfish, hermit crabs, cuttlefish and seahorses live here.
