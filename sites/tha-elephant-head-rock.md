@@ -12,14 +12,21 @@ lon: 97.64098
 location_visibility: exact
 water: salt
 halocline: false
-summary: The signature Similan dive — a chaos of house-sized granite boulders between Islands 7 and 8,
-  stacked into arches, tunnels and canyons you swim through rather than over.
+summary: Large granite boulders between Similan Islands 7 and 8, with channels and swim-throughs between
+  them.
 default_map: drawn:tha-elephant-head-rock-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Liveaboard.com, Similan Islands — https://www.liveaboard.com/diving/thailand/similan-islands
+- Discovery Thailand, Elephant Head (Hin Pusar) — https://www.discoverythailand.com/elephant-head-hin-pusar
+- Diveplanit, Hin Pusa Similan Islands — https://diveplanit.com/?p=4987
 geo_source: OSM, Ko Hin Pousar (Elephant Head)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, depth given as a range as the sources differ, sources added
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -30,12 +37,7 @@ changelog:
   note: Imported from the personal log
 ---
 
-**Hin Pousar**, between Similan Islands 7 and 8. Above water one long rock and two smaller ones
-break the surface, in a shape that reads, with some goodwill, as a half-submerged elephant. Below
-it, the site is a textbook
-example of what Similan granite does: enormous rounded boulders piled on each other by nothing more
-than weathering and gravity, leaving a three-dimensional maze of swim-throughs, tunnels, arches and
-vertical canyons.
-
-It runs to 50 m at the deepest, though 30 m covers most of the site. Currents can be strong and they
-change direction between the boulder stacks, which is much of the difficulty.
+Elephant Head Rock, in Thai Hin Pusar, lies between Similan Islands 7 and 8 and is named after a
+rock that sticks out of the water. Large granite boulders form channels and swim-throughs. Dive
+guides give the greatest depth as 34 to 40 m. Strong current is common, which makes it a site for
+experienced divers.

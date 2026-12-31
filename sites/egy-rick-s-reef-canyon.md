@@ -12,11 +12,18 @@ lon: 34.5209
 location_visibility: exact
 water: salt
 halocline: false
-summary: A southbound shore traverse ending at the Canyon lagoon.
+summary: A gentle drift along the reef north of Dahab, from Rick's Reef south to the Canyon.
 default_map: drawn:egy-rick-s-reef-canyon-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Wikivoyage, Dahab — https://en.wikivoyage.org/wiki/Dahab
 geo_source: Published dive-site coordinates (position of The Canyon, where the dive ends)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, source added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -27,6 +34,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-A traverse along the reef north of Dahab, entering at Rick's Reef, about 300 m north of the Canyon,
-and following the drop-off south to exit through the Canyon's lagoon. It is a swim along the reef rather than a dive at either named
-feature.
+Rick's Reef lies about 300 m north of the Canyon, north of Dahab. The two are often combined in a
+gentle drift along the reef, which ends in the lagoon of the Canyon.

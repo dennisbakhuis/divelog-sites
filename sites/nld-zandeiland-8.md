@@ -12,14 +12,21 @@ lon: 4.94654
 location_visibility: exact
 water: fresh
 halocline: false
-summary: One of the boat-access islands in the northern Vinkeveen lake, and the deeper end of the chain.
+summary: A sand island in the Vinkeveense Plassen, reached by boat, with a cargo barge of 16 m and peat
+  walls.
 default_map: drawn:nld-zandeiland-8-2
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Eiland 8 — https://www.duikersgids.nl/en/eiland-8
 geo_source: Published dive-site coordinates, Eiland 8
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, wreck, peat walls and depth added from the named source, remarks about the position
+    removed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -30,9 +37,11 @@ changelog:
   note: Imported from the personal log
 ---
 
-**Zandeiland 8** is one of the spoil islands thrown up when the **Vinkeveense Plassen** were dug
-for motorway sand. Islands 8 and 9 sit in the northern lake and are reached by boat — usually the
-Scuba-Academie boat out of the Baambrugse Zuwe.
+Zandeiland 8 is one of the sand islands in the Vinkeveense Plassen. It can only be reached by boat,
+and the local dive schools run trips to it.
 
-The islands are numbered *eiland-1* to *eiland-12*, and the position here is *eiland-8*.
-The *eiland-4* position agrees with the road-access Zandeiland 4 to within 80 m.
+On the east side lies a former cargo barge of 16 m, with its engine room intact. To the west are
+peat walls and a weedy part known as the snoekentuin (pike garden). The bottom is sand and peat and
+goes down to 24 m. Pleasure boats come here, so a surface marker buoy is needed.
+
+Pike, pikeperch, perch, eel, carp and crayfish live here.

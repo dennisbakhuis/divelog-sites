@@ -27,15 +27,21 @@ location_visibility: exact
 water: fresh
 halocline: true
 halocline_m: 18.0
-summary: An entrance to Ox Bel Ha, the longest underwater cave in the world at nearly 500 km, with tannin-stained fresh water over a halocline at about 18 m.
+summary: An entrance to Ox Bel Ha, the longest known underwater cave, with tannin-stained fresh water
+  over a halocline at about 18 m.
 default_map: drawn:mex-mayan-blue-1
 sources:
 - Cave Ha, Mayan Blue Cenote — https://cave-ha.com/2024/05/04/mayan-blue-cenote/
 verified: web
 geo_source: OSM way/404630054 Cenote Mayan Blue (Escondido); the old point (way/404630051) was a pool
   600 m WNW
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, survey counts and year of first entry removed as unconfirmed,
+    first explorers added
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -52,21 +58,23 @@ changelog:
 
 ## The system
 
-Mayan Blue, also called Escondido, opens into what was for years mapped as **Sistema Naranjal**.
-On **28 March 2011** Steve Bogaerts, supported by Bil Phillips, made the connection that joined
-Naranjal to **Sistema Ox Bel Ha** — *three paths of water* in Maya — and Naranjal stopped being a
-system in its own right.
-
-Ox Bel Ha is the largest of them all: **496.8 km** surveyed as of January 2023, more than 160
-cenote entrances, over 56 000 survey stations, 2 500 jumps and 1 500 T-intersections. It was first
-entered in 1996.
+Mayan Blue is also called Escondido. Together with Jailhouse and Naharon it was part of Sistema
+Naranjal. On 28 March 2011 Steve Bogaerts connected Naranjal to Sistema Ox Bel Ha, with Bil Phillips
+supporting the logistics. Ox Bel Ha is the longest known underwater cave: 496.8 km had been surveyed
+in January 2023, with more than 160 cenotes.
 
 ## The cave
 
-The water above the halocline is stained dark by tannin from the surrounding jungle, and the walls
-carry the stain in a band that marks where the fresh water sits. The halocline itself is at about
-18 m. Below it the water is clear salt.
+The halocline is at about 18 m. Above it the walls and decorations are stained dark brown by tannic
+water that seeps in from a swamp to the west. The stain absorbs the light of a lamp. Below the
+halocline the salt water has left the rock white.
 
-The good tunnels are B, E and F, all mostly in salt water. The **Battleship Room** is the set piece.
-Three jumps from the main line get you across to **Cenote Naharón**; downstream connects to Cenote
-Sun.
+The A tunnel has a gold line and leads to the Battleship Room and beyond, through fresh and salt
+water. From it Cenote Naharon is three jumps away, all to the right. The B, E and F tunnels are
+mostly in salt water. The E line is a jump to the right, 244 m along the B line. Downstream the cave
+connects to Cenote Sun.
+
+## The exploration
+
+Nancy and Tony DeRosa and Steve Gerrard were the first explorers. Hilario Hiler explored the A
+tunnel in August 1986, and Steve Penn and Denny Atkinson the B tunnel in October 1986.

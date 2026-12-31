@@ -12,17 +12,24 @@ lon: 14.218869
 location_visibility: exact
 water: salt
 halocline: false
-summary: A headland dive near Xlendi on the south coast of Gozo, with a boulder-strewn slope giving way to a wall.
+summary: A point just south of Xlendi Bay on the south-west coast of Gozo, with rock formations under
+  water.
 default_map: drawn:mlt-bajjada-point-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point Ras il-Bajjada, Xlendi, OSM street of the same
   name; approximate was 996 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text shortened, wall, caves and overhangs removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Ras il-Bajjada** is the point east of **Xlendi Bay** on the south coast of Gozo. A sloping,
-boulder-strewn seabed gives way to a wall, with caves and overhangs along the cliff base.
+Ras il-Bajjada is a point just south of Xlendi Bay, on the south-west coast of Gozo. Under water are
+beautiful rock formations.

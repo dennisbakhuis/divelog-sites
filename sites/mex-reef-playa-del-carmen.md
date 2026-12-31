@@ -12,12 +12,17 @@ lon: -87.064061
 location_visibility: exact
 water: salt
 halocline: false
-summary: The northern end of the Mesoamerican Barrier Reef, dived the only way it can be — as a drift,
-  with the boat following the bubbles.
+summary: A reef off Playa del Carmen, dived as a drift with the current to the north. Position approximate.
 default_map: drawn:mex-reef-playa-del-carmen-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point OSM way/1231263540 was 1299 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the size of the barrier reef removed as unconfirmed, position marked as approximate
 - revision: 2
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -28,7 +33,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-Offshore of Playa del Carmen the **Mesoamerican Barrier Reef** — the second largest reef system in
-the world — runs north, and the **Yucatán Current** runs north over it strongly enough that every
-dive on it is a drift dive. Divers enter, travel wherever the water takes them along the coral, and
-the boat follows and picks them up wherever the drift ends.
+Off Playa del Carmen the current runs north along the reef. Divers drift with it, and the boat picks
+them up at the end. Position approximate.

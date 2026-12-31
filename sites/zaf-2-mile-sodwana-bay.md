@@ -14,8 +14,8 @@ lon: 32.6848
 location_visibility: exact
 water: salt
 halocline: false
-summary: The southernmost coral reef in Africa, reached by driving an inflatable straight off the beach
-  and through the surf.
+summary: The most dived reef of Sodwana Bay on the north coast of KwaZulu-Natal, about 2 km long and 9
+  m to over 30 m deep.
 default_map: drawn:zaf-2-mile-sodwana-bay-1
 media:
 - id: img-zaf-2-mile-sodwana-bay
@@ -31,10 +31,17 @@ media:
   original_name: zaf-2-mile-sodwana-bay.jpg
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikipedia, Sodwana Bay — https://en.wikipedia.org/wiki/Sodwana_Bay
+- Sodwana Bay, 2 Mile Reef — https://sodwana-bay.co.za/2-mile-reef
 geo_source: drawn map origin, 2026-09-30 (previous point about 2 nautical miles north-east of Jesser Point
   (OSM -27.51058, 32.65363); approximate was 3460 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the claim of the southernmost coral reefs of Africa, the Agulhas Current and the
+    launch through the surf removed as not in the sources, sources added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -45,15 +52,12 @@ changelog:
   note: Imported from the personal log
 ---
 
-**Two-Mile Reef** is the largest and most dived of the Sodwana reefs — named, like all of them, for
-how far it is up the coast from the launch at Jesser Point. It runs roughly 2 km by 900 m at depths
-from 9 m to 35 m, and it is the main dive site of the whole area.
+Two-Mile Reef is the most popular reef of Sodwana Bay, on the north coast of KwaZulu-Natal. It is
+about 2 km long and 900 m wide and runs along the shore, two miles from the launch site at Jesser
+Point. The depth goes from 9 m to over 30 m at the outer edge.
 
-These are the **southernmost coral reefs in Africa**, kept alive at a latitude where they should not
-survive by the warm **Agulhas Current** running down the coast. The species list is Indo-Pacific —
-this is the western edge of the same reef fauna that runs all the way to the Pacific — but thinned
-out and pushed to its limit.
+The bay lies in the iSimangaliso Marine Protected Area, and divers need a permit.
 
-There is no harbour. The boat is a rigid inflatable, it is pushed off the sand, and it goes out
-through the surf line under full power with everyone holding the ropes. That is how every dive at
-Sodwana starts.
+---
+
+*Image: [Whitebarred Rubberlip, Two Mile Reef Sodwana Bay 3974, South Africa imported from iNaturalist photo 40708059.jpg](https://commons.wikimedia.org/wiki/File:Whitebarred_Rubberlip,_Two_Mile_Reef_Sodwana_Bay_3974,_South_Africa_imported_from_iNaturalist_photo_40708059.jpg) by Georgina Jones, CC BY-SA 4.0, via Wikimedia Commons.*

@@ -12,20 +12,25 @@ lon: -68.29782
 location_visibility: exact
 water: salt
 halocline: false
-summary: One of a numbered pair of shore sites on the coast road north of Kralendijk.
+summary: One of two neighbouring shore sites north of Kralendijk on Bonaire, with a reef from 6 to 30
+  m.
 default_map: drawn:bes-andrea-2-1
+sources:
+- InfoBonaire, Andrea I and Andrea II — https://infobonaire.com/andrea-i-and-andrea-ii-pali-coco/
 geo_source: OSM dive-site node on the shore; the old way/370648442 centroid was 80 m inland
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, depth of the drop-off removed as unconfirmed, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Andrea 1** and **Andrea 2** are adjacent marked sites on the road north out of Kralendijk, on the
-sheltered leeward coast: a shallow terrace, a drop-off at about 10 m, and a slope of hard coral and
-sponges running down past 30 m.
-
-It is a typical Bonaire shore dive: divers park by the road, walk in from the shore, and the reef
-starts immediately.
+Andrea I and Andrea II are two marked sites next to each other on the west coast of Bonaire, north
+of Kralendijk. The reef runs from 6 to 30 m and has many anemones and soft corals. Seahorses have
+been found at both sites. In the shallows live the blue, the midnight and the rainbow parrotfish,
+which grow to about a metre.

@@ -12,22 +12,26 @@ lon: 97.634994
 location_visibility: exact
 water: salt
 halocline: false
-summary: The west side of Similan 7 — big boulders under giant sea fans, sloping into rubble and sand
-  at thirty-five metres.
+summary: A hard coral reef with massive granite boulders on the west side of Similan Island 7.
 default_map: drawn:tha-west-of-eden-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Liveaboard.com, Similan Islands — https://www.liveaboard.com/diving/thailand/similan-islands
 geo_source: drawn map origin, 2026-09-30 (previous point west side of Ko Payu, OSM Similan island 6; approximate
   was 433 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, depths and the claim about the coral removed as unconfirmed, swell
+    and current kept, island number explained, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-On the **west side of Ko Payu**, Similan Island 7, and named as the counterpart to East of Eden on
-the other side of the island. Large boulders carrying giant **sea fans**, anemones, feather stars
-and soft coral, with a rubble and reef slope falling to 30–35 m.
-
-Being west-facing it takes the open Andaman swell and the current, which is why the coral is as
-good as it is.
+West of Eden lies on the west side of Ko Payu, the island that divers call Similan Island 7. It has
+a hard coral reef and massive granite boulders. There can be swell and current on this side of the
+island.

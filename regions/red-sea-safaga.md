@@ -6,11 +6,9 @@ waters:
 - Red Sea
 ---
 
-Safaga is a phosphate port 60 km south of Hurghada, sheltered behind the long island of Safaga
-(Gezirat Safaga). It has always been the quieter alternative: fewer boats, and a set of reefs that
-sit further out in open water and carry more current.
+Safaga is a port town on the Red Sea south of Hurghada. Soma Bay lies just north of it.
 
-**Tobia Arbaa** in Soma Bay is a cluster of five coral pillars rising off sand, two of them split
-in two, which is why the same site is also sold as Seven Pillars. **Abu el Kefan** is the serious
-one — a 300 m reef standing alone in deep water with walls that fall away hundreds of metres,
-plateaus at each end, and enough current to make it a drift.
+Tobia Arbaa in Soma Bay, also called the Seven Pillars, is a group of coral pillars on a sandy
+bottom at about 12 m. Abu el Kefan is a narrow reef in open water with a plateau at each end. The
+current there is medium to strong, so it is a site for experienced divers. Ras Abu Soma is the cape
+at Soma Bay, with a steep wall that ends on a plateau at 25 m.

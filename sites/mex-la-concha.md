@@ -18,15 +18,22 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: Entered through a slot in the limestone that drops straight to ten metres, with two and a half
-  kilometres of line and water that is reliably clear.
+summary: A jungle cenote near Tulum where a narrow gateway in the limestone leads into a decorated cave
+  at 10 m.
 default_map: drawn:mex-la-concha-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Cave Ha, La Concha Cenote — https://cave-ha.com/2023/04/25/cenote-la-concha/
+- OnlyCenotes survey of Cenote Concha (Picard and Newell, December 2024), source of the drawn map
 geo_source: Published cenote coordinates
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, exploration since 2007 added, the 2500 m of line removed
+    because the source gives it for another area
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -41,13 +48,17 @@ changelog:
   note: Imported from the personal log
 ---
 
-La Concha is entered through a narrow gateway in the rock that drops **straight to 10 m** — there is
-no open basin at the surface, and the dive starts at depth. Maximum depth is only 10–12 m, and there
-is roughly **2 500 m of line**.
+## Getting there
 
-The cave is decorated throughout with columns, stalagmites, stalactites and helictites, and unlike
-many of the jungle cenotes the water is dependably clear rather than seasonally tannic. It connects
-to **Fenomeno**.
+La Concha is on the same dirt road as Fenomeno, 8 km into the jungle from kilometre 54 on the road
+from Cancún to Tulum. The entrance is a half-collapsed sinkhole. The water entry is very shallow
+over white sand.
 
-Access is by the same track as Fenomeno, Nariz and White River: the 54 km mark on the Cancún–Tulum
-federal road, then about 8 km of dirt track.
+## The cave
+
+A narrow gateway in the limestone leads into the cave, which drops straight to 10 m and stays there.
+There are columns, stalagmites, stalactites and helictites, and the water is clear. The line to
+Cenote Fenomeno is 232 m long. There is a sidemount restriction at 229 m from the entrance.
+
+Exploration started in January 2007, when this was part of the Aktun Hu system. Robbie Schmittner
+connected Aktun Hu to the Nohoch Nah Chich part of Sistema Sac Actun on 30 January 2011.

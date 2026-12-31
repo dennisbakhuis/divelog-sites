@@ -12,8 +12,8 @@ lon: -68.2828
 location_visibility: exact
 water: salt
 halocline: false
-summary: The loading jetty of the Cargill solar salt works, divable only when no ship is alongside — and
-  the pillars have become the richest structure on the island.
+summary: The loading pier of the salt works in the south-west of Bonaire, with pillars covered in sponges
+  and coral in 5 to 15 m.
 default_map: drawn:bes-salt-pier-1
 media:
 - id: img-bes-salt-pier
@@ -31,9 +31,16 @@ media:
   original_name: bes-salt-pier.jpg
 sources:
 - First-hand observation (Dennis Bakhuis)
+- InfoBonaire, Salt Pier — https://infobonaire.com/salt-pier-waf-di-salina/
+- 'Sunwise Bonaire, Bonaire dive sites: Salt Pier — https://sunwisebonaire.com/blog/bonaire-dive-sites-salt-pier/'
 geo_source: OSM way/438308251
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, number of pillars removed as unconfirmed, permission at the salt
+    works kept as reported, sources added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -44,14 +51,7 @@ changelog:
   note: Imported from the personal log
 ---
 
-Bonaire still makes salt the way it has since the seventeenth century: sea water into shallow pans,
-sun, wind, and a crop of crystals. The modern works are run by **Cargill**, and the salt leaves the
-island over a pier that runs out from the southern coast.
-
-The pier has about two dozen concrete pillars standing in 6–15 m of water, and every one of them is
-completely encrusted — sponges, corals, gorgonians — with schools of fish holding station in the
-shade between them. The light comes down in blades between the pilings. It is one of the most
-photographed structures in Bonaire.
-
-Diving is only allowed when **no ship is loading**, and permission is checked at the salt works.
-Tarpon and silversides use the shade.
+The Salt Pier is the loading pier of the Cargill salt works on the south-west coast of Bonaire. The
+pillars stand in 5 to 15 m of water and are covered with sponges and coral. Big schools of fish stay
+in the shade under the pier. Diving is not possible when a ship is at the pier. It is also reported
+that permission of the salt works is needed, which a local dive shop can confirm.

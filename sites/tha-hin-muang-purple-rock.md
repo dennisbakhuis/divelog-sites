@@ -14,24 +14,27 @@ lon: 98.81788
 location_visibility: exact
 water: salt
 halocline: false
-summary: Five hundred metres from Hin Daeng, never breaks the surface, covered in purple soft coral, and
-  carrying the deepest wall in Thailand.
+summary: An underwater rock next to Hin Daeng in the open Andaman Sea, with walls covered in purple soft
+  corals.
 default_map: drawn:tha-hin-muang-purple-rock-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Dive The World, Hin Daeng and Hin Muang — https://dive-the-world.com/diving-sites-thailand-hin-daeng-hin-muang.php
 geo_source: drawn map origin, 2026-09-30 (previous point OSM, natural=reef Hin Muang was 24840 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, year of discovery, length of the ridge, distances and the deepest
+    wall removed as unconfirmed, current kept, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Hin Muang** — *purple rock* — is 500 m from Hin Daeng. It never reaches the surface: the top of
-the ridge is about 8 m down, which is why it stayed unknown until the 1980s despite being next to a
-site people had been diving for years.
-
-The ridge runs about 200 m and its walls drop past **70 m**, the deepest in Thailand. The name comes
-from the dense cover of **purple soft coral** on the rock. Same cast as Hin Daeng — mantas, whale
-sharks, grey reefs, big schooling fish — and the same hard current.
+Hin Muang, the purple rock, lies next to Hin Daeng in Mu Koh Lanta National Marine Park, about 90 km
+south of Phi Phi. The rock stays under water, and its walls are covered with purple soft corals. One
+side levels out at around 60 m. Manta rays and whale sharks are among the main attractions. The
+current can be strong.

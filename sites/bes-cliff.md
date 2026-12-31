@@ -12,17 +12,27 @@ lon: -68.29018
 location_visibility: exact
 water: salt
 halocline: false
-summary: One of the very few genuinely vertical walls on Bonaire, just north of Kralendijk.
+summary: A marked site in front of the Hamlet Oasis villas north of Kralendijk on Bonaire, with a small
+  cliff under the buoy.
 default_map: drawn:bes-cliff-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- InfoBonaire, Cliff — https://infobonaire.com/cliff/
 geo_source: OSM node/663869433, dive site Cliff
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, a small cliff from 6 to 23 m as the source gives it, deeper reef from an own dive,
+    not a vertical wall with black coral, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-Most of Bonaire is a slope. **Cliff**, just north of Kralendijk, is one of the few places where it
-is actually a **wall** — a vertical face from about 12 m dropping straight down, undercut in
-places, hung with sponges and black coral.
+Cliff is a marked site on the west coast of Bonaire, in front of the Hamlet Oasis villas north of
+Kralendijk. A small cliff lies directly under the buoy, and the site is given as 6 to 23 m. The reef
+goes on deeper than that, to at least 27 m. Under water is a stone memorial with a plaque and a dive
+flag, placed by Captain Don for divers who have died.

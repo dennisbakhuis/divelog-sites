@@ -12,12 +12,21 @@ lon: 4.012187
 location_visibility: exact
 water: salt
 halocline: false
-summary: The old unloading quay at Dreischor on the Grevelingen, 1.6 km along the shore from the pumping station.
+summary: The remains of an old loading quay at Dreischor on the Grevelingen, shallow for a long stretch
+  before the bottom drops to 15 m.
 default_map: drawn:nld-loswal-1
 verified: web
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, Dreischor Loswal — https://www.duikersgids.nl/en/dreischor-loswal
 geo_source: Published dive-site coordinates, Dreischor Loswal
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the bottom stays shallow for a long stretch according to the named source, deep
+    water close in removed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -28,7 +37,12 @@ changelog:
   note: Imported from the personal log
 ---
 
-A *loswal* is an unloading quay. This one is at **Dreischor** on the **Grevelingenmeer** in
-Zeeland, 1.6 km along the shore from the Dreischor Gemaal pumping station, and it is a standard
-Zeeland entry: a hard edge, with deeper water close in. The water is salt. The site is also listed as
-Dreischor Loswal.
+A loswal is a loading quay. Of the one at Dreischor, on the Grevelingen, overgrown remains are left.
+The water is salt and has no tide.
+
+The entry has a bench, stairs and a jetty for swimmers. Divers go in next to the jetty. The water
+stays about 2 m deep for a long stretch. Then the bottom drops to 15 m and rises again to 8 m. A
+compass helps, as the shape of the bottom is confusing.
+
+There are oyster banks, fields of seaweed and old dyke rubble. Most life is small and sits among the
+oysters and the seaweed.

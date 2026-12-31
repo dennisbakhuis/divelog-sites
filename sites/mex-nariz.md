@@ -23,15 +23,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: true
-summary: A jungle cenote eight kilometres off the highway, on the Sac Actun system, with the dive splitting
-  two ways at a T-junction seven metres down.
+summary: A jungle cenote near Tulum, also called Otoch Ha, with a T just below the entrance and lines
+  to the right and left.
 default_map: drawn:mex-nariz-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Cave Ha, Nariz (Otoch Ha) Cenote — https://cave-ha.com/2024/04/30/nariz-otcoh-ha-cenote/
 geo_source: Published cenote coordinates
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, first explorers and the links of 2007 added, the halocline
+    removed from the text as unconfirmed
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -46,9 +52,16 @@ changelog:
   note: Imported from the personal log
 ---
 
-Cenote Nariz, also called **Otoch Ha**, is reached from the 54 km mark on the Cancún–Tulum federal
-road and then about 8 km of dirt track into the jungle. Several other cenotes share the same track.
+## Getting there
 
-It is part of the connected **Sac Actun** complex. Maximum depth is 12.8 m. A **T-junction at about
-7.5 m** splits the dive: roughly 610 m of line on the main right-hand passage, and about 518 m on
-the left running towards Cenote Aktun Hu. The cave has fresh water over a halocline.
+Nariz is also called Otoch Ha. The turn-off is at kilometre 54 from Playa del Carmen on the road
+from Cancún to Tulum, and a dusty, bumpy road leads into the jungle.
+
+## The cave
+
+The permanent line starts at the surface behind the cenote. Just below it, at 7.6 m, is a T. To the
+right the main line runs about 610 m to the choice between the B, C and E tunnels. To the left it is
+a bit over 500 m to Cenote Aktun Hu. The cave is 12.8 m deep at most.
+
+Sergio Granucci and Pep Linares were the first explorers. This part of the cave was linked to Hoyo
+Negro in May 2007 and to Cenote Outland in November 2007. It is part of Sistema Sac Actun.

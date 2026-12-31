@@ -12,23 +12,24 @@ lon: 34.0038
 location_visibility: exact
 water: salt
 halocline: false
-summary: The headland at the northern end of Soma Bay, with a reef plateau running off it into the current
-  and a wall on either side.
+summary: The cape at Soma Bay, north of Safaga, with a steep wall that ends on a plateau at 25 m.
 default_map: drawn:egy-ras-abu-soma-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Ras Abu Soma — https://www.duikersgids.nl/en/ras-abu-soma
 geo_source: drawn map origin, 2026-09-30 (previous point OSM, Ras Abu Soma was 1362 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: 'Text rewritten: the plateau is at 25 m, not 15 to 20 m, and the description of the sides and
+    the fish removed as unconfirmed, source added'
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-Ras Abu Soma is the cape that closes Soma Bay to the north, between Hurghada and Safaga. The reef
-runs out from the point as a plateau at about 15–20 m before dropping off on both flanks, and
-because it projects into open water it catches current — which is what brings the fish.
-
-The northern side is the sheltered one, with coral gardens and ergs; the southern and eastern
-faces are walls. Trevally and barracuda work the tip.
+Ras Abu Soma is the cape at Soma Bay, north of Safaga. The cape is a steep wall that ends in the
+south on a plateau at 25 m. The current mostly comes from the north. It is dived from a boat.

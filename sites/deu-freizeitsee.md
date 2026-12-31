@@ -12,20 +12,23 @@ lon: 7.30614
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A recreation lake at Lathen in the Emsland, thirteen metres deep, close to the Dutch border.
+summary: A recreation lake at Lathen in the Emsland.
 default_map: drawn:deu-freizeitsee-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: OSM relation/17958092
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the Transrapid, the depth and the origin of the lake removed as unconfirmed or
+    beside the point
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-A *Freizeitsee* — literally a leisure lake — at **Lathen** in the Emsland, another of the flooded
-extraction pits that the Ems valley is full of.
-
-Lathen's other claim on the world is above ground: the **Transrapid** magnetic-levitation test
-track ran through the village from 1984 until the 2006 accident that killed 23 people and
-effectively ended the programme.
+The Freizeitsee at Lathen is a recreation lake in the Emsland. It has two basins that are joined
+around an island.

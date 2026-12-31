@@ -12,8 +12,8 @@ lon: 4.081263
 location_visibility: exact
 water: brackish
 halocline: false
-summary: Forty metres deep, brackish, unnaturally clear, full of wrecks — a lake made by the Delta Works
-  out of the mouth of a river, and one of the most important training waters in the country.
+summary: A brackish lake next to the Maasvlakte, closed off from the sea in 1966, with pits of just over
+  40 m and shipwrecks on the bottom.
 default_map: drawn:nld-oostvoornse-meer-1
 media:
 - id: img-nld-oostvoornse-meer
@@ -30,10 +30,16 @@ media:
   - w800
   original_name: nld-oostvoornse-meer.jpg
 sources:
+- First-hand observation (Dennis Bakhuis)
 - Wikipedia (nl), Oostvoornse Meer — https://nl.wikipedia.org/wiki/Oostvoornse_Meer
 geo_source: drawn map origin, 2026-09-30 (previous point OSM relation/1903922 was 1619 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, claims about a unique ecosystem and technical training removed
+    as not in the source
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -44,22 +50,21 @@ changelog:
   note: Imported from the personal log
 ---
 
-This one is a genuine oddity, and it is entirely artificial.
+In 1950 a first dam in the Brielse Gat closed the Brielse Maas off from the North Sea. In 1966 a
+second dam was built, and that made the Oostvoornse Meer. Sand from the lake was used to raise the
+Maasvlakte, the industrial area with harbours next to it.
 
-A dam across the **Brielse Gat** in 1950 cut the Brielse Maas off from the North Sea. A **second dam
-in 1966** closed what was left, and the sand dug out of the resulting basin was used to build the
-**Maasvlakte** — the industrial platform of terminals and power stations that Rotterdam's port
-stands on. What remained was a 2.7 km² lake, 40 m deep, sitting in the old river mouth.
+The lake measures 2.7 km². Most of it is 20 to 35 m deep, and a few pits go to just over 40 m. The
+water is brackish. Salt water is pumped in from the Beerkanaal to make it saltier, which also makes
+it clearer.
 
-The water is **brackish**, half fresh and half salt, and it is deliberately kept that way: salt water
-is pumped in from the **Beerkanaal** to raise the salinity, which improves the visibility and
-supports a specialised ecosystem that exists almost nowhere else.
+The Brielse Maas used to flow into the North Sea here, and the sandbank Maasdroogen was a graveyard
+of ships. So there are many shipwrecks on the bottom, probably more than have been found.
 
-Because it *was* the mouth of the Brielse Maas, there are **wrecks on the bottom** from when it was
-still a river. Because it is 40 m deep and unusually clear for Dutch water, it is one of the country's
-most important training grounds — this is where people do their deep and technical work without
-leaving the Netherlands.
+The lake has been one of the most important training sites of Dutch sport diving for years. The most
+used entry is the one called Stormvogel. In 2008 there were a slide, a cage and two platforms at 10
+m.
 
 ---
 
-*Image: [Oostvoornse meer.jpg](https://commons.wikimedia.org/wiki/File:Oostvoornse_meer.jpg) — Hanhil at Dutch Wikipedia, Public domain, via Wikimedia Commons.*
+*Image: [Oostvoornse meer.jpg](https://commons.wikimedia.org/wiki/File:Oostvoornse_meer.jpg) by Hanhil at Dutch Wikipedia, Public domain, via Wikimedia Commons.*

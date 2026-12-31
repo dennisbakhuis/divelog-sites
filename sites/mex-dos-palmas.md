@@ -20,12 +20,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: An entrance into the Dos Ojos section of Sac Actun, first lined in 1991, and now part of the
-  longest underwater cave in the world.
+summary: A shallow entrance to the Dos Ojos part of Sistema Sac Actun, with lines upstream to Cenote Dos
+  Ojos and downstream to Cenote Nicte Ha.
 default_map: drawn:mex-dos-palmas-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Cave Ha, Dos Palmas Cenote — https://cave-ha.com/2024/06/11/dos-palmas-cenote/
+- Wikipedia, Sistema Sac Actun — https://en.wikipedia.org/wiki/Sistema_Sac_Actun
 geo_source: OSM way/405950394
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: First exploration corrected to September 1992 with four explorers, Sac Actun is the second longest
+    underwater cave and not the longest, text rewritten
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -40,9 +49,18 @@ changelog:
   note: Imported from the personal log
 ---
 
-Dos Palmas is one of the entrances to the **Dos Ojos** section. **Steve Gerrard** first laid line
-here in 1991, running upstream towards Dos Ojos and downstream towards Nicte Ha.
+## The cenote
 
-For twenty-seven years Dos Ojos was a system of its own. In **January 2018** Robbie Schmittner made
-the connection to **Sistema Sac Actun**, and with it Sac Actun became the longest underwater cave
-system on Earth.
+Dos Palmas means two palm trees, after the two palms near the entrance. One of them has died. The
+cenote is about 48 km south of Playa del Carmen, at the end of a dirt road of 2.5 km. Seventeen
+steps lead down to a wooden deck.
+
+## The cave
+
+Four permanent lines start near the platform. Upstream it is about 1 km against the flow to Cenote
+Dos Ojos, and downstream about 600 m to Cenote Nicte Ha. The cave is about 11 m deep at most.
+
+Steve Gerrard, Mark Grant, George Irvine and Bill Mee were the first explorers, in September 1992.
+Dos Ojos was a system of its own until 2018, when a team led by Robbie Schmittner connected it to
+Sistema Sac Actun. In January 2023 Sac Actun was the second longest known underwater cave, after Ox
+Bel Ha.

@@ -15,23 +15,25 @@ lon: 14.45018
 location_visibility: exact
 water: salt
 halocline: false
-summary: On Malta rather than Gozo, beside the Blue Grotto — a reef off Wied iż-Żurrieq with caves and
-  an arch in the cliff.
+summary: A reef off Wied iż-Żurrieq on the main island of Malta, near the Blue Grotto.
 default_map: drawn:mlt-zurrieq-reef-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikipedia, Blue Grotto (Malta) — https://en.wikipedia.org/wiki/Blue_Grotto_(Malta)
 geo_source: OSM node/13614878290
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, caves, arch and depths of the reef removed as unconfirmed, source
+    added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-Żurrieq Reef is on **Malta** itself rather than Gozo. **Wied iż-Żurrieq** is the inlet on the south
-coast that boats leave from to visit the **Blue Grotto**, the sea cave system in the cliffs where
-the water lights up electric blue in the morning sun.
-
-The reef off the inlet runs out from the shore with caves and an arch cut into the cliff base, in
-10–25 m, and the water here is among the clearest around the islands.
+Żurrieq Reef lies off Wied iż-Żurrieq, a small fishing harbour on the south-east coast of the main
+island of Malta. The Blue Grotto, a group of sea caverns that tour boats visit, is a short distance
+away.

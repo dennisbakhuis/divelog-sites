@@ -12,13 +12,18 @@ lon: 34.5117
 location_visibility: exact
 water: salt
 halocline: false
-summary: Three coral massifs separated by sand corridors and lagoons south of Dahab town, mostly between 5 and 15 m.
+summary: A shallow site near the Laguna beach at Dahab, where divers swim in between large corals.
 default_map: drawn:egy-the-islands-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikivoyage, Dahab — https://en.wikivoyage.org/wiki/Dahab
 geo_source: Published dive-site coordinates
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, depths and the kinds of fish removed as unconfirmed, source added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -29,10 +34,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-South of the town at Laguna, the reef opens out into a complex of large **coral towers** standing
-in white sand. The dive navigates between them along sand-floored corridors that open into small
-amphitheatres and close again, most of it between **5 and 15 m**. The layout makes it one of the
-few Red Sea sites with a maze-like, architectural character rather than a simple slope.
-
-Yellowtail barracuda and twinspot snapper school in the gaps between the towers. The site is
-shallow and sheltered, which allows long, unhurried dives.
+The Islands lie near the Laguna beach at Dahab. The site is shallow and good for snorkellers and
+beginning divers. Divers swim in between the large corals.

@@ -14,19 +14,26 @@ lon: -68.22808
 location_visibility: exact
 water: salt
 halocline: false
-summary: A sand bowl in the east-coast reef that holds a permanent school of tarpon — the reason people
-  wait all week for the wind to drop.
+summary: A large hole with a sand bottom in the reef on the east coast of Bonaire, known for its tarpon.
 default_map: drawn:bes-white-hole-east-coast-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, White Hole — https://www.duikersgids.nl/en/white-hole
 geo_source: OSM node/663869411, dive site White Hole
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, size of the tarpon removed as unconfirmed, the calm days kept as
+    reported, turtles and source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-White Hole is on the **east coast**, near Cai, and like everything on that side it is only diveable
-when the trade winds drop. It is a circular **bowl of white sand** in the reef, and its resident
-population is a large school of **tarpon** — two-metre, silver-plated, prehistoric-looking fish
-that hang in the bowl in formation and let divers come close.
+White Hole lies on the east coast of Bonaire, near Cai and Lac Bay. It is a large hole in the reef
+with a sand bottom. Tarpon are the main attraction, and rays, morays, barracuda and turtles are seen
+here too. It is usually dived from a boat with a guide. It is reported that this coast can only be
+dived on days when the trade wind drops, which a local dive shop can confirm.

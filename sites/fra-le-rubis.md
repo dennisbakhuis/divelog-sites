@@ -14,15 +14,22 @@ lon: 6.700633
 location_visibility: exact
 water: salt
 halocline: false
-summary: A Free French minelaying submarine with 22 ships to her name and the Ordre de la Libération on
-  her conning tower, scuttled as a sonar target in 1958 and sitting upright at forty metres.
+summary: A Free French minelaying submarine of 66 m, sunk as a sonar target in 1958 and upright on the
+  sand at about 40 m.
 default_map: drawn:fra-le-rubis-1
 sources:
+- First-hand observation (Dennis Bakhuis)
 - Wikipedia, French submarine Rubis (1931) — https://en.wikipedia.org/wiki/French_submarine_Rubis_(1931)
+- Parc national de Port-Cros, site sheet of the Rubis, and Atlas PALM (DRASSM), sources of the drawn map
 geo_source: drawn map origin, 2026-09-30 (previous point southeast of Cap Camarat, approximate was 588
   m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, she was in port at Dundee in June 1940, the count of ships
+    sunk removed as unclear, credit of the removed photo taken out
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -35,25 +42,16 @@ changelog:
 
 ## The boat
 
-*Rubis* was a **Saphir-class minelaying submarine**, built at the Arsenal de Toulon, launched
-30 September 1931 and commissioned in April 1933: 66 m long, 761 tons surfaced, with vertical mine
-chutes in her saddle tanks instead of stern torpedo tubes.
+The Rubis was a French minelaying submarine of the Saphir class, built at the Arsenal de Toulon. She
+was launched on 30 September 1931 and came into service on 4 April 1933. She was 66 m long.
 
-When France fell in June 1940 she was at sea in the North Sea, operating out of Dundee. She kept
-going — she joined the **Forces navales françaises libres** and spent the rest of the war laying
-mines off Norway and in the Bay of Biscay.
-
-Her record is remarkable. **Twenty-two operational patrols. 683 mines laid. Twenty-two ships sunk**
-— the highest score of any Free French unit. In October 1941 de Gaulle made her a Companion of the
-**Ordre de la Libération**, an honour given to only a handful of ships.
+When France surrendered in June 1940 she was in the port of Dundee in Scotland, and she joined the
+Free French forces. She made 22 patrols and laid nearly 683 mines. On 14 October 1941 General de
+Gaulle made her a companion of the Ordre de la Libération.
 
 ## The wreck
 
-Struck from the register on 4 October 1949 and **sunk on 31 January 1958** to serve as a sonar
-target for the French Navy. She lies **upright and largely intact at about 40 m** between Cavalaire
-and Saint-Tropez, off Cap Camarat. The conning tower, the deck gun mounting and the mine chutes are
-all still recognisable.
-
----
-
-*Image: [Rubis 02.jpg](https://commons.wikimedia.org/wiki/File:Rubis_02.jpg) — unknown, CC BY-SA 3.0, via Wikimedia Commons.*
+The Rubis was struck from the list on 4 October 1949. On 31 January 1958 she was sunk between
+Cavalaire and Saint-Tropez, to be used as a sonar target. She stands upright on flat sand at 40 to
+41 m, with the bow to the north. The stern was blown open and both propellers are gone. The conning
+tower and the mounting of the gun are amidships.

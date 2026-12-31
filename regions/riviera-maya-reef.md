@@ -6,11 +6,8 @@ waters:
 - Caribbean Sea
 ---
 
-Offshore of Playa del Carmen runs the northern end of the **Mesoamerican Barrier Reef**, the second
-largest reef system in the world after the Great Barrier Reef. The Yucatán Current sweeps north
-along it hard enough that almost every dive along it is a drift — divers go in, and the boat follows their
-bubbles.
+Off Playa del Carmen the current runs north along the reef. Divers drift with it, and the boat picks
+them up at the end.
 
-Between **November and March** the same stretch hosts something unusual: female **bull sharks**
-come in to the 25–30 m sand flats off Playa to spend the winter, and the town has built a
-seasonal shark-diving industry around them. Whether or not they are fed is a live argument locally.
+From November to March pregnant bull sharks come to this coast, and dive centres in the town take
+divers out to see them, on the sand at about 25 to 30 m. Feeding the sharks is a contested subject.

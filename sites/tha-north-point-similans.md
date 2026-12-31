@@ -12,23 +12,25 @@ lon: 97.648138
 location_visibility: exact
 water: salt
 halocline: false
-summary: The northern tip of the archipelago, where the boulders form narrow chimneys you fit through
-  one at a time.
+summary: A boulder site about 50 m off the north shore of Similan Island 9, dived as a drift dive.
 default_map: drawn:tha-north-point-similans-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- PADI, North Point — https://www.padi.com/dive-site/thailand/north-point-6/
 geo_source: drawn map origin, 2026-09-30 (previous point Similan 9, Ko Bangu; approximate was 2312 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, the chimneys removed as unconfirmed, depths as the source gives
+    them, current kept, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**North Point**, also called Rocky Point, is the northern end of **Ko Bangu**, Similan Island 9,
-and so the northernmost dive in the Similan group proper.
-
-The granite here is stacked into narrow vertical gaps rather than the wide caverns of Elephant
-Head: there are several **chimneys** to go up or down one diver at a time, the site's main
-feature. Depths from 5 m to about 30 m, with current round the point.
+North Point lies about 50 m off the north shore of Ko Ba-ngu, Similan Island 9. The boulders start
+at 8 m and the sand lies at 30 to 35 m. There can be current around the point. It is dived as a
+drift dive, and it is also called Triple Arches.

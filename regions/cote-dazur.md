@@ -6,17 +6,11 @@ waters:
 - Mediterranean Sea
 ---
 
-The stretch of Mediterranean between Hyères and Saint-Tropez is a wreck coast, and almost all of it
-is the same story: mines.
+The coast of the Var between Hyères and Saint-Tropez has many wrecks. The Donator and the Sagona,
+which the French call Le Grec, both hit a mine between Port-Cros and Porquerolles at the end of
+1945, and both were carrying wine. The current at the Donator can be strong. The Ferrando sank in
+the bay of Hyères in 1893 after a French cruiser rammed her, and French Wikipedia says the wreck is
+closed to diving because of explosives near it. The Ramon Membru went down off Cavalaire in 1921.
+The submarine Rubis was sunk on purpose in 1958, as a sonar target.
 
-Both world wars left the approaches to Toulon and the Îles d'Hyères sown with mines, and the Allied
-landings of Operation Dragoon in August 1944 added more. Mines do not stop being dangerous when a
-war ends — they break their moorings and drift. Two of the best-known wrecks here, the **Donator**
-and the **Grec**, were both sunk by drifting mines in the closing weeks of 1945, months after the
-fighting stopped, both carrying wine home from Algeria, both within a few kilometres of each other
-east of Porquerolles. A third, **Le Rubis**, was put down deliberately in 1958 — a Free French
-submarine with an extraordinary record, sunk as a sonar target.
-
-The other half of the region is the **Parc national de Port-Cros**, created in 1963 and one of the
-oldest marine national parks in Europe. Fishing restrictions there have been in place long enough
-that the groupers are large and unafraid, which is what people go to the Gabinière for.
+The islet of La Gabinière lies in the national park of Port-Cros.

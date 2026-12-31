@@ -16,26 +16,33 @@ lon: 7.282812
 location_visibility: exact
 water: fresh
 halocline: false
-summary: The cooling-water reservoir built for the Emsland power stations at Lingen, used as a shallow fresh-water training site.
+summary: The cooling-water reservoir of the former Emsland nuclear power station near Lingen, finished
+  in 1987.
 default_map: drawn:deu-geeste-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Structurae, Geeste Reservoir — https://structurae.net/structures/geeste-reservoir
+- NLWKN, Speicherbecken Geeste, water from the Dortmund-Ems-Kanal — https://www.nlwkn.niedersachsen.de/startseite/wasserwirtschaft/zulassungsverfahren/abwasser_und_einleitungen/speicherbecken_geeste_sbg/entnahme-von-wasser-aus-dem-dortmund-ems-kanal-bei-kanal-km-154218-fuer-das-speicherbecken-geeste-151839.html
 geo_source: drawn map origin, 2026-09-30 (previous point OSM relation/1375938 was 919 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, year of completion and water supply from the named sources, training objects removed
+    as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-The **Speicherbecken Geeste** is an artificial reservoir near Lingen in the Emsland, built as the
-cooling-water store for the **Emsland power stations** — the Lingen nuclear plant and the gas-fired
-units beside it. Water is taken from and returned to it rather than to the Ems directly.
+The Speicherbecken Geeste is an artificial lake near Lingen in the Emsland, finished in 1987. It was
+built to supply cooling water to the Emsland nuclear power station. It is filled from the
+Dortmund-Ems canal and can feed water back into the canal when the level is low.
 
-Diving is on the reservoir itself: a shallow, flat, fresh-water basin with platforms and objects
-placed on the bottom for training, and no current.
+The reactor was shut down on 15 April 2023, as one of the last three nuclear power stations in
+Germany.
 
-The Emsland reactor was shut down on **15 April 2023**, as one of the last three nuclear power
-stations in Germany.
+Diving is in shallow fresh water without current. There is a platform under water.

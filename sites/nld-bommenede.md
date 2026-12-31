@@ -12,19 +12,29 @@ lon: 3.977511
 location_visibility: exact
 water: salt
 halocline: false
-summary: A work harbour on the Grevelingen at Zonnemaire, left over from building the dam.
+summary: A site on the Schouwen side of the Grevelingen near Zonnemaire, in salt water without tide.
 default_map: drawn:nld-bommenede-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, Bommenede werkhaven west — https://www.duikersgids.nl/en/bommenede-werkhaven-west
 geo_source: drawn map origin, 2026-09-30 (previous point OSM node/3130240082 was 2917 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, origin of the work harbour removed as unconfirmed, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Bommenede** is a *werkhaven* — a construction harbour built to service the Delta Works and left
-behind when they were finished — on the south shore of the **Grevelingen** at Zonnemaire. There are
-east and west basins.
+Bommenede is on the Schouwen side of the Grevelingen, near Zonnemaire. The water is salt and has no
+tide.
 
-Shallow, sheltered, and full of the things that colonise concrete.
+Dive guides list the two work harbours here, east and west, as separate sites. The western one has a
+sandy bottom to 15 m and lies close to the shipping channel. The dive guide warns not to make a free
+ascent there and to use a surface marker buoy.
+
+In June 2014 there were lots of crabs, gobies, sea scorpions and jellyfish.

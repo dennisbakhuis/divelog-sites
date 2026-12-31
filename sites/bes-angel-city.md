@@ -12,22 +12,26 @@ lon: -68.28721
 location_visibility: exact
 water: salt
 halocline: false
-summary: A double-reef site between Alice in Wonderland and the Hilma Hooker, shallow enough that both reefs fit in one dive.
+summary: A double-reef site in the south-west of Bonaire, next to the wreck of the Hilma Hooker.
 default_map: drawn:bes-angel-city-1
 sources:
-- First-hand observation (Dennis Bakhuis)
+- InfoBonaire, Angel City — https://infobonaire.com/angel-city/
+- Wikipedia, Hilma Hooker — https://en.wikipedia.org/wiki/Hilma_Hooker
 geo_source: OSM node/663869415
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, claim that both reefs are shallow removed as unconfirmed, sources
+    added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-Angel City lies between **Alice in Wonderland** and the **Hilma Hooker** on the southern coast, and
-it is often cited as the clearest example of the island's **double reef**: an inner reef from
-about 5 m, a sand channel, and a second reef from about 18 m.
-
-Because both reefs are shallow here, divers can cross the valley and come back without going deep,
-which is why the site is recommended to newer divers and suits long, shallow dives.
+Angel City is a marked site on the south-west coast of Bonaire. A sand channel separates two reefs
+here, and the site runs from 6 to 30 m. Garden eels and stingrays live in the sand channel. From the
+shore the double reef can be confusing to navigate. The wreck of the Hilma Hooker lies in the same
+sand channel.

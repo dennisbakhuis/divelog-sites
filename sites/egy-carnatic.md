@@ -12,7 +12,8 @@ lon: 33.92695
 location_visibility: exact
 water: salt
 halocline: false
-summary: A P&O mail steamer lost on Abu Nuhas in 1869, her wooden decks long gone, leaving the iron ribs standing like a cathedral.
+summary: A P&O steamer with iron frames and wooden planking that struck Abu Nuhas in 1869 and broke in
+  half after 34 hours on the reef.
 default_map: drawn:egy-carnatic-1
 media:
 - id: img-egy-carnatic
@@ -31,9 +32,15 @@ media:
 sources:
 - Wikipedia, SS Carnatic — https://en.wikipedia.org/wiki/SS_Carnatic
 - Red Sea Diving, Abu Nuhas — https://redsea-diving.com/abu-nuhas/
+- First-hand observation (Dennis Bakhuis)
 geo_source: OSM node/663869809
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: 'Text rewritten from the named sources: thirty deaths as P&O reported, salvage after two weeks,
+    and the cargo list, the hour of the power loss and the remark on the Suez Canal removed'
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -46,33 +53,26 @@ changelog:
 
 ## The ship
 
-Laid down 30 January 1862 at Samuda Brothers, Cubitt Town, on the Isle of Dogs; launched 6 December
-1862; completed April 1863. She was a **composite** ship — iron frames planked with wood — 90 m
-long, 1 776 tons, square-rigged with a four-cylinder compound steam engine for about 12 knots, and
-berths for 250 passengers. P&O ran her on the Suez–Bombay leg in the years before the canal opened,
-when passengers and mail for India crossed Egypt overland and picked up a second ship at Suez.
+The Carnatic was built in 1862 and 1863 by Samuda Brothers at Cubitt Town in London. She had iron
+frames and wooden planking, was 89.4 m long and measured 1776 gross tons. P&O used her between Suez
+and Bombay.
 
 ## The wreck
 
-She left Suez on 12 September 1869 for Bombay with passengers, mail, cotton, wine, soda water and
-£40 000 in gold. In the small hours of the 13th, in clear weather, she ran onto Sha'ab Abu Nuhas.
+She left Suez on 12 September 1869 with £40,000 in gold on board and struck the reef in the early
+hours of 13 September. Captain P. B. Jones said the ship was safe and refused the passengers'
+requests to abandon her. On the morning of the 14th, after 34 hours on the reef, he had just given
+the order to leave when the ship broke in half at 11 a.m.
 
-She was not badly holed and she was not sinking quickly. Captain P. B. Jones judged it safer to
-stay aboard than to put people into boats, and told them rescue was coming. They stayed. At about
-two in the morning on the 14th the water reached the boilers and she lost all power, and shortly
-afterwards, after thirty-four hours aground, she broke in half. **Thirty-one people died** — a
-death toll produced almost entirely by the decision to wait.
-
-The gold was salvaged within two months. The Suez Canal opened five weeks after she sank, and the
-route she was built for stopped existing.
+Thirty lives were lost according to P&O and the ship's log. Some later accounts mention thirty-one.
+A salvage operation followed two weeks later, and all the gold was reported recovered. The captain's
+certificate was suspended for nine months.
 
 ## The dive
 
-Rediscovered in May 1984. She lies on her port side at 16–27 m, broken across the middle. Because
-the wooden planking has rotted away and only the iron frames remain, you swim *through* the hull
-between the ribs with the light coming down in bars — the most photographed thing on Abu Nuhas.
-Wine bottles and soda-water bottles still come out of the sand.
+The wreck was found again in May 1984. She lies on her side at about 17 to 27 m. Light falls into
+the hull from above, and the inside is full of glassfish.
 
 ---
 
-*Image: [Ship wreck Carnatic 2017-04-22 Egypt-7947.jpg](https://commons.wikimedia.org/wiki/File:Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg) — W.Strickling, CC BY-SA 4.0, via Wikimedia Commons.*
+*Image: [Ship wreck Carnatic 2017-04-22 Egypt-7947.jpg](https://commons.wikimedia.org/wiki/File:Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg) by W.Strickling, CC BY-SA 4.0, via Wikimedia Commons.*

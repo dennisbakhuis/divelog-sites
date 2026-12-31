@@ -14,13 +14,17 @@ lon: 3.93
 location_visibility: region_only
 water: salt
 halocline: false
-summary: Boat diving from the Klipper Anna, a 24 m sailing ship out of Zierikzee that runs dive weeks on the Grevelingen and Oosterschelde.
+summary: Boat dives in Zeeland from the sailing ship Klipper Anna, position approximate.
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: unknown spot; the point is the middle of the Grevelingenmeer, where the ship runs dive weeks
   on the Grevelingen and Oosterschelde from Zierikzee
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, length and home port of the ship removed as unconfirmed
 - revision: 3
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -35,8 +39,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-**Klipper Anna** is a 24-metre sailing ship out of **Zierikzee** that runs dive weeks on the
-Zeeland waters, on the Grevelingen and the Oosterschelde.
-
-This entry covers boat dives made from the ship rather than one fixed spot. Where she anchors is not
-recorded, so the site is placed in the middle of the **Grevelingenmeer** and shown by region only.
+This entry is for boat dives in Zeeland from the Klipper Anna, a sailing ship. It has no fixed spot.
+The position is approximate, in the middle of the Grevelingenmeer.

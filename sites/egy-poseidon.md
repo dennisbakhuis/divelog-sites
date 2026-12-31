@@ -12,24 +12,25 @@ lon: 33.862318
 location_visibility: exact
 water: salt
 halocline: false
-summary: 'The southern lobe of the Shaab el Erg horseshoe reef: a shallow coral garden on sand, used by Hurghada day boats for newly qualified divers.'
+summary: A shallow coral garden in the south of the reef Shaab el Erg, north of Hurghada.
 default_map: drawn:egy-poseidon-1
 sources:
 - OSM node/271188407, Poseidon Reef
+- Duikersgids, Poseidon Garden — https://www.duikersgids.nl/en/dive-spots/poseidon-garden-shaab-el-erg
+- First-hand observation (Dennis Bakhuis)
 verified: web
 geo_source: OSM node/271188407, Poseidon Reef
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, distance to the reef marker and the remarks on the map data removed, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Poseidon Garden** is the southern end of the **Shaab el Erg** horseshoe reef in the Strait of
-Gubal, about 1.7 km from the reef's main marker. It is a shallow coral garden on sand and an
-undemanding dive — the kind of place a day boat out of Hurghada takes people who have just finished
-their course.
-
-The site corresponds to Poseidon Reef in OpenStreetMap, node/271188407. It lies on the Hurghada side
-of the Red Sea, not at Dahab on the other side of Sinai.
+Poseidon Garden is in the south of the reef Shaab el Erg, north of Hurghada. It is a coral garden at
+about 15 m with two coral towers, and there is little or no current. It is dived from a boat.

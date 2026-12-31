@@ -12,8 +12,8 @@ lon: 6.39516
 location_visibility: exact
 water: salt
 halocline: false
-summary: A rock islet inside one of Europe's oldest marine national parks, where the groupers are large
-  and completely unbothered by divers.
+summary: A rocky islet off the south coast of Port-Cros, inside the national park, with groupers at 15
+  to 25 m.
 default_map: drawn:fra-la-gabiniere-1
 media:
 - id: img-fra-la-gabiniere
@@ -32,9 +32,15 @@ media:
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Parc national de Port-Cros, site sheet of La Gabinière, source of the drawn map
 geo_source: OSM relation/12111605
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the park's site sheet, the year of the park and the history of the grouper
+    removed as unconfirmed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -45,16 +51,13 @@ changelog:
   note: Imported from the personal log
 ---
 
-La Gabinière is a small rocky islet off the south coast of **Port-Cros**, inside the **Parc national
-de Port-Cros** — created in 1963 and among the first marine national parks in Europe.
+La Gabinière is a rocky islet off the south coast of Port-Cros, inside the national park of
+Port-Cros. Boats moor in the Calanque Sombre on the north side.
 
-Decades of protection have produced what the site is known for: **dusky groupers**, *Épinephelus
-marginatus*, in numbers and at size, sitting in the rocks and entirely indifferent to divers. The
-species was fished nearly out of the western Mediterranean; Port-Cros is one of the places it came
-back. Barracuda hang out in the blue off the wall.
-
-The site is dived from **10 to 30 m**.
+The east side drops over fallen rock to sand at 45 m. Groupers are found at 15 to 25 m and a school
+of barracuda at 10 to 20 m. The west side is a plateau to about 20 m with slabs of rock and
+seagrass.
 
 ---
 
-*Image: [Îlot de la Gabinière, Port-Cros.jpg](https://commons.wikimedia.org/wiki/File:%C3%8Elot_de_la_Gabini%C3%A8re,_Port-Cros.jpg) — Rémih, CC BY-SA 4.0, via Wikimedia Commons.*
+*Image: [Îlot de la Gabinière, Port-Cros.jpg](https://commons.wikimedia.org/wiki/File:%C3%8Elot_de_la_Gabini%C3%A8re,_Port-Cros.jpg) by Rémih, CC BY-SA 4.0, via Wikimedia Commons.*

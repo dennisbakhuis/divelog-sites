@@ -14,14 +14,21 @@ lon: 4.00016
 location_visibility: exact
 water: salt
 halocline: false
-summary: The pumping station on the Grevelingen at Dreischor, one of the most-used dive sites in Zeeland.
+summary: The pumping station on the Grevelingen at Dreischor, with overgrown pillars from 6 m in salt
+  water without tide.
 default_map: drawn:nld-dreischor-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Dreischor Gemaal — https://www.duikersgids.nl/en/dreischor-gemaal
 geo_source: Published dive-site coordinates, Dreischor Gemaal (stek 4)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, concrete slope and gentle bottom to 12 m removed as not
+    in the source
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -32,13 +39,14 @@ changelog:
   note: Imported from the personal log
 ---
 
-A *gemaal* is a pumping station, and this one discharges into the **Grevelingenmeer** at Dreischor
-on Schouwen-Duiveland. It is one of the most-used dive sites in Zeeland: parking on the dyke, a
-concrete slope into the water, and a bottom that shelves gently out to about 12 m.
+The gemaal (pumping station) at Dreischor drains the ditches around the village into the
+Grevelingen. The water is salt and has no tide or current.
 
-Because the Grevelingen has had **no tide since 1971**, there is nothing to time and nothing to
-fight. The trade-off is oxygen: the deep water goes anoxic in late summer and the life there dies
-back each year.
+Entry is over the dyke with a rope, and the stones are slippery. A second entry point was added in
+2023. From the entry it is about ten minutes of swimming along the dyke to the south-east, over a
+shallow plateau and a slope, to the structure. Its overgrown pillars start at about 6 m. The bottom
+is silt, sand and stones and goes down to 25 m.
 
-What is here is the Dutch estuary set — sea bass, gobies, cuttlefish in season, lobsters in the
-rocks, and enormous numbers of shore crabs.
+Visibility is 2 to 6 m and drops when the pumps are running. Parking is limited and groups are not
+allowed. There can be fishing nets. Lobsters, crabs, gobies, sea scorpions, anemones and dead man's
+fingers live here.

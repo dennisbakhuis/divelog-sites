@@ -19,14 +19,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: One of the great exploration caves of Europe — a window into a flooded network draining 330 km² of the Causse de Gramat.
+summary: A flooded cave on the river Célé in the Lot, with a first sump that goes to 80 m before it reaches
+  air at 1950 m from the entrance.
 default_map: drawn:fra-ressel-1
 sources:
 - Divernet, Stanton and Mallinson at the Ressel — https://divernet.com/scuba-diving/the-last-adventure-ric-stanton-and-jason-mallinsons-groundbreaking-dive-into-emergence-du-ressel/
+- First-hand observation (Dennis Bakhuis)
 verified: web
 geo_source: OSM way/1333484918
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, catchment size, sump length and gallery name removed as
+    unconfirmed
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -39,24 +46,15 @@ changelog:
 
 ## The cave
 
-The Ressel rises on the left bank of the Célé just upstream of Marcilhac-sur-Célé. It is the main
-outlet of **Réseau Gramat-Sud**, the flooded network that drains 330 km² of the southern Causse de
-Gramat, and it is the most important sump in the region.
-
-The first siphon is about **1 870 m** long and drops past **80 m** — some surveys put the deepest
-point at 88 m. That is what makes it an exploration cave rather than a tourist one: the entrance
-pool is at the side of a road, and forty minutes in you are deeper than almost anything in
-recreational diving.
+The Ressel lies on the river Célé, just upstream of Marcilhac-sur-Célé in the Lot. The first part is
+a large, shallow passage with two T-junctions. Further in, the cave goes down to 80 m and more.
 
 ## The exploration
 
-Between **1998 and 2001** the British divers **Rick Stanton** and **Jason Mallinson** pushed the
-Ressel from about 2 km to roughly 5 km, finding shallow air-surfaced lakes and clean passage beyond
-the deep first sump that everyone had assumed closed the cave. The gallery between the Lac des
-Blocs and Lac T is called the **RJ gallery** after their initials. Stanton and Mallinson are the
-same two divers who, twenty years later, led the rescue of the football team from Tham Luang.
+Jochen Hasenmayer reached 1750 m from the entrance in 1981. In 1990 Olivier Isler came up from 80 m
+into air at 1950 m, which was the end of the first sump.
 
-## The dive
-
-Short of the exploration front, the Ressel is also an ordinary cave dive, with a large, clean,
-well-lined entry passage and a gently increasing commitment with distance.
+In August 1998 the British divers Rick Stanton and Jason Mallinson passed the first sump together.
+Behind it they dived three more sumps and explored more than 1150 m of new cave, to about 3 km from
+the entrance. In 1999 they added about another kilometre, all under water. Both were later among the
+British divers at the Tham Luang cave rescue in Thailand in 2018.

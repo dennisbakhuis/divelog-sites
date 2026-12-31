@@ -19,14 +19,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: An entrance to Sistema Toh Ha, and the cave that produced the Chan Hol skeletons — among the
-  oldest human remains found anywhere in the Americas.
+summary: A shallow cave near Tulum in the Toh Ha system, where three skeletons of early people were found
+  between 2006 and 2016.
 default_map: drawn:mex-chan-hol-1
 sources:
+- First-hand observation (Dennis Bakhuis)
 - Wikipedia, Chan Hol — https://en.wikipedia.org/wiki/Chan_Hol
+- AMCS/QRSS survey of Cenote Chan Hol by Nadia Berni (2009), source of the drawn map
 geo_source: Wikipedia (Chan Hol cave, Sistema Toh Ha)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, finders and years of the three skeletons added, the date
+    of the link to Toh Ha removed as unconfirmed
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -37,12 +44,16 @@ changelog:
   note: Imported from the personal log
 ---
 
-Chan Hol was connected to **Sistema Toh Ha** in March 2007.
+## The cave
 
-It is best known outside diving for the **Chan Hol skeletons**. Several sets of Late Pleistocene
-human remains have come out of this cave, including Chan Hol 2 and Chan Hol 3, and they belong to
-the same story as the Eve of Naharón: people living in and around dry caves in the Yucatán more
-than ten thousand years ago, before rising sea level flooded the passages and sealed everything in.
-The finds have been central to the argument about when and by what route the Americas were first
-settled — and, less happily, Chan Hol 2 was largely looted from the cave before it could be
-properly studied.
+Chan Hol is part of the Toh Ha cave system. The cave is shallow and a maze of passages with many
+columns. The survey of 2009 by Nadia Berni names lines such as the Xibalba line, the Texas skull
+line and the Professor loop, and marks two major restrictions.
+
+## The skeletons
+
+Three skeletons of early people were found here, all at about 8 m deep. Alexandra and Thorsten Kampe
+found Chan Hol 1 in 2006, about 530 m from the entrance. It is about 9,000 years old. Harry Gust
+found Chan Hol 2 in 2009, about 1,240 m from the entrance. It is about 11,300 years old. In March
+2012 that site was looted and most of the remains were stolen, the skull among them. Chan Hol 3 was
+found in 2016, a woman of about 30 who lived about 10,000 years ago.

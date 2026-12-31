@@ -12,14 +12,18 @@ lon: 34.457367
 location_visibility: exact
 water: salt
 halocline: false
-summary: A steep southern reef entered through a cut in the coral, with a sand slope of garden eels and
-  giant gorgonians at thirty metres.
+summary: A shore dive in Wadi Qnai, south of Dahab, with many morays.
 default_map: drawn:egy-umm-sid-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Wikivoyage, Dahab — https://en.wikivoyage.org/wiki/Dahab
 geo_source: Published dive-site coordinates
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the entry, the garden eels and the gorgonians removed as unconfirmed, source added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -30,10 +34,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-One of the southern Dahab sites, reached by jeep down the coast road. The entry is a wide corridor
-cut into a steeply sloping reef; the dive drops through it and goes around and under a large coral
-tongue that hangs out over the slope.
-
-Below that the reef gives way to sand, and the sand holds a colony of **garden eels** — a field of
-them, retracting as divers approach and re-emerging behind them. Following the slope down past
-**30 m** leads to large **gorgonian** fans, which mark the practical depth limit of the site.
+Umm Sid, also written Om Sid, is one of the shore dives in Wadi Qnai, south of Dahab. In 2008 there
+were many morays, some of them swimming free.

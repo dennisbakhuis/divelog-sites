@@ -14,24 +14,26 @@ lon: 97.67378
 location_visibility: exact
 water: salt
 halocline: false
-summary: A long granite ridge running south from Island 3, with fins of rock breaking the surface — big
-  enough that it takes two dives to see properly.
+summary: Granite boulders covered with gorgonians and hard corals, about 1 km south-east of Similan Island
+  3.
 default_map: drawn:tha-sharkfin-reef-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Liveaboard.com, Similan Islands — https://www.liveaboard.com/diving/thailand/similan-islands
 geo_source: drawn map origin, 2026-09-30 (previous point ridge running south from Similan 3; approximate
   was 5069 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, origin of the name and the two sides of the ridge removed as unconfirmed,
+    source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-A long submerged granite ridge running south from **Similan Island 3**, in the southern part of the
-archipelago, with rock outcrops breaking the surface along it that look like fins — which is where
-the name comes from, not from sharks.
-
-It is unusually big for a Similan site, long enough to be dived twice in different halves, with two
-distinct sides: a canyon and swim-throughs on one, a sloping reef on the other.
+Sharkfin Reef lies about 1 km south-east of Similan Island 3. Its granite boulders are covered with
+gorgonians and hard corals.

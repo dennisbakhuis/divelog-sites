@@ -17,16 +17,21 @@ lon: 33.99132
 location_visibility: exact
 water: salt
 halocline: false
-summary: Five coral pillars standing on sand in Soma Bay — except two of them are split down the middle,
-  which is why the same site is also sold as Seven Pillars.
+summary: A group of coral pillars on a sandy bottom in Soma Bay near Safaga, also called the Seven Pillars.
 default_map: drawn:egy-tobia-arbaa-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Tobia Arbaa — https://www.duikersgids.nl/en/tobia-arbaa
 geo_source: drawn map origin, 2026-09-30 (previous point in the Tobia group beside Tobia Hamra (OSM node/663869789)
   was 1427 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: 'Text rewritten: depth about 12 m, and the count of the pillars, the meaning of the name and the
+    travel time removed as unconfirmed, source added'
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -37,10 +42,6 @@ changelog:
   note: Imported from the personal log
 ---
 
-*Tobia Arbaa* means **four towers**, and the same reef in Soma Bay is also sold by dive boats as
-*Seven Pillars* or *Tobia Soraya*. The structure itself is **five pillars** rising from a sandy
-bottom at about **15 m**, two of which are split by clefts wide enough to swim through, which gives
-seven when counted generously.
-
-The site is fifteen minutes by boat from Safaga. It is shallow and sheltered, with glassfish and
-lionfish in the clefts, and it is a reliable night dive.
+Tobia Arbaa, also called the Seven Pillars, is a group of coral pillars that rise from a sandy
+bottom at about 12 m in Soma Bay near Safaga. It is a shallow site for all levels and is also dived
+at night.

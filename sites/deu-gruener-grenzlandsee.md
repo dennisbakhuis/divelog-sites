@@ -16,18 +16,28 @@ lon: 7.05333
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A flooded gravel pit at Bad Bentheim just over the border from Enschede, 18.5 m deep, run as
-  a dive site.
+summary: A former dredging lake at Bad Bentheim, 18.5 m deep, leased to a diving school since 2012.
 default_map: drawn:deu-gruener-grenzlandsee-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Wikipedia (de), Grüner Grenzlandsee — https://de.wikipedia.org/wiki/Gr%C3%BCner_Grenzlandsee
 geo_source: German Wikipedia, 52°19'13"N 7°03'12"E
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, name of the dive school removed, size and lease since 2012
+    added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-A flooded gravel pit at **Bad Bentheim**, just across the German border from Twente, **18.5 m** at
-its deepest and run as a dive centre by Let's Dive Gronau. Platforms, lines, sunken objects, and
-the green water the name advertises.
+The Grüner Grenzlandsee is a former dredging lake at Bad Bentheim in Niedersachsen. It is about 7
+hectares in size and 18.5 m deep at most, with a mean depth of 10 m. Since 2012 it has been leased
+to a diving school from Gronau.
+
+The entry is on the east shore. The lake is densely overgrown down to about 7 m. Under water are a
+training platform and sunken objects, and there are tame sturgeon.

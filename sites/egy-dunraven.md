@@ -12,8 +12,8 @@ lon: 34.126865
 location_visibility: exact
 water: salt
 halocline: false
-summary: An 1873 sail-and-steam trader that hit Beacon Rock on the way home from Bombay, capsized, and
-  lies upside down with her propeller in the air and her holds full of glassfish.
+summary: A British steamer with sails that struck the reef at Beacon Rock in April 1876 on her way back
+  from Bombay, capsized and lies upside down.
 default_map: drawn:egy-dunraven-1
 media:
 - id: img-egy-dunraven
@@ -31,9 +31,15 @@ media:
   original_name: egy-dunraven.jpg
 sources:
 - Wikipedia, SS Dunraven — https://en.wikipedia.org/wiki/SS_Dunraven
+- First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point OSM node/663869819 was 513 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: 'Text rewritten from the named source: day of the wrecking left out as the source gives two dates,
+    depths of bow and stern and the propeller removed as not in the source'
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -46,29 +52,24 @@ changelog:
 
 ## The ship
 
-Launched 14 December 1872 at C. Mitchell & Co., Newcastle upon Tyne, for the owner W. Milburn:
-81.6 m, about 1 600 tons, a two-cylinder steam engine good for eight knots, and a full sailing rig
-to go with it — the standard arrangement for a long-haul trader in the decade after the Suez Canal
-opened.
+The Dunraven was built by C. Mitchell and Co. in Newcastle upon Tyne and launched on 14 December
+1872. She was 81.6 m long, measured 1600 gross tons, and had a two-cylinder steam engine and sails.
 
 ## The wreck
 
-She left Liverpool in January 1876 with steel and timber for Bombay, sold the cargo, and loaded
-spices, cotton and muslin for the return. On **25 April 1876**, working up the Gulf of Suez,
-Captain Care put her position wrong and ran her onto the reef south of Beacon Rock, on the edge of
-what is now Ras Muhammad National Park.
+She left Liverpool in January 1876 with steel and timber for Bombay, and was loaded there with
+spices, cotton and muslin for the way back. In April 1876 she struck the reef south of Beacon Rock,
+at the southern end of what is now the Ras Muhammad National Park. Fourteen hours later she slid
+off, capsized and sank in 25 m of water.
 
-She sat on the reef for fourteen hours, came off — and immediately rolled over and sank in 25 m.
-The crew of twenty-five were taken off by local fishermen; nobody died. The Board of Trade inquiry
-found Captain Care negligent and suspended his master's certificate for a year.
+Local fishermen rescued the crew of 25 from the lifeboats. The Board of Trade found Captain Care
+negligent and took his certificate for a year.
 
 ## The dive
 
-Rediscovered in 1977, and known to local fishermen long before. She lies **upside down**, stern
-deep at about 30 m and bow up at 18 m, with the propeller and rudder standing clear of the seabed
-at the deep end — the classic photograph. Three large holes in the hull let you swim the length of
-the inverted interior past the boilers, which is dark, roomy and completely full of glassfish.
+The wreck was found again in 1977. It lies upside down on the reef and is largely broken up. Through
+three large holes in the hull divers can get in and see the two large boilers.
 
 ---
 
-*Image: [Common lionfish near Dunraven wreck.JPG](https://commons.wikimedia.org/wiki/File:Common_lionfish_near_Dunraven_wreck.JPG) — Alexander Vasenin, CC BY-SA 3.0, via Wikimedia Commons.*
+*Image: [Common lionfish near Dunraven wreck.JPG](https://commons.wikimedia.org/wiki/File:Common_lionfish_near_Dunraven_wreck.JPG) by Alexander Vasenin, CC BY-SA 3.0, via Wikimedia Commons.*

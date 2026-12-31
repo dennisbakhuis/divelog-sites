@@ -21,15 +21,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A cenote about 700 m inside the Fenomeno cave, with its own opening in the jungle about 450 m
-  west and 400 m north of the entrance you swim in from.
+summary: A cenote in the jungle near Tulum, in the same cave as Fenomeno and 701 m along the line from
+  it. Position approximate.
 default_map: drawn:mex-white-river-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Cave Ha, Cenote Pedrin Fenomeno — https://cave-ha.com/2024/05/27/cenote-pedrin-fenomeno/
+- OnlyCenotes map of Cenote Fenomeno upstream (2024), source of the drawn map
 geo_source: 'Map estimate from a published survey: White River cenote about 450 m west and 400 m north
   of Fenomeno (the old point was Fenomeno''s, 596 m off)'
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, distance from Fenomeno as on the survey map, position marked as approximate
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -44,9 +50,10 @@ changelog:
   note: Imported from the personal log
 ---
 
-White River is a cenote in the same cave as **Fenomeno**, about **700 m** (2 300 ft) along the line
-from the Fenomeno entrance. It has its own opening to the surface in the jungle, about 450 m west
-and 400 m north of the Fenomeno entrance, and the site is mapped at that opening.
+White River is a cenote in the same cave as Fenomeno, with blue water. On the survey map of 2024 it
+is 701 m along the line from Fenomeno. Downstream from here the line runs east and south towards
+Fenomeno. The cave is part of Sistema Sac Actun.
 
-Access is by the track shared with Fenomeno, La Concha and Nariz: leave MEX 307 at the 54 km mark
-and follow about 8 km of dirt track.
+The way in is the dirt road of Fenomeno and La Concha, 8 km into the jungle from kilometre 54 on the
+road from Cancún to Tulum. The position of the cenote is taken from the survey map and is
+approximate.

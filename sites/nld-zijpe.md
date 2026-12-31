@@ -12,17 +12,25 @@ lon: 4.11377
 location_visibility: exact
 water: salt
 halocline: false
-summary: The channel between Sint Philipsland and Schouwen-Duiveland at Bruinisse, and a current dive.
+summary: The tidal channel between Schouwen-Duiveland and Sint Philipsland at Bruinisse.
 default_map: drawn:nld-zijpe-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: OSM way/575568245
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, remarks about the current and the life removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-The **Zijpe** is the tidal channel between Schouwen-Duiveland and Sint Philipsland, at Bruinisse.
-It connects the Oosterschelde to the Krammer-Volkerak and it runs fast — this is a slack-water dive
-with a tight window, and the reward is the life that current-swept hard substrate supports.
+The Zijpe is the tidal channel at Bruinisse, between Schouwen-Duiveland and Sint Philipsland. The
+water is salt.
+
+The channel is reported to run fast and to be a dive for slack water only. Check the tide tables and
+a current dive guide before diving here.

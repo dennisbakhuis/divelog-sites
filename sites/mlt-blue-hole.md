@@ -12,8 +12,8 @@ lon: 14.1885
 location_visibility: exact
 water: salt
 halocline: false
-summary: A limestone shaft through the shore platform that drops you out onto the wall at twenty-six metres
-  — under an arch that no longer exists.
+summary: A round hole in the rock shore at Dwejra on Gozo, about 15 m deep, with an underwater arch to
+  the open sea.
 default_map: drawn:mlt-blue-hole-1
 media:
 - id: img-mlt-blue-hole
@@ -31,9 +31,16 @@ media:
   original_name: mlt-blue-hole.jpg
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Malta Dives, Blue Hole — https://maltadives.com/sites/bluehole-dwejra/en
+- Wikipedia, Azure Window — https://en.wikipedia.org/wiki/Azure_Window
 geo_source: Dwejra, beside the former Azure Window (OSM 36.05246, 14.19053); approximate
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the arch is at about 9 m and the hole is about 15 m deep, not an exit at 26 m,
+    age of the Azure Window removed, sources added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -44,19 +51,11 @@ changelog:
   note: Imported from the personal log
 ---
 
-Gozo's Blue Hole, not the one in Dahab, is a roughly circular shaft about 10 m across, worn through
-the rock platform at **Dwejra** on the west coast. Divers climb down to it over the rocks, enter,
-and descend the shaft to about 15 m, where an **archway** in its seaward side leads out onto the
-open wall at around 26 m. The wall drops well past 50 m.
+The Blue Hole is a round hole of about 10 m across in the rock shore at Dwejra, on the west coast of
+Gozo. Divers walk to it over about 200 m of rocks. The hole is about 15 m deep, and an underwater
+arch at about 9 m leads to the open sea. On the other side of the hole is a large cave. Outside the
+arch the wall goes much deeper, to more than 30 m.
 
-Just outside is **the Chimney**, a fissure in the rock that one diver at a time can swim up through,
-following the light, and which opens into the **Coral Gardens** at about 6 m.
-
-## The arch that was there
-
-Directly above the Blue Hole stood the **Azure Window** — a natural limestone arch 28 m high with a
-span of about 25 m, formed over something like five hundred years as wave action cut a notch, then a
-joint, then a cave, then an arch. Divers leaving the Blue Hole surfaced or ascended under it.
-
-On the morning of **8 March 2017**, in a storm, the supporting pillar failed and the entire arch
-went into the sea. Nothing of it shows above water. The rubble is now a dive site in its own right.
+Next to the Blue Hole stood the Azure Window, a rock arch of about 28 m high. It collapsed after
+heavy storms on 8 March 2017, and nothing of it is visible above water. The remains are now dived as
+well.

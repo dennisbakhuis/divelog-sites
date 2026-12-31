@@ -12,12 +12,20 @@ lon: 4.94586
 location_visibility: exact
 water: fresh
 halocline: false
-summary: The neighbour of Zandeiland 8 among the boat-access spoil islands of the northern Vinkeveense Plassen.
+summary: A sand island on the west side of the Vinkeveense Plassen, reached by boat, with the sunken sailing
+  ship Zestien Kwadraat.
 default_map: drawn:nld-zandeiland-9-1
 verified: web
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, Eiland 9 — https://www.duikersgids.nl/en/eiland-9
 geo_source: Published dive-site coordinates, Eiland 9
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, wrecks added from the named source
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -28,5 +36,11 @@ changelog:
   note: Imported from the personal log
 ---
 
-Another of the boat-access spoil islands in the northern Vinkeveense Plassen, next to Zandeiland 8.
-The islands are usually dived from a boat that does two in one trip.
+Zandeiland 9 is on the west side of the Vinkeveense Plassen and can only be reached by boat. A boat
+dive is booked through one of the local dive schools.
+
+The sailing ship Zestien Kwadraat lies at about 12 m and can be entered. At about 8 m is a concrete
+wreck, where large pike are sometimes seen. The bottom is sand and peat, and the peat on the south
+side is known for pike and pikeperch.
+
+There are pleasure boats on the lake, so a surface marker buoy is advised.

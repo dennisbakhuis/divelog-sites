@@ -16,22 +16,26 @@ lon: 6.8336
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A ten-metre indoor dive tower in Enschede, built and decorated in the style of a cenote.
+summary: An indoor dive tower in Enschede, 10 m deep, built in the style of a Mexican cenote.
 default_map: drawn:nld-diveworld-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, DiveWorld Enschede — https://www.duikersgids.nl/en/diveworld-enschede
 geo_source: 'OSM address lookup: Colosseum 72, Enschede (DiveWorld)'
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**DiveWorld** in Enschede is an indoor dive tower: **10 m** deep, with warm, clear fresh water. It
-is built and decorated in the style of a **cenote**, with rock formations and a cavern zone, so it
-can stand in for a cavern environment during training.
+DiveWorld is an indoor dive tower in Enschede, 10 m deep, built in the style of a Mexican cenote.
+Daylight falls into a cave above the divers.
 
-Being indoors and heated, it is diveable all year, and it is used for skills practice, equipment
-trials and courses, especially in the winter months when the Dutch lakes are cold.
+The bottom is concrete and visibility is 10 to 15 m. The water is around 20 °C. Diving is paid.
+There is a dive shop where gear can be tested in the water.

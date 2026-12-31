@@ -12,25 +12,28 @@ lon: 33.90788
 location_visibility: exact
 water: salt
 halocline: false
-summary: '"Mother of the Moon" — a crescent of rock 90 minutes north of Hurghada, the tip of a drowned
-  mountain, with a coral plateau on one side and a wall on the other.'
+summary: A small island off Hurghada with a plateau at 14 to 24 m on its south side and a deep wall in
+  the east.
 default_map: drawn:egy-umm-gamar-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- PADI, Umm Gamar — https://www.padi.com/dive-site/egypt/umm-gamar/
+- Blue Paradise, Umm Gamar — https://blueparadise.be/dive-sites/umm-gamar-hurghada
 geo_source: OSM node/271196638
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, travel time, the shape of the reef and the list of fish removed as unconfirmed,
+    sources added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-*Umm Gamar* means **mother of the moon**, for the crescent shape of the small island that breaks
-the surface at the top of it. The dive is on the rest of the mountain: an isolated reef rising
-from deep water, roughly T-shaped, about **90 minutes north of Hurghada** by boat.
-
-The **southern plateau** at **14–24 m** is the usual dive — a coral garden with turtles, batfish,
-Napoleon wrasse and morays, and enough small ergs to keep the navigation interesting. To the west
-the plateau is shallower and broken into little sub-reefs. The northern end falls away into
-current and depth.
+Umm Gamar is a small island off Hurghada. The name means mother of the moon, which is said to come
+from its crescent shape. The plateau on the south side, at 14 to 24 m, is where the boats moor and
+where most dives are made. On the east side is a deep wall. Current is reported at the north end of
+the island.

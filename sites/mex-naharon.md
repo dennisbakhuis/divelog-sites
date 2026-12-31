@@ -22,16 +22,23 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: The dark cave — tannic water, black walls, no natural light — and the place where one of the
-  oldest human skeletons in the Americas was found.
+summary: A dark cave near Tulum, also called Cristal, where the walls absorb the light and the skeleton
+  known as Eve of Naharon was found.
 default_map: drawn:mex-naharon-1
 sources:
+- First-hand observation (Dennis Bakhuis)
+- Cave Ha, Naharon Cenote — https://cave-ha.com/2024/06/08/naharon-cenote/
 - Wikipedia, Eve of Naharon — https://en.wikipedia.org/wiki/Eve_of_Naharon
 verified: web
 geo_source: OSM node Cenote Cristal, 135 m north of the highway, which fits the survey; the old point
   (way/436959255) was 394 m north of the road
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named sources, halocline at 18 m, first explorer and finder of the skeleton
+    added, sea level and the Clovis comparison removed as unconfirmed
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -42,21 +49,22 @@ changelog:
   note: Imported from the personal log
 ---
 
-Signposted as **Cenote Cristal**, known to cave divers as Naharón, and universally described as
-*the dark cave*. The water carries so much tannin off the surrounding marsh that the walls absorb
-rather than reflect your light; there are no white limestone surfaces to bounce off, and the
-passage swallows illumination in a way that unnerves people the first time.
+## The cave
 
-Like Mayan Blue, it was part of Sistema Naranjal until **28 March 2011**, when the Naranjal–Ox Bel
-Ha connection folded it into **Sistema Ox Bel Ha**.
+Naharón is also called Cristal. Everything in the cave is dark, and the walls absorb the light of a
+lamp. Tannic acid from a swamp 8 km further west has stained the rock dark brown over thousands of
+years. Below the halocline, at 18 m, the salt water has bleached the rock.
 
-## Eve of Naharón
+The main line leads to Chac's Room. Other passages are the Desconocido Dome line to the Double
+Domes, the Southwestern Sacbe and the Southern Sacbe, which runs on towards Mayan Blue.
 
-In the Naharón section of the cave, divers found the skeleton of a woman aged between twenty and
-twenty-five. Radiocarbon dating put her at around **13 600 years old**, which makes her one of the
-oldest documented human remains in the Americas and considerably older than the Clovis horizon
-that used to bound the peopling of the continent.
+## The exploration
 
-She was not drowned. When she died the cave was dry — sea level was more than a hundred metres
-lower, the passage was air-filled, and people used these caves for water, shelter and burial. The
-sea came up and flooded her where she lay, which is the only reason she survived at all.
+Jim Coke was the first explorer, in 1985. Steve Gerrard, Mike Madden and Parker Turner followed in
+the late 1980s. Naharón, Mayan Blue and Jailhouse were Sistema Naranjal until 28 March 2011, when
+Steve Bogaerts connected Naranjal to Sistema Ox Bel Ha.
+
+## Eve of Naharon
+
+In 2000 Octavio del Río found the skeleton of a woman of 20 to 25 years in this part of the cave.
+She is known as Eve of Naharon and was carbon dated to 13,600 years ago.

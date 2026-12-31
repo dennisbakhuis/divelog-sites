@@ -12,11 +12,18 @@ lon: 34.4623
 location_visibility: exact
 water: salt
 halocline: false
-summary: A shore traverse south-west from the Golden Blocks towers back to the Happy Life house reef.
+summary: A shore dive south of Dahab that goes in at Golden Blocks and out at the house reef of the Happy
+  Life Village.
 default_map: drawn:egy-golden-blocks-housereef-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: Published dive-site coordinates (entry at Golden Blocks)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, depth of the coral blocks removed as unconfirmed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -27,6 +34,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-A traverse rather than a site: in at the Golden Blocks, out at the house reef of the Happy Life
-Village, swimming south-west along the drop-off between the two. The depth comes from the wall side of
-the route rather than from the towers, which sit at about **18 m**.
+This dive goes in at Golden Blocks and out at the house reef of the Happy Life Village, south of
+Dahab. The two lie next to each other.

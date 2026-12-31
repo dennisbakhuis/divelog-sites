@@ -18,15 +18,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: true
-summary: One of four entrances to Sistema Caterpillar at Muyil, with a halocline so sharp that the cave
-  changes colour as you pass through it.
+summary: A cenote about 200 m from the highway at Muyil, one of the four of the Caterpillar system, with
+  a sidemount traverse to Cenote Caterpillar.
 default_map: drawn:mex-xulo-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- 'Alert Diver, Exploring Xulo: the cave of the swallows — https://alertdiver.eu/en_US/articles/exploring-xulo-the-cave-of-the-swallows/'
 geo_source: Published cenote coordinates
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, explorer, other names and depth added, the description of
+    the halocline in tunnel A removed as unconfirmed
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -41,13 +47,18 @@ changelog:
   note: Imported from the personal log
 ---
 
-Xulo lies about 200 m off the highway south-west of Tulum, near Muyil. It is one of four cenotes
-belonging to **Sistema Caterpillar**, which has **13 452 m** of surveyed passage; **1 372 m** of it
-is reached from this entrance, and it connects to Cenote Caterpillar.
+## The cenote
 
-Tunnel A runs through a pronounced **halocline**: hazy and brown-tinted in the fresh water above,
-clear below. Passing through it is like entering a different cave.
+Xulo is only about 200 m from the highway at Muyil. Most people call it Xulo after the Maya
+landowner who guarded the cave. It is also known as Uku Cuzam and as Cueva Golondrinas, the cave of
+the swallows.
 
-The lines include a main line with three short circuits near the entrance, a loop and an east–west
-line at the far end, a jump to the Caterpillar traverse with the Pluto–Neptune line off it, and an
-east loop that ends in a **no-mount restriction**.
+## The cave
+
+Xulo is one of the four cenotes of the Caterpillar system, downstream of Cenote Caterpillar. The
+system has 13,452 m of surveyed passage, of which 1,372 m is at Xulo. The average depth is 10 m and
+the deepest point, on the main line, is 27.1 m. Alvaro Roldan explored the cave in 2013.
+
+There are small and large restrictions throughout the cave. A shallow traverse of about 1 km leads
+to Cenote Caterpillar. It starts with a jump off the main line and has restrictions that can only be
+passed with sidemount. One loop ends at a restriction where the cave only goes on without tanks on.

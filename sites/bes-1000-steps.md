@@ -12,22 +12,27 @@ lon: -68.3218
 location_visibility: exact
 water: salt
 halocline: false
-summary: A reef below the Rincon road reached by sixty-seven concrete steps down the cliff; the name is a joke about the climb back up.
+summary: A reef on the north-west coast of Bonaire at the bottom of a staircase of 64 steps.
 default_map: drawn:bes-1000-steps-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- InfoBonaire, 1000 Steps — https://infobonaire.com/1000-steps/
 geo_source: OSM way/1495901720
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, 64 steps as the source gives them, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-A limestone terrace on the north-west coast below the Rincon road, reached by a flight of concrete
-steps cut into the cliff. Depending on who is counting there are **sixty-seven**, or seventy-two —
-never a thousand. The name is a joke about the climb back out.
+1000 Steps is a marked shore site on the north-west coast of Bonaire. A staircase of 64 steps leads
+from the road down to the beach, and the name is about the walk back up with the gear. There is also
+a mooring for boats.
 
-The reef below is a broad shallow terrace of hard coral, then a drop-off, with enough space to swim
-a long way in either direction. Turtles are routine.
+The reef runs from 6 to 30 m. Below the mooring are star corals that have grown into tall towers.
+Hawksbill turtles are seen here often.

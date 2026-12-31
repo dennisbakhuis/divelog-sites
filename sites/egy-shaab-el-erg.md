@@ -12,26 +12,27 @@ lon: 33.85604
 location_visibility: exact
 water: salt
 halocline: false
-summary: A large horseshoe reef north of Hurghada with a resident pod of bottlenose dolphins in its lagoon,
-  and the fallback when the weather closes the offshore sites.
+summary: A horseshoe-shaped reef between Hurghada and El Gouna, also called Dolphin House after the dolphins
+  that live there.
 default_map: drawn:egy-shaab-el-erg-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Sha'ab el Erg — https://www.duikersgids.nl/en/shaab-el-erg
 geo_source: OSM, natural=reef Sha'ab El Erg
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, distance to Hurghada and the species of dolphin removed as the sources disagree,
+    source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-Shaab el Erg is a big horseshoe-shaped reef, opening to the south, about 30 km north of
-Hurghada. The shape is the point: the inside of the horseshoe is a sheltered sandy lagoon with
-coral pinnacles standing in it, and it works whatever the wind is doing outside.
+Shaab el Erg is a horseshoe-shaped reef between Hurghada and El Gouna, reached only by boat.
+Dolphins can be seen in the lagoon all year, and dive guides also call the reef Dolphin House.
 
-It has a more or less **resident pod of bottlenose dolphins** that use the lagoon, and a great deal
-of the traffic here is people hoping to see them. Outside the horseshoe the reef drops away
-properly and there are hard-coral ergs along the eastern arm.
-
-The southern end of the reef is **Poseidon Garden**, described separately.
+There are several shallow dive sites on the reef. Poseidon Garden is in the south.

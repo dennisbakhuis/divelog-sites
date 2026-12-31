@@ -12,15 +12,21 @@ lon: 34.8346
 location_visibility: exact
 water: salt
 halocline: false
-summary: 'A wall-and-drift reef about 15 minutes by speedboat south of Brayka Bay: a pinnacle garden on
-  a gradual slope to the drop-off, 5–20 m, hawksbill turtles.'
+summary: A stretch of fringing reef south-east of Brayka Bay, north of Marsa Alam, dived from a speedboat
+  as a wall and drift dive.
 default_map: drawn:egy-malek-ii-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Coraya Divers, list and sketch of dive sites (Malek 2)
 geo_source: drawn map origin, 2026-09-30 (previous point Brayka Bay, approximate, was 4958 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, travel time and the turtles removed as unconfirmed, the remark on other places
+    with a similar name removed
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -31,9 +37,6 @@ changelog:
   note: Imported from the personal log
 ---
 
-**Malek 2** is one of the speedboat sites of the Brayka Bay dive centre, about fifteen minutes south
-of the bay along a straight stretch of fringing reef between Nemo City and Marsa Egla. It is a
-**wall and drift dive**, 5–20 m: coral structures and a pinnacle garden near
-the reef wall, a gradual slope to the drop-off, sometimes a light current, hawksbill turtles.
-
-It is a reef site, not a wreck, and it is not Sheikh Malek, a different bay north of the airport.
+Malek II is a stretch of fringing reef a few kilometres south-east of Brayka Bay, north of Marsa
+Alam. It is dived from a speedboat as a wall and drift dive of 5 to 20 m, sometimes with a light
+current. Position approximate.

@@ -12,18 +12,21 @@ lon: 97.65179
 location_visibility: exact
 water: salt
 halocline: false
-summary: Three enormous granite boulders at twenty-two metres off Similan 9, with the sand dropping away
-  past thirty beyond them.
+summary: A dive site at Ko Ba-ngu, Similan Island 9.
 default_map: drawn:tha-three-trees-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point Ko Bangu, Similan 9; approximate was 2088 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text shortened, the three boulders and their depths removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-On **Similan Island 9** (Ko Bangu), at the northern end of the archipelago. The dive has two halves:
-first the three very large granite boulders that give the site its name, standing at about **22 m**,
-and then the sand beyond them, which slopes off past 30 m.
+Three Trees is a dive site at Ko Ba-ngu, Similan Island 9.

@@ -15,24 +15,29 @@ lon: 5.566869
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A flooded limestone quarry at Esneux in the Ourthe valley, and one of the standard deep-training
-  pits of the Low Countries.
+summary: An old sandstone quarry on the Ourthe at Esneux, owned by a diving association since 1990.
 default_map: drawn:bel-la-gombe-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Geological Survey of Belgium, Esneux, La Carrière de la Gombe — https://gsb.naturalsciences.be/wp-content/uploads/2024/09/39_Esneux_La-Carriere-de-la-Gombe_web.pdf
 geo_source: drawn map origin, 2026-09-30 (previous point OSM node/3363746683 was 151 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Rock corrected from limestone to sandstone, owner since 1990 added, the remark about deep training
+    removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-A worked-out **limestone quarry** at Esneux, south of Liège in the valley of the Ourthe, flooded
-when the face went below the water table. The rock is Carboniferous limestone — *petit granit*, the
-blue-grey stone that faces half the buildings in Wallonia.
+La Gombe is an old quarry on the right bank of the Ourthe at Esneux, south of Liège. Sandstone was
+cut here for building blocks. Since 1990 the quarry has belonged to the Centre Liégeois d'Activités
+Subaquatiques, and it is used as a dive centre.
 
-With almost no sea diving within reach, flooded pits like this are the nearest place for Dutch and
-Flemish divers to do deep work in fresh water without a long drive, and La Gombe is one of the
-standard deep-training quarries of the Low Countries.
+Guide cables lead from the entry along numbered objects, among them a plane, a boat, a bell and a
+silo. The deepest zone is at about 30 m. A strip along the south-east wall is closed to divers.
+Sturgeon and carp live in the water.

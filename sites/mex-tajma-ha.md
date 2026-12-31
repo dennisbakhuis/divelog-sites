@@ -20,14 +20,22 @@ access:
 location_visibility: exact
 water: fresh
 halocline: true
-summary: Its own small system north-west of Minotauro, feeding it but never physically connected.
+summary: A shallow cenote near Puerto Aventuras, linked under water to the cenotes Sugar Bowl and Esmeralda
+  and known for its shafts of light.
 default_map: drawn:mex-tajma-ha-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Scuba Diving, Scuba diving Mexico's Tajma Ha cenote — https://www.scubadiving.com/scuba-diving-mexicos-tajma-ha-cenote
+- NOMADasaurus, Diving into the underworld of Mexico's cenotes — https://www.nomadasaurus.com/diving-into-the-underworld-of-mexicos-cenotes/
 geo_source: Published cenote coordinates
-revision: 3
+revision: 4
 changelog:
+- revision: 4
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the link with Sistema Minotauro removed as unconfirmed, linked cenotes and sources
+    added
 - revision: 3
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -42,10 +50,11 @@ changelog:
   note: Imported from the personal log
 ---
 
-Tajma Ha is a system in its own right, lying immediately north-west of **Sistema Minotauro** and
-draining into it. Water sampling shows the two share the same water, but a collapse between them has
-defeated every attempt to find a way through: sixty metres apart, hydrologically one cave,
-cartographically two.
+Tajma Ha lies inland of Puerto Aventuras, about 1.6 km along an unpaved track from the main road.
+Under water it is linked to Cenote Sugar Bowl and from there to Cenote Esmeralda.
 
-The cenote has several skylights that send strong beams of light through the fresh water in the
-morning, a well-decorated cavern zone, and a halocline in the cave beyond.
+In the room called Points of Light the sun comes through three small holes in the ceiling and makes
+three shafts of blue light in the water. They are strongest around midday from March to September.
+
+The first 12 m are fresh water, with a halocline below. The cave has a main line, a Sagrado line and
+a cavern line.

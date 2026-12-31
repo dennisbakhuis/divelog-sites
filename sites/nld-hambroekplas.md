@@ -12,12 +12,19 @@ lon: 6.540773
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A recreation lake with a beach and a dive site at Borculo in the Achterhoek.
+summary: A recreation lake at Borculo in the Achterhoek, up to 20 m deep, with a clay wall under water.
 default_map: drawn:nld-hambroekplas-1
 verified: web
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Duikersgids, Hambroekplas — https://www.duikersgids.nl/en/hambroekplas
 geo_source: drawn map origin, 2026-09-30 (previous point was 216 m off)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, depth, entries and clay wall added from the named source
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -28,5 +35,8 @@ changelog:
   note: Imported from the personal log
 ---
 
-The **Hambroekplas** is at **Borculo** in the Achterhoek, a recreation lake with a beach and a dive
-site.
+The Hambroekplas is a recreation lake at Borculo in the Achterhoek, up to 20 m deep. Access is free.
+
+There are two entry points, one of them the beach. The water stays shallow to about 5 m and then
+drops off. The bottom is sand, and a clay wall of 1 to 2 m high runs through the lake. Eel, pike,
+perch and carp live here.

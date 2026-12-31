@@ -12,24 +12,26 @@ lon: 98.76763
 location_visibility: exact
 water: salt
 halocline: false
-summary: The outer of the two limestone islets south of Phi Phi Leh, with a wall down to twenty-five metres
-  and leopard sharks asleep on the sand at the bottom of it.
+summary: A tiny limestone island about 2 km south of Phi Phi Leh, with cliffs that drop straight down
+  and leopard sharks on the sand.
 default_map: drawn:tha-koh-bida-nok-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Dive The World, Phi Phi Islands diving sites — https://dive-the-world.com/diving-sites-thailand-phi-phi-islands.php
 geo_source: OSM, Ko Bida Nok
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, depth of the wall and the claim of the most reliable place for
+    leopard sharks removed as unconfirmed, source added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Koh Bida Nok** — *outer Bida* — is the larger and further out of two limestone pinnacle islands
-south of Phi Phi Leh. The rock goes straight down from the waterline, and the dive is a circuit of
-the island along a wall that bottoms out on sand at about 20–25 m.
-
-The sand is the point. **Leopard sharks** (*Stegostoma tigrinum*) rest on it during the day, quite
-still, and Bida Nok is the most reliable place in Thailand to find them. Blacktip reef sharks work
-the shallows on the eastern side.
+Koh Bida Nok is a tiny limestone island about 2 km south of Phi Phi Leh. Its cliffs drop straight
+down and are covered with soft corals and anemones. Leopard sharks and blacktip reef sharks are seen
+often, and blue-spotted stingrays lie half buried in the sand.

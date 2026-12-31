@@ -20,15 +20,21 @@ access:
 location_visibility: exact
 water: fresh
 halocline: false
-summary: Two and a half kilometres downstream of the Ressel on the same bank, draining the same network
-  — and too narrow to turn round in for the first forty metres.
+summary: A small spring pool on the bank of the Célé, about 2.5 km downstream of the Ressel, with a first
+  sump of 510 m.
 default_map: drawn:fra-marchepied-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Survey of 2007 by Nadir Lasson, published by Plongée Souterraine FFS, source of the drawn map
 geo_source: OSM, natural=spring Marche-Pied, Monteils, Marcilhac-sur-Celé
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the 2007 survey, depth of sump 3 corrected to 69 m, sidemount and the shared
+    network removed as unconfirmed
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -39,9 +45,9 @@ changelog:
   note: Imported from the personal log
 ---
 
-Marche-Pied sits on the same bank of the Célé as the Ressel, **2.5 km downstream**, and drains the
-same **Réseau Gramat-Sud**. It is the Ressel's small, awkward neighbour.
+Marchepied is a small spring pool on the bank of the Célé, about 2.5 km downstream of the Ressel.
+The first 40 m are too narrow to turn round in.
 
-There are three siphons, the third dropping into the **47 m** zone. The defining feature is the
-entrance: for the first **40 m** the passage is too narrow to turn round in, so it is dived
-**side-mount** and has to be committed to from the surface.
+Sump 1 is 510 m long and no deeper than 17 m, with small air bells at 150 m and near 190 m. Behind
+it are an air gallery, a second sump of 28 m and a third sump that goes down to 69 m. The survey is
+from 2007, by Nadir Lasson.

@@ -14,11 +14,17 @@ lon: 34.45725
 location_visibility: exact
 water: salt
 halocline: false
-summary: A shore traverse along the southern coast, in at the Three Pools and out at Moray Garden.
+summary: A shore dive south of Dahab that goes in at Three Pools and out at Moray Garden.
 default_map: drawn:egy-three-pools-moray-garden-1
+sources:
+- First-hand observation (Dennis Bakhuis)
 geo_source: Published dive-site coordinates (entry at 3 Pools)
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -29,8 +35,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-A traverse between two adjacent southern sites: enter through the Three Pools, drop over the reef
-edge, and follow the drop-off north-east along the reef, about 275 m, until the coral blocks of
-Moray Garden appear on the sand, exiting there.
-
-Both ends have their own entries.
+This dive goes in at Three Pools and out at Moray Garden, two neighbouring shore sites in Wadi Qnai
+south of Dahab. They lie about 275 m apart along the reef.

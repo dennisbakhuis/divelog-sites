@@ -14,15 +14,20 @@ lon: 33.90667
 location_visibility: exact
 water: salt
 halocline: false
-summary: The northern cape of Makadi Bay, with three coral towers standing on sand and a glassfish tunnel
-  five metres down.
+summary: A cape near Makadi Bay with a shallow plateau with pinnacles at 9 to 18 m.
 default_map: drawn:egy-ras-disha-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Blue Paradise, Ras Disha — https://blueparadise.be/dive-sites/ras-disha-hurghada
 geo_source: OSM node/700934169, Ras Disha
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, the three coral towers, the glassfish tunnel and the travel time by road removed
+    as unconfirmed, source added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -33,10 +38,5 @@ changelog:
   note: Imported from the personal log
 ---
 
-Ras Disha is the headland that shelters Makadi Bay from the north — 90 minutes south of Hurghada by
-road, 25 minutes by boat from Makadi itself.
-
-The dive has three parts. A fringing reef wraps the cape. Just south of it, three **ergs** rise
-from sand at 10–12 m. And between the ergs and the reef there is a coral ledge at 12–15 m before
-the drop-off. The northernmost erg has a small tunnel through it at about 5 m that is packed solid
-with glassfish.
+Ras Disha is a cape near Makadi Bay, about 25 minutes by boat from there. A shallow plateau with
+pinnacles lies at 9 to 18 m, and after it comes a drop-off.

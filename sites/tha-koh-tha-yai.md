@@ -14,29 +14,27 @@ lon: 98.8895
 location_visibility: exact
 water: salt
 halocline: false
-summary: The big island of the Koh Haa group, with the Cathedral caves on the south shore — air-filled
-  limestone chambers hung with stalactites.
+summary: The big island of the Koh Haa group near Koh Lanta, with a cave of three chambers called the
+  Cathedral.
 default_map: drawn:tha-koh-tha-yai-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Lonely Planet, Ko Haa — https://www.lonelyplanet.com/points-of-interest/ko-haa/1525254
+- The Thaiger, Rise into Cathedral's darkness — https://thethaiger.com/thai-life/phuket-diving-rise-cathedrals-darkness
 geo_source: drawn map origin, 2026-09-30 (previous point Koh Haa Yai, Koh Lanta; approximate was 10407
   m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, the Chimney and the lagoon removed as unconfirmed, sources added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Koh Haa Yai**, also recorded as *Koh Tha Yai*, is the largest of the five islets of **Koh Haa**
-(*five islands*), between Phi Phi and Koh Lanta.
-
-The main feature is **the Cathedral caves** on the south shore — chambers with an air space above
-the water and **limestone stalactites** hanging from the roof, which is what happens when a karst
-cave gets flooded by rising sea level and keeps its ceiling. **The Chimney**, the vertical
-swim-through from about 4 m down to an exit at 17–18 m that often gets credited to Haa Yai, is at
-**Koh Haa No. 1**, not here.
-
-The lagoon in the middle of the five islets is sheltered enough to moor in and is the group's
-other attraction.
+Koh Haa Yai belongs to Koh Haa, a group of small islands near Koh Lanta. The sites here are 18 to 34
+m deep and have fine coral. The Cathedral is a cave with three chambers and stalactites on the
+ceiling. The name is also written down as Koh Tha Yai.

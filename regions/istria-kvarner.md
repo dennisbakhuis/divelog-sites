@@ -6,16 +6,20 @@ waters:
 - Adriatic Sea
 ---
 
-The northern Adriatic is shallow, clear and — for divers — mostly about wrecks. Its life is thin
-compared to the Mediterranean further south, but the visibility is good, the water is calm, and the
-twentieth century left a great deal on the bottom.
+The sites here lie in the northern Adriatic, around the peninsula of Istria and in the Kvarner, the
+bay to the east of it with the islands of Cres and Krk.
 
-Two wars did most of it. The Austro-Hungarian Navy's main base was **Pula**, at the tip of Istria,
-and the minefields laid to protect it in August 1914 claimed the **Baron Gautsch** within a
-fortnight of the war beginning — the worst civilian shipping disaster in Adriatic history. Thirty
-years later the same waters took the **TA35**, an Italian destroyer turned German torpedo boat,
-also to a mine. The **Lina** is the odd one out: a peacetime loss, an Italian timber freighter that
-ran onto Cres in fog in January 1914, seven months before the war began.
+The best-known dives are wrecks. The Baron Gautsch, a passenger steamer, ran into a minefield of the
+Austro-Hungarian navy on 13 August 1914, and may only be dived with a dive centre that holds a
+permit. The TA35, built as the Italian destroyer Pilade Bronzetti and later named Giuseppe Dezza,
+hit a mine in the Fažana channel on 17 August 1944. The Lina, an Italian steamer loaded with timber,
+ran onto the coast of Cres in fog in January 1914.
 
-**Krnica**, on the east coast of Istria, has its own house reefs — the Reef, the Beach, Kebal —
-within reach of the wrecks.
+Krnica, on the east coast of Istria, has a shallow shore entry and reefs that are used for training
+dives.
+
+## Sources
+
+- Wikipedia, *SS Baron Gautsch* — https://en.wikipedia.org/wiki/SS_Baron_Gautsch
+- Wikipedia, *Italian destroyer Pilade Bronzetti* — https://en.wikipedia.org/wiki/Italian_destroyer_Pilade_Bronzetti
+- Istria Tourist Board, *Wrecks: Lina* — https://www.istra.hr/en/experience/sports-and-outdoor/diving/1395

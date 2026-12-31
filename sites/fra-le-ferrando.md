@@ -12,16 +12,23 @@ lon: 6.2277
 location_visibility: exact
 water: salt
 halocline: false
-summary: An English collier rammed and sunk by a French cruiser in the middle of a fleet exercise in 1893
-  — everyone aboard was saved, and her coal is still spread out on the sand.
+summary: An English collier that was rammed by a French cruiser in the bay of Hyères in 1893, with her
+  coal still on the sand at about 25 m.
 default_map: drawn:fra-le-ferrando-1
 sources:
+- First-hand observation (Dennis Bakhuis)
 - Wikipédia, Ferrando (navire) — https://fr.wikipedia.org/wiki/Ferrando_(navire)
+- nicoblon.free.fr after Joncheray and Brunner, source of the drawn map
 verified: web
 geo_source: drawn map origin, 2026-09-30 (previous point scubaspotadvisor.com, Le Ferrando was 1769 m
   off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, name of the cruiser corrected to Amiral Cécille, the mistral
+    and the reason for her course removed as unconfirmed
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
@@ -30,26 +37,19 @@ changelog:
 
 ## The ship
 
-An English **collier** built in **1888**, working coal from the north-east of England to the
-Mediterranean.
+The Ferrando was an English collier of 1,333 tons, built in 1888.
 
 ## The sinking
 
-On **26 July 1893** she was running from Shields to Genoa with twenty-five crew and two passengers.
-A light mistral was blowing, so she hugged the coast for shelter and took the narrow passage between
-**Porquerolles and Giens** rather than going round the outside.
+On 26 July 1893 she was on her way to Genoa with 25 crew and two passengers. In the bay of Hyères
+she met the French squadron from Toulon, which was coming back from Ajaccio. She narrowly missed the
+Cosmao and was rammed on the starboard bow by the cruiser Amiral Cécille. She sank quickly. Boats
+from the Faucon and the Wattignies picked up all 27 people.
 
-She came out of it into the Rade d'Hyères and straight into the **French fleet**, at exercise. She
-dodged one warship and was rammed by the cruiser **Cécille**, despite putting her engines full
-astern at the last moment. She sank quickly. Boats from the *Faucon* and the *Wattignies* picked up
-every one of the twenty-seven people aboard.
+## The wreck
 
-## The dive
+The wreck lies in the middle of the bay of Hyères, about 4 km from the Cap des Mèdes on
+Porquerolles, on flat sand at 23 to 26 m. It is broken up and spread over about 80 by 20 m. The
+rudder is still in place at the stern, the bow is gone, and there is coal on the sand on both sides.
 
-She lies in the middle of the Bay of Hyères, about 4 km from the Cap des Mèdes on Porquerolles, on
-sand at **23–26 m**. The hull is thoroughly broken up and the individual parts are hard to make
-out, but her **cargo of coal** is still there, spread out on the sand on both sides of the wreck.
-The site is sheltered by Giens and Porquerolles, with little current and a depth that gives generous bottom time.
-
-According to fr.wikipedia the site is currently **closed to diving**, because of explosives lying
-nearby.
+French Wikipedia says the site is closed to diving because of explosives near the wreck.

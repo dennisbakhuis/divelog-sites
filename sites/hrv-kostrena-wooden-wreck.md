@@ -12,26 +12,23 @@ lon: 14.48868
 location_visibility: exact
 water: salt
 halocline: false
-summary: An unidentified wooden vessel on the Kostrena drop-off, between the Rijeka shipyards and the
-  oil refinery.
+summary: A wooden wreck in the Kvarner at about 36 m, dived from a boat. Position approximate.
 default_map: drawn:hrv-kostrena-wooden-wreck-1
 sources:
 - First-hand observation (Dennis Bakhuis)
 geo_source: drawn map origin, 2026-09-30 (previous point Kostrena, OSM relation/16290534; approximate
   was 1825 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text shortened to what is known, description of the shore site at Kostrena and of the refinery
+    removed as unconfirmed for this wreck
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-Kostrena is a shore-diving site on the Kvarner coast just east of Rijeka, between the industrial
-port and shipyards on one side and the **INA refinery** on the other. Despite the setting, the
-water quality is unaffected, and the house reef is a **drop-off from about 11 m to 40 m**.
-
-Low on that slope lies a **wooden wreck**, undated and, as far as published sources go,
-unidentified. Wooden hulls do not survive in shallow Mediterranean water — teredo worm takes them —
-so what is left is usually the buried lower hull, the frames, and whatever iron fastenings held it
-together.
+A wooden wreck in the Kvarner, dived from a boat. It lies at about 36 m. Position approximate.

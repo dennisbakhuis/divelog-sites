@@ -17,14 +17,19 @@ access:
 location_visibility: exact
 water: fresh
 halocline: true
-summary: '"Two floors" — a compact 14 km system with five entrances and a ceiling never more than twenty-five
-  metres down.'
+summary: One of the five cenotes of Sistema Dos Pisos near Tulum, a shallow cave with white formations.
 default_map: drawn:mex-dos-pisos-1
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Cave Ha, Dos Pisos Cenote — https://cave-ha.com/2024/06/02/dos-pisos-cenote/
 geo_source: OSM node/13387694587
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten from the named source, first explorers added, the two levels of the cave removed
+    as unconfirmed
 - revision: 2
   date: '2026-12-31'
   author: Dennis Bakhuis
@@ -35,10 +40,11 @@ changelog:
   note: Imported from the personal log
 ---
 
-**Sistema Dos Pisos** is **14 176 m** long and **24.4 m** deep at its deepest, with five cenote
-entrances: Balam, Dos Pisos, Dos Pisos Norte, **Monkey Dust** and Zooz.
+Sistema Dos Pisos is 14,176 m long and 24.4 m deep at most, with an average depth of about 6 m. It
+has five cenotes: Balam, Dos Pisos, Dos Pisos Norte, Monkey Dust and Zooz. Gunnar Wagner and Robbie
+Schmittner were the first to explore it.
 
-The name — *two floors* — describes the cave: over much of its length the passage runs at two
-distinct levels, with a decorated upper gallery and a lower one that runs through the halocline.
-
-The cenote lies near Tulum, Quintana Roo, about 1.0 km along an unpaved track from MEX 307.
+At Cenote Dos Pisos the permanent line starts out of the water. The first 60 m is a small, silty
+passage, and then the cave opens up. It is decorated with white formations of all kinds. The main
+route runs to Cenote Dos Pisos Norte, about 1 km away. Lines on the survey are the Dreams Line, the
+Probe Line and the Northern Line.
