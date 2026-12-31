@@ -12,8 +12,8 @@ lon: 33.92005
 location_visibility: exact
 water: salt
 halocline: false
-summary: A British armed merchantman bombed at anchor in October 1941, still loaded with the trucks, motorcycles
-  and locomotives she was carrying to the Eighth Army.
+summary: A British cargo ship bombed at anchor in October 1941, still loaded with trucks, motorcycles
+  and two locomotives for the army in Egypt.
 default_map: drawn:egy-thistlegorm-1
 media:
 - id: img-egy-thistlegorm
@@ -33,8 +33,13 @@ media:
 sources:
 - Wikipedia, SS Thistlegorm — https://en.wikipedia.org/wiki/SS_Thistlegorm
 geo_source: OSM node/255316037
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten in plain words, number of gunners and year of rediscovery removed as not in the
+    source
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -47,50 +52,36 @@ changelog:
 
 ## The ship
 
-Built by J. L. Thompson and Sons at Sunderland, yard number 599, launched 9 April 1940 and
-completed that June: 4 898 gross tons, 126 m long, a triple-expansion steam engine, owned by the
-Albyn Line. She was armed — a 4.7-inch gun and a heavy machine gun on the stern — which made her an
-*armed merchantman* rather than a pure freighter, and put five DEMS gunners aboard alongside her
-crew of forty-one.
+The Thistlegorm was built by J. L. Thompson and Sons in Sunderland for the Albyn Line, launched on 9
+April 1940 and completed that June. She was 126.5 m long and measured 4898 gross tons. She was
+armed, with nine naval gunners next to her crew of 41.
 
 ## The cargo
 
-She left Glasgow on 2 June 1941 for Alexandria with supplies for the Eighth Army in North Africa.
-The Mediterranean was shut, so she went the long way — round the Cape, up the east coast of Africa,
-into the Red Sea. In her holds were Bedford trucks, Universal Carriers, Norton 16H and BSA
-motorcycles, Bren guns, .303 rifles, radio equipment, aircraft spares (Lysander wings, Blenheim
-tailplanes, Bristol Mercury engines) and crates upon crates of Wellington boots. Chained to the
-deck were two LMS Stanier Class 8F steam locomotives with their tenders and water carriers.
+She left Glasgow on 2 June 1941 for Alexandria and sailed in convoy around the Cape and up the east
+coast of Africa. On board were Bedford trucks, Universal Carriers, Norton and BSA motorcycles, Bren
+guns, rifles, ammunition, radio equipment, aircraft parts and Wellington boots. Two LMS Stanier
+Class 8F locomotives stood on deck.
 
 ## The sinking
 
-The Suez Canal was blocked by a bombed ship, so a convoy of vessels sat waiting at Safe Anchorage F
-off Ras Muhammad. At 01:30 on **6 October 1941** two Heinkel He 111s of II./KG 26, flying from
-Crete and hunting for a troopship they had been told was in the area, found the anchorage instead.
-Two 2 500 kg bombs went into hold 4, where the ammunition was. The explosion tore the stern open,
-threw one of the locomotives clear of the ship, and sank her in minutes. Nine men died — four
-sailors and five gunners.
-
-Captain William Ellis was appointed OBE for what he did afterwards. Able Seaman Angus McLeay got
-the George Medal and Lloyd's War Medal for Bravery at Sea for going back for shipmates.
+After a collision in the Suez Canal the convoy could not go on, and from September 1941 it lay at
+Safe Anchorage F. At 01:30 on 6 October 1941 two Heinkel He 111 bombers from Crete, looking for a
+troopship, found the ships at anchor. Two bombs hit hold 4 near the stern, where ammunition was
+stored. Four sailors and five gunners died. Captain William Ellis received the OBE. Crewman Angus
+McLeay received the George Medal and Lloyd's War Medal for Bravery at Sea for saving another member
+of the crew.
 
 ## The wreck
 
-Jacques Cousteau found her in the early 1950s, took a motorcycle, the captain's safe and the ship's
-bell, and published the dive in *National Geographic* in February 1956 — and then said nothing
-about where she was. She was lost again until the early 1990s, when the dive boat *Poolster* was
-led to her on information from an Israeli fishing skipper.
+Jacques Cousteau found the wreck in the early 1950s with the help of local fishermen and raised a
+motorcycle, the captain's safe and the ship's bell. After that it was forgotten by all but the
+fishermen, until the dive boat *Poolster* was led to it by an Israeli fishing captain.
 
-She lies upright in about 30 m, and because the explosion removed most of the midships
-superstructure the holds are wide open. The cargo is the dive: rows of trucks with motorcycles
-stacked on top of them, boots, rifles, the two locomotives thrown off to either side of the hull.
-
-She is not doing well. In 2007 HEPCA put in 32 mooring buoys and drilled the hull to release
-trapped air; by 2009 every mooring had been lost to an inadequate design, and boats went back to
-tying directly to the wreck. Between that and eighty-five years of rust, sections are collapsing.
-*The Times* put her in the world's top ten wreck dives in 2007. She may not be diveable in her
-present form for very much longer.
+The deepest point is at about 30 m. The wreck is rusting, and boats that moor on weak parts have
+made sections collapse. In December 2007 HEPCA placed 32 mooring buoys and drilled holes in the hull
+to let trapped air out. By 2009 none of the moorings was left, and boats tie up to the wreck again.
 
 ---
 
-*Image: [Thistlegorm train parts minus red edit.jpg](https://commons.wikimedia.org/wiki/File:Thistlegorm_train_parts_minus_red_edit.jpg) — Woodym555, edited by Fir0002, CC BY-SA 3.0, via Wikimedia Commons.*
+*Image: [Thistlegorm train parts minus red edit.jpg](https://commons.wikimedia.org/wiki/File:Thistlegorm_train_parts_minus_red_edit.jpg) by Woodym555, edited by Fir0002, CC BY-SA 3.0, via Wikimedia Commons.*

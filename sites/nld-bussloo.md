@@ -12,19 +12,29 @@ lon: 6.11773
 location_visibility: exact
 water: fresh
 halocline: false
-summary: A recreation lake at Voorst near Zutphen, dug for sand for the A1 motorway and landscaped into a park.
+summary: A recreation lake at Voorst in Gelderland, dug for sand for the A1 motorway, with two buses and
+  a small wreck under water.
 default_map: drawn:nld-bussloo-1
+sources:
+- First-hand observation (Dennis Bakhuis)
+- Fietsnetwerk, A lesson in the history of Bussloo and Voorst — https://fietsnetwerk.nl/en/routes/cycle-route-a-lesson-in-the-history-of-bussloo-and-voorst
 geo_source: drawn map origin, 2026-09-30 (previous point OSM node/9178891403 was 995 m off)
-revision: 1
+revision: 2
 changelog:
+- revision: 2
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Text rewritten, years of the sand extraction added, lake size removed as unconfirmed, sources
+    added
 - revision: 1
   date: '2026-10-10'
   author: Dennis Bakhuis
   note: Imported from the personal log
 ---
 
-**Bussloo** is a 150-hectare recreation lake at Voorst, between Apeldoorn and Zutphen in
-Gelderland. It was created in the 1970s when sand was taken out for the **A1 motorway**, and the
-area was then landscaped into a park with beaches, a naturist area and a dive site.
+Bussloo is a recreation lake at Voorst, between Apeldoorn and Zutphen in Gelderland. Between 1968
+and 1977 sand was dug here for the A1 motorway. Afterwards the lake and the land around it were laid
+out for recreation. The lake is about 12 m deep.
 
-The water is fresh and shallow. There are platforms, sunken objects and a marked training area.
+Entry is from the beach. Under water are two buses, a small wreck, a platform and jetties, and
+further out a water silo and a pyramid with a Buddha.

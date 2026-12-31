@@ -16,14 +16,22 @@ lon: 4.96123
 location_visibility: exact
 water: fresh
 halocline: false
-summary: The one Vinkeveen sand island reachable by road, and so the one dived without a boat.
+summary: One of the three sand islands in the Vinkeveense Plassen that can be reached by road, with a
+  marked diving zone in front of it.
 default_map: drawn:nld-zandeiland-4-1
 verified: web
 sources:
 - First-hand observation (Dennis Bakhuis)
+- Duikersgids, Eiland 4 — https://www.duikersgids.nl/en/eiland-4
+- Provincie Utrecht, Gebiedspaspoort Vinkeveense Plassen — https://www.stateninformatie.provincie-utrecht.nl/Documenten/8jan25-Gebiedspaspoort-Cluster-5-Vinkeveense-Plassen-interactief.pdf
 geo_source: OSM way/7052207, Zandeiland vier, Vinkeveense Plassen
-revision: 2
+revision: 3
 changelog:
+- revision: 3
+  date: '2026-12-31'
+  author: Dennis Bakhuis
+  note: Islands 1, 4 and 5 can be reached by road, not island 4 alone, Amsterdam-Zuidoost removed as unconfirmed,
+    sources added
 - revision: 2
   date: '2026-10-18'
   author: Dennis Bakhuis
@@ -34,14 +42,12 @@ changelog:
   note: Imported from the personal log
 ---
 
-The **Vinkeveense Plassen** were dug for peat from the Golden Age onwards — turf for Amsterdam,
-leaving shallow water divided by *legakkers*, the long drying banks. Then in the 1960s and 70s they
-were dug again, for sand: the **A2 motorway** and the **Amsterdam-Zuidoost** development both came
-out of this lake, and took it down to **50 m** in places. The spoil was heaped into a line of
-islands, the **Zandeilanden**.
+The Vinkeveense Plassen were dug for peat. Between 1960 and 1980 sand was taken out for the A2
+motorway, which made the lake up to 50 m deep in places. The sand islands lie around that deep pit
+in the northern lake.
 
-**Zandeiland 4** is the one with a road to it. Every other island needs a boat; this one can be
-reached by car.
+Only islands 1, 4 and 5 can be reached by road. In front of Zandeiland 4 is a diving zone marked
+with red and white buoys, where other water sports are not allowed. In it are a bus, several boat
+wrecks and an underwater trail. Entry is from the shore and there is enough parking.
 
-The site has platforms, lines, sunken objects and a wall dropping off the island edge into the deep
-water.
+Divers need the yearly dive pass of the recreation board that manages the lake.
